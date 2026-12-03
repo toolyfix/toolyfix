@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Würfel Online – Dice Roller mit Verlauf | Toolyfix</title>
-<meta name="description" content="Würfel online kostenlos werfen: W4, W6, W8, W10, W12, W20, W100 oder eigener Würfel. Mehrere Würfel gleichzeitig, Summe, Wurfverlauf und Animation.">
+<!-- tf:seo -->
+<title>Würfel online: virtueller Würfel W6, W20 &amp; mehr | Toolyfix</title>
+<meta name="description" content="Würfel vergessen? ✓ Online würfeln mit 1 bis 10 Würfeln ✓ W4, W6, W8, W10, W12, W20 &amp; W100 ✓ Summe &amp; Verlauf ✓ fairer Zufall ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/wuerfel-online">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Würfel online: virtueller Würfel W6, W20 &amp; mehr | Toolyfix">
+<meta property="og:description" content="Würfel vergessen? ✓ Online würfeln mit 1 bis 10 Würfeln ✓ W4, W6, W8, W10, W12, W20 &amp; W100 ✓ Summe &amp; Verlauf ✓ fairer Zufall ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/wuerfel-online">
+<meta property="og:image" content="https://toolyfix.de/assets/og/wuerfel-online.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Würfel online: virtueller Würfel W6, W20 &amp; mehr | Toolyfix">
+<meta name="twitter:description" content="Würfel vergessen? ✓ Online würfeln mit 1 bis 10 Würfeln ✓ W4, W6, W8, W10, W12, W20 &amp; W100 ✓ Summe &amp; Verlauf ✓ fairer Zufall ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/wuerfel-online.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Würfel online", "url": "https://toolyfix.de/tools/wuerfel-online", "description": "Würfel vergessen? ✓ Online würfeln mit 1 bis 10 Würfeln ✓ W4, W6, W8, W10, W12, W20 & W100 ✓ Summe & Verlauf ✓ fairer Zufall ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/wuerfel-online.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Würfel online", "item": "https://toolyfix.de/tools/wuerfel-online"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist der Online-Würfel wirklich zufällig?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Jede Augenzahl ist bei jedem Wurf gleich wahrscheinlich, frühere Würfe haben keinen Einfluss."}}, {"@type": "Question", "name": "Was bedeutet W20 oder d20?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Würfel mit 20 Seiten, der Werte von 1 bis 20 liefert. Er wird vor allem bei Rollenspielen genutzt."}}, {"@type": "Question", "name": "Wie viele Würfel kann ich gleichzeitig werfen?", "acceptedAnswer": {"@type": "Answer", "text": "Bis zu 10. Das Tool zeigt jeden Wurf und die Summe."}}, {"@type": "Question", "name": "Welche Summe kommt mit 2 Würfeln am häufigsten?", "acceptedAnswer": {"@type": "Answer", "text": "Die 7, mit einer Wahrscheinlichkeit von etwa 16,7 %."}}, {"@type": "Question", "name": "Kann ich den Würfel per Beamer zeigen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Die Würfel werden groß dargestellt und du kannst mit der Leertaste würfeln, während du den Bildschirm teilst."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -29,14 +38,12 @@
     font-weight: 600; font-size: 0.9rem;
   }
   .dice-type-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-
   .count-row { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
   .stepper-btn {
     width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--border);
     background: var(--surface); font-size: 1.2rem; cursor: pointer; color: var(--primary); font-weight: 700;
   }
   #diceCountLabel { font-family: 'Space Grotesk', sans-serif; font-weight: 600; min-width: 90px; text-align: center; }
-
   .dice-tray {
     display: flex; flex-wrap: wrap; gap: 14px; justify-content: center;
     padding: 32px 16px; background: var(--bg); border-radius: var(--radius); margin-bottom: 16px;
@@ -59,17 +66,14 @@
     width: 44px; height: 44px; gap: 3px;
   }
   .pip { border-radius: 50%; background: var(--primary-dark); }
-
   .sum-row { text-align: center; margin-bottom: 20px; }
   .sum-row .sum-value { font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 700; color: var(--primary); }
-
   .history-list { max-height: 220px; overflow-y: auto; margin-top: 12px; }
   .history-item {
     display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border);
     font-size: 0.9rem;
   }
   .history-item .h-total { font-weight: 600; color: var(--primary); }
-
   @media (max-width: 480px) {
     .die { width: 56px; height: 56px; font-size: 1.3rem; }
   }
@@ -89,8 +93,8 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Würfel Online</p>
-    <h1>Würfel Online</h1>
-    <p>Wähle einen Würfeltyp, die Anzahl der Würfel, und würfle direkt im Browser – mit Animation, Summenanzeige und Verlauf der letzten Würfe.</p>
+    <h1>Würfel online</h1>
+    <p>Würfel verloren, Spieleabend steht an oder du brauchst einen W20 für Pen and Paper? Würfeltyp und Anzahl wählen und mit Klick oder Leertaste würfeln. Summe und Verlauf siehst du sofort.</p>
 
     <div class="tool-panel">
       <div class="dice-type-row" id="diceTypeRow">
@@ -126,31 +130,88 @@
       <div class="history-list" id="historyList"></div>
     </div>
 
-    <article class="explainer">
-      <h2>Würfel online werfen – für Brettspiele, Pen & Paper und Zufallsentscheidungen</h2>
-      <p>Dieser Würfelsimulator ersetzt physische Würfel für Brettspiele, Rollenspiele wie Dungeons & Dragons, Unterricht, oder einfach für spontane Zufallsentscheidungen im Alltag. Anders als bei einem einzelnen einfachen Würfel-Button unterstützt dieses Tool verschiedene Würfeltypen, mehrere Würfel gleichzeitig und einen Verlauf, damit du frühere Würfe nachvollziehen kannst.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So würfelst du online:</b> Würfeltyp wählen (W6 ist der normale Würfel), mit + und − die Anzahl einstellen und auf „Würfeln“ klicken oder die Leertaste drücken. Einzelwerte, Summe und Verlauf erscheinen sofort.</p>
+<h2>Alle Würfeltypen</h2>
+<table>
+<tr><th>Würfel</th><th>Werte</th><th>Typisch für</th></tr>
+<tr><td>W4</td><td>1 bis 4</td><td>Rollenspiele, Schadenswürfe</td></tr>
+<tr><td>W6</td><td>1 bis 6</td><td>Mensch ärgere dich nicht, Kniffel, Siedler, Monopoly</td></tr>
+<tr><td>W8</td><td>1 bis 8</td><td>Pen and Paper</td></tr>
+<tr><td>W10</td><td>1 bis 10</td><td>Pen and Paper, Prozentwürfe mit 2 Würfeln</td></tr>
+<tr><td>W12</td><td>1 bis 12</td><td>Dungeons &amp; Dragons</td></tr>
+<tr><td>W20</td><td>1 bis 20</td><td>D&amp;D, Das Schwarze Auge</td></tr>
+<tr><td>W100</td><td>1 bis 100</td><td>Prozentproben, Zufallstabellen</td></tr>
+</table>
+<p>Im Englischen heißt der W6 „d6“. „2W6“ oder „2d6“ bedeutet: 2 sechsseitige Würfel werfen und addieren.</p>
 
-      <h2>Welche Würfeltypen werden unterstützt?</h2>
-      <p>Neben dem klassischen sechsseitigen Würfel (W6), den man von den meisten Brettspielen kennt, unterstützt dieses Tool auch die Würfeltypen, die in Pen-and-Paper-Rollenspielen wie Dungeons & Dragons, Pathfinder oder anderen d20-Systemen verwendet werden: W4 (Tetraeder), W8, W10, W12, W20 und W100 (auch Prozentwürfel genannt, meist als zwei W10 dargestellt, hier direkt als ein Wurf zwischen 1 und 100 simuliert).</p>
+<h2>Mehrere Würfel gleichzeitig</h2>
+<p>Mit + und − stellst du bis zu 10 Würfel ein. Das Tool zeigt jeden einzelnen Wurf und die Summe. Für Kniffel nimmst du 5 W6, für Siedler von Catan 2 W6.</p>
 
-      <h2>Wie funktioniert echte Zufälligkeit bei einem digitalen Würfel?</h2>
-      <p>Dieses Tool nutzt die JavaScript-Funktion Math.random(), die von deinem Browser eine gleichverteilte Pseudozufallszahl liefert. Für alltägliche Zwecke wie Brettspiele, Unterricht oder Entscheidungsfindung ist diese Zufälligkeit vollkommen ausreichend und nicht vorhersehbar. Für professionelle Glücksspielanwendungen mit echtem Geldeinsatz würde man dagegen kryptographisch sichere Zufallsgeneratoren verwenden, was für einen digitalen Würfel-Ersatz im privaten oder spielerischen Kontext nicht notwendig ist.</p>
+<h2>Ist der Online-Würfel fair?</h2>
+<p>Ja. Jede Zahl hat bei jedem Wurf genau die gleiche Wahrscheinlichkeit, beim W6 also 1 zu 6. Der Würfel hat kein Gedächtnis: Nach 3 Sechsen hintereinander ist die nächste Sechs genauso wahrscheinlich wie vorher.</p>
+<h3>Warum sich Zufall manchmal unfair anfühlt</h3>
+<p>Unser Gehirn erwartet Abwechslung. Echte Zufallsfolgen enthalten aber oft Serien, etwa 4 Mal die 2 hintereinander. Das ist ganz normal. In 100 Würfen mit einem W6 ist eine Serie von 3 gleichen Zahlen sehr wahrscheinlich.</p>
 
-      <h2>Mehrere Würfel gleichzeitig werfen</h2>
-      <p>Viele Brett- und Rollenspiele erfordern das gleichzeitige Werfen mehrerer Würfel – zum Beispiel 2W6 beim Werfen von zwei sechsseitigen Würfeln für eine Schadensberechnung, oder 4W6 beim Erstellen von Charakterwerten in Rollenspielen. Mit dem Plus/Minus-Steller kannst du bis zu 10 Würfel gleichzeitig werfen, und das Tool zeigt dir sowohl jedes einzelne Ergebnis als auch die Gesamtsumme an.</p>
+<h2>Wahrscheinlichkeiten mit 2 Würfeln</h2>
+<p>Mit 2 W6 sind die Summen nicht gleich wahrscheinlich. Die 7 kommt am häufigsten, weil es dafür die meisten Kombinationen gibt.</p>
+<table>
+<tr><th>Summe</th><th>Kombinationen</th><th>Wahrscheinlichkeit</th></tr>
+<tr><td>2 oder 12</td><td>1</td><td>2,8 %</td></tr>
+<tr><td>3 oder 11</td><td>2</td><td>5,6 %</td></tr>
+<tr><td>4 oder 10</td><td>3</td><td>8,3 %</td></tr>
+<tr><td>5 oder 9</td><td>4</td><td>11,1 %</td></tr>
+<tr><td>6 oder 8</td><td>5</td><td>13,9 %</td></tr>
+<tr><td>7</td><td>6</td><td>16,7 %</td></tr>
+</table>
+<p>Darum sind bei Siedler von Catan die Felder mit 6 und 8 so wertvoll.</p>
 
-      <h2>Wurfverlauf für Nachvollziehbarkeit</h2>
-      <p>Jeder Wurf wird automatisch im Verlauf gespeichert, sodass du auch nach mehreren Würfen noch nachvollziehen kannst, welche Ergebnisse zuvor gefallen sind. Das ist besonders praktisch bei Diskussionen am Spieltisch ("Was hatte ich eben gewürfelt?") oder wenn du für ein Spiel mehrere Würfe protokollieren musst.</p>
+<h2>Wurfverlauf</h2>
+<p>Die letzten Würfe werden in einer Liste gespeichert. So kann niemand am Tisch behaupten, er hätte eigentlich eine 6 gehabt. Mit „Verlauf löschen“ startest du eine neue Runde.</p>
 
-      <h2>Würfeln per Tastatur</h2>
-      <p>Für schnelles, wiederholtes Würfeln kannst du statt auf den Button zu klicken einfach die Leertaste drücken. Das ist besonders praktisch, wenn du am Computer ein Pen-and-Paper-Rollenspiel über Videochat spielst und schnell zwischen mehreren Würfen wechseln musst, ohne jedes Mal die Maus zu bewegen.</p>
+<h2>Würfeln mit der Tastatur</h2>
+<p>Am Computer drückst du einfach die Leertaste. Das ist praktisch, wenn du den Bildschirm per Videocall teilst und für alle würfelst.</p>
 
-      <h2>Wofür wird ein Online-Würfel sonst noch genutzt?</h2>
-      <p>Neben Spielen wird ein digitaler Würfel häufig auch für einfache Zufallsentscheidungen im Alltag genutzt – wer räumt die Spülmaschine aus, wer beginnt bei einem Spiel, oder als spielerisches Element im Unterricht, etwa um zufällig Schüler für eine Aufgabe auszuwählen. Auch für kleine Statistik- oder Wahrscheinlichkeitsübungen in der Schule eignet sich ein Online-Würfel gut, da man schnell viele Würfe hintereinander durchführen und die Verteilung der Ergebnisse beobachten kann.</p>
+<h2>Ideen für den Online-Würfel</h2>
+<ul>
+<li>Brettspiele, wenn der Würfel unter dem Sofa liegt</li>
+<li>Pen and Paper und D&amp;D über Discord oder Zoom</li>
+<li>Trinkspiele und Partyspiele</li>
+<li>Mathe-Unterricht zu Wahrscheinlichkeit und Zufall</li>
+<li>Sport: Würfel bestimmt die Anzahl der Wiederholungen</li>
+</ul>
+<p>Für Ja-oder-Nein-Entscheidungen passt der <a href="/tools/muenzwurf">Münzwurf</a>, für eigene Optionen das <a href="/tools/entscheidungsrad">Glücksrad</a>.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Alle Würfe werden lokal in deinem Browser berechnet. Es findet keine Übertragung an einen Server statt, und der Wurfverlauf wird nicht dauerhaft gespeichert – nach dem Schließen der Seite ist er wieder verschwunden.</p>
-    </article>
+<h2>Bekannte Spiele und welche Würfel du brauchst</h2>
+<table>
+<tr><th>Spiel</th><th>Würfel</th><th>Einstellung</th></tr>
+<tr><td>Mensch ärgere dich nicht, Ludo</td><td>1 × W6</td><td>W6, Anzahl 1</td></tr>
+<tr><td>Kniffel / Yahtzee</td><td>5 × W6</td><td>W6, Anzahl 5</td></tr>
+<tr><td>Siedler von Catan</td><td>2 × W6</td><td>W6, Anzahl 2, auf die Summe achten</td></tr>
+<tr><td>Monopoly</td><td>2 × W6</td><td>W6, Anzahl 2, bei Pasch nochmal</td></tr>
+<tr><td>Dungeons &amp; Dragons</td><td>W4 bis W20</td><td>Je nach Probe</td></tr>
+<tr><td>Das Schwarze Auge</td><td>W20, W6</td><td>Eigenschaftsproben mit W20</td></tr>
+</table>
+
+<h2>Kniffel ohne Würfel spielen</h2>
+<p>Stell 5 W6 ein und würfle. Notiere die Würfel, die du behalten willst, und würfle für den 2. und 3. Versuch nur noch so viele Würfel, wie du neu werfen möchtest. Mit dem Verlauf hast du alle Würfe im Blick und kannst bei Streit nachsehen.</p>
+
+<h2>Würfeln im Unterricht</h2>
+<p>Lehrkräfte nutzen den Online-Würfel gern für Wahrscheinlichkeitsrechnung. Eine einfache Übung: Jede Gruppe würfelt 60 Mal mit 1 W6 und zählt die Ergebnisse. Theoretisch sollte jede Zahl etwa 10 Mal kommen. In der Praxis schwankt es deutlich, und genau das macht das Gesetz der großen Zahlen anschaulich. Mit mehr Würfen nähern sich die Anteile immer stärker an 1/6 an.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Ist der Online-Würfel wirklich zufällig?</h3>
+<p>Ja. Jede Augenzahl ist bei jedem Wurf gleich wahrscheinlich, frühere Würfe haben keinen Einfluss.</p>
+<h3>Was bedeutet W20 oder d20?</h3>
+<p>Ein Würfel mit 20 Seiten, der Werte von 1 bis 20 liefert. Er wird vor allem bei Rollenspielen genutzt.</p>
+<h3>Wie viele Würfel kann ich gleichzeitig werfen?</h3>
+<p>Bis zu 10. Das Tool zeigt jeden Wurf und die Summe.</p>
+<h3>Welche Summe kommt mit 2 Würfeln am häufigsten?</h3>
+<p>Die 7, mit einer Wahrscheinlichkeit von etwa 16,7 %.</p>
+<h3>Kann ich den Würfel per Beamer zeigen?</h3>
+<p>Ja. Die Würfel werden groß dargestellt und du kannst mit der Leertaste würfeln, während du den Bildschirm teilst.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -158,10 +219,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -279,5 +342,6 @@ renderEmptyDice();
 renderHistory();
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

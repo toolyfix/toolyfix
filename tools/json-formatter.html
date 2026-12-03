@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JSON-Formatter & Validator | Toolyfix</title>
-<meta name="description" content="JSON kostenlos formatieren und validieren. Fehler sofort erkennen, Struktur übersichtlich einrücken – direkt im Browser.">
+<!-- tf:seo -->
+<title>JSON Formatter &amp; Validator online: Fehler finden | Toolyfix</title>
+<meta name="description" content="JSON formatieren, prüfen und Fehler mit Zeilennummer finden ✓ Pretty Print &amp; Minify ✓ Daten bleiben in deinem Browser ✓ kostenlos, ohne Anmeldung.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/json-formatter">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="JSON Formatter &amp; Validator online: Fehler finden | Toolyfix">
+<meta property="og:description" content="JSON formatieren, prüfen und Fehler mit Zeilennummer finden ✓ Pretty Print &amp; Minify ✓ Daten bleiben in deinem Browser ✓ kostenlos, ohne Anmeldung.">
+<meta property="og:url" content="https://toolyfix.de/tools/json-formatter">
+<meta property="og:image" content="https://toolyfix.de/assets/og/json-formatter.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JSON Formatter &amp; Validator online: Fehler finden | Toolyfix">
+<meta name="twitter:description" content="JSON formatieren, prüfen und Fehler mit Zeilennummer finden ✓ Pretty Print &amp; Minify ✓ Daten bleiben in deinem Browser ✓ kostenlos, ohne Anmeldung.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/json-formatter.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "JSON Formatter & Validator", "url": "https://toolyfix.de/tools/json-formatter", "description": "JSON formatieren, prüfen und Fehler mit Zeilennummer finden ✓ Pretty Print & Minify ✓ Daten bleiben in deinem Browser ✓ kostenlos, ohne Anmeldung.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/json-formatter.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "JSON Formatter & Validator", "item": "https://toolyfix.de/tools/json-formatter"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist mein JSON nach dem Formatieren noch dasselbe?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Nur Leerzeichen und Zeilenumbrüche ändern sich. Werte und Struktur bleiben gleich. Beim Sortieren ändert sich nur die Reihenfolge der Schlüssel."}}, {"@type": "Question", "name": "Warum ist 3,50 in JSON ein Fehler?", "acceptedAnswer": {"@type": "Answer", "text": "JSON erlaubt als Dezimaltrennzeichen nur den Punkt. Schreib 3.50 statt 3,50."}}, {"@type": "Question", "name": "Darf JSON Kommentare enthalten?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Standard-JSON erlaubt keine Kommentare. Manche Tools akzeptieren sie, die Datei ist dann aber kein gültiges JSON mehr."}}, {"@type": "Question", "name": "Wird mein JSON hochgeladen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Prüfung läuft komplett in deinem Browser."}}, {"@type": "Question", "name": "Wie groß darf das JSON sein?", "acceptedAnswer": {"@type": "Answer", "text": "Mehrere Megabyte sind kein Problem. Die Grenze setzt nur der Arbeitsspeicher deines Geräts."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -22,10 +31,31 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <style>
-  #output { font-family: 'Menlo', 'Consolas', monospace; font-size: 0.9rem; white-space: pre-wrap; word-break: break-word; min-height: 240px; }
-  .status { font-size: 0.9rem; font-weight: 600; margin-bottom: 12px; }
-  .status.ok { color: var(--success); }
-  .status.error { color: #B23A3A; }
+.tfx-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-top:18px}
+.tfx-st{background:#f4f6fa;border-radius:10px;padding:10px 12px}
+.tfx-st b{display:block;font-family:'Space Grotesk',sans-serif;font-size:1.45rem;color:var(--primary);line-height:1.2}
+.tfx-st span{font-size:.8rem;color:var(--ink-soft)}
+.tfx-st.main{background:var(--primary)}.tfx-st.main b,.tfx-st.main span{color:#fff}
+.tfx-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tfx-btn{font:inherit;font-weight:600;font-size:.92rem;padding:9px 14px;border-radius:8px;border:1px solid var(--primary);background:#fff;color:var(--primary);cursor:pointer}
+.tfx-btn:hover{background:#eef1f6}.tfx-btn.pri{background:var(--primary);color:#fff}.tfx-btn.on{background:var(--primary);color:#fff}
+.tfx-btn:focus-visible,.tool-panel textarea:focus-visible,.tool-panel input:focus-visible,.tool-panel select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.tool-panel textarea{width:100%;min-height:200px;padding:12px;border:1px solid #c9c9bf;border-radius:8px;font:inherit;font-size:1rem;resize:vertical;background:#fff;color:var(--ink)}
+.tool-panel textarea.mono,.tfx-out.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9rem}
+.tfx-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:12px}
+.tfx-row label{font-size:.9rem;display:flex;gap:6px;align-items:center}
+.tfx-row select,.tfx-row input[type=number]{width:auto;padding:7px 10px;border:1px solid #c9c9bf;border-radius:8px;font:inherit}
+.tfx-msg{margin-top:12px;padding:10px 12px;border-radius:8px;font-size:.92rem;display:none}
+.tfx-msg.ok{display:block;background:#e7f4ec;color:#1f5e3b}.tfx-msg.bad{display:block;background:#fbe9e7;color:#8c1d13}
+.tfx-out{white-space:pre-wrap;word-break:break-word;background:#f9f9f6;border:1px solid var(--border);border-radius:8px;padding:12px;min-height:60px;margin-top:12px;max-height:520px;overflow:auto}
+.tfx-bar{height:10px;background:#e8e8df;border-radius:9px;overflow:hidden;margin:6px 0}
+.tfx-bar i{display:block;height:100%;border-radius:9px;background:var(--primary);transition:width .2s}
+.tfx-kw{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tfx-kw span{background:#eef1f6;border-radius:999px;padding:3px 10px;font-size:.85rem}
+.tfx-pw{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:1.25rem;word-break:break-all;background:#f9f9f6;border:1px solid var(--border);border-radius:8px;padding:14px;display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:8px}
+.tfx-pw button{flex:none}
+.tfx-toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--primary);color:#fff;padding:8px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.tfx-toast.on{opacity:1}
 </style>
 </head>
 <body>
@@ -41,28 +71,98 @@
 
 <main class="tool-page">
   <div class="container">
-    <p class="breadcrumb"><a href="/">Toolyfix</a> / JSON-Formatter</p>
-    <h1>JSON-Formatter & Validator</h1>
-    <p>Füge dein JSON ein. Fehler werden sofort angezeigt, gültiges JSON wird übersichtlich formatiert.</p>
-
+    <p class="breadcrumb"><a href="/">Toolyfix</a> / JSON Formatter</p>
+    <h1>JSON Formatter &amp; Validator</h1>
+    <p>Deine API liefert JSON in 1 endlosen Zeile oder der Parser meldet nur „Unexpected token“? Einfügen, prüfen lassen und du siehst die Fehlerstelle mit Zeile, Spalte und Tipp zur Lösung.</p>
     <div class="tool-panel">
-      <div class="field-row">
-        <textarea id="input" rows="8" placeholder='{"beispiel": "text", "zahl": 42}'></textarea>
+      <label for="input" class="visually-hidden">JSON eingeben</label>
+      <textarea id="input" class="mono" spellcheck="false" placeholder='{"name": "Toolyfix", "tools": 68, "kostenlos": true}'></textarea>
+      <div class="tfx-row">
+        <label>Einrückung <select id="ind"><option value="2">2 Leerzeichen</option><option value="4">4 Leerzeichen</option><option value="t">Tabulator</option></select></label>
+        <label><input type="checkbox" id="sort"> Schlüssel alphabetisch sortieren</label>
       </div>
-      <div class="field-row">
-        <button class="btn btn-primary" id="formatBtn">Formatieren</button>
-        <button class="btn btn-ghost" id="minifyBtn">Minimieren</button>
-        <button class="btn btn-ghost" id="copyBtn">Kopieren</button>
+      <div class="tfx-btns">
+        <button class="tfx-btn pri" id="formatBtn" type="button">Formatieren &amp; prüfen</button>
+        <button class="tfx-btn" id="minifyBtn" type="button">Minimieren</button>
+        <button class="tfx-btn" id="copyBtn" type="button">Ergebnis kopieren</button>
+        <button class="tfx-btn" id="dlBtn" type="button">Als .json speichern</button>
+        <button class="tfx-btn" id="sample" type="button">Beispiel laden</button>
       </div>
-      <p class="status" id="status"></p>
-      <div id="output" class="tool-panel"></div>
+      <div class="tfx-msg" id="status" role="status" aria-live="polite"></div>
+      <pre class="tfx-out mono" id="output"></pre>
     </div>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So prüfst du JSON:</b> JSON einfügen und „Formatieren &amp; prüfen“ klicken. Ist es gültig, bekommst du sauber eingerückten Code. Ist es ungültig, zeigt das Tool Zeile und Spalte des Fehlers und markiert die Stelle mit einem Pfeil.</p>
+<h2>Was der JSON Formatter für dich erledigt</h2>
+<p>Der JSON Formatter macht unlesbares JSON lesbar und prüft gleichzeitig, ob es gültig ist. Das spart dir beim Debuggen von APIs, Konfigurationsdateien und Webhooks viel Zeit.</p>
+<ul>
+<li><b>Formatieren (Pretty Print):</b> Einrückung mit 2 oder 4 Leerzeichen oder Tabulator.</li>
+<li><b>Validieren:</b> Fehler mit Zeilennummer, Spalte und Code-Ausschnitt.</li>
+<li><b>Minimieren:</b> Entfernt alle Leerzeichen und Umbrüche für kleine Dateien.</li>
+<li><b>Schlüssel sortieren:</b> Alphabetische Reihenfolge macht 2 Versionen leichter vergleichbar.</li>
+<li><b>Download:</b> Ergebnis direkt als .json Datei speichern.</li>
+</ul>
 
-    <section class="explainer">
-      <h2>Häufige JSON-Fehler</h2>
-      <p>Die häufigsten Fehler sind ein fehlendes Komma zwischen Werten, ein Komma nach dem letzten Element, oder einfache statt doppelte Anführungszeichen um Schlüssel und Text. Dieses Tool zeigt an, wo genau der Fehler liegt.</p>
-      <p>Dein JSON wird ausschließlich lokal in deinem Browser verarbeitet und nirgendwo hochgeladen.</p>
-    </section>
+<h2>Die 6 häufigsten JSON-Fehler und ihre Lösung</h2>
+<p>Fast alle Fehlermeldungen gehen auf eine Handvoll Ursachen zurück. Das Tool erkennt die meisten davon und gibt dir einen konkreten Tipp.</p>
+<table>
+<tr><th>Fehler</th><th>Falsch</th><th>Richtig</th></tr>
+<tr><td>Komma nach dem letzten Element</td><td><code>[1, 2, 3,]</code></td><td><code>[1, 2, 3]</code></td></tr>
+<tr><td>Einfache Anführungszeichen</td><td><code>{'name': 'Anna'}</code></td><td><code>{"name": "Anna"}</code></td></tr>
+<tr><td>Schlüssel ohne Anführungszeichen</td><td><code>{name: "Anna"}</code></td><td><code>{"name": "Anna"}</code></td></tr>
+<tr><td>Kommentare</td><td><code>// Preis in Euro</code></td><td>Kommentare entfernen</td></tr>
+<tr><td>Deutsche Kommazahl</td><td><code>{"preis": 3,50}</code></td><td><code>{"preis": 3.50}</code></td></tr>
+<tr><td>Fehlende Klammer</td><td><code>{"a": [1, 2}</code></td><td><code>{"a": [1, 2]}</code></td></tr>
+</table>
+<p>Der Fehler mit der Kommazahl ist bei deutschen Daten besonders häufig. JSON erlaubt als Dezimaltrennzeichen nur den Punkt. Aus „3,50“ wird sonst eine 3 und ein kaputter Rest.</p>
+
+<h2>So liest du die Fehlermeldung</h2>
+<p>Das Tool zeigt die Zeile mit dem Fehler, 2 Zeilen davor und danach und einen Pfeil unter der Spalte. Die gemeldete Stelle ist der Punkt, an dem der Parser aufgegeben hat. Die eigentliche Ursache steht oft direkt davor.</p>
+<h3>Beispiel: Komma vor schließender Klammer</h3>
+<p>Bei <code>{"preis": 3.5,}</code> meldet der Parser die Klammer als Fehler. Schuld ist aber das Komma davor. Darum zeigt das Tool zusätzlich den Tipp „Nach dem letzten Element darf kein Komma stehen“.</p>
+<h3>Fehler in sehr großen Dateien</h3>
+<p>Bei Dateien mit tausenden Zeilen kopierst du am besten nur den Abschnitt rund um die gemeldete Zeile aus deinem Editor. So findest du die Stelle schneller.</p>
+
+<h2>Formatieren oder minimieren: was wann?</h2>
+<table>
+<tr><th>Ziel</th><th>Funktion</th><th>Warum</th></tr>
+<tr><td>Lesen und Debuggen</td><td>Formatieren</td><td>Struktur und Verschachtelung werden sichtbar.</td></tr>
+<tr><td>Code-Review und Git-Diff</td><td>Formatieren + sortieren</td><td>Gleiche Reihenfolge macht Änderungen leichter erkennbar.</td></tr>
+<tr><td>API-Request, Umgebungsvariable</td><td>Minimieren</td><td>1 Zeile ohne Leerzeichen, kleinere Datenmenge.</td></tr>
+<tr><td>Konfigurationsdatei im Repo</td><td>2 Leerzeichen</td><td>Üblicher Standard in JavaScript-Projekten.</td></tr>
+</table>
+
+<h2>JSON kurz erklärt</h2>
+<p>JSON steht für JavaScript Object Notation und ist das häufigste Format, in dem Webdienste Daten austauschen. Es kennt genau 6 Datentypen:</p>
+<ul>
+<li><b>Objekt</b> in geschweiften Klammern mit Schlüssel-Wert-Paaren</li>
+<li><b>Array</b> in eckigen Klammern als Liste</li>
+<li><b>String</b> in doppelten Anführungszeichen</li>
+<li><b>Zahl</b> mit Punkt als Dezimaltrenner</li>
+<li><b>true und false</b> klein geschrieben</li>
+<li><b>null</b> für „kein Wert“</li>
+</ul>
+<p>Werte wie <code>undefined</code>, <code>NaN</code> oder Datumsobjekte gibt es in JSON nicht. Ein Datum speicherst du als String, am besten im Format ISO 8601 wie <code>"2026-12-03T10:00:00Z"</code>. Zum Umrechnen von Zeitstempeln hilft der <a href="/tools/zeitstempel-umrechner">Zeitstempel Umrechner</a>.</p>
+
+<h2>Sicherheit: API-Keys und Kundendaten bleiben bei dir</h2>
+<p>Viele Online-Formatter schicken dein JSON an einen Server. Hier passiert alles in deinem Browser mit der eingebauten JSON-Funktion von JavaScript. Du kannst also auch Antworten mit Tokens, Kundendaten oder internen Konfigurationen prüfen, ohne dass sie dein Gerät verlassen. Trotzdem gilt als Grundregel: Echte Passwörter und API-Schlüssel gehören nicht in Tickets, Chats oder Screenshots.</p>
+
+<h2>Passende Tools für Entwickler</h2>
+<p>Daten aus Excel bringst du mit dem <a href="/tools/csv-zu-json">CSV zu JSON Konverter</a> ins richtige Format. Für Base64-kodierte Inhalte, etwa in JWTs, nutzt du <a href="/tools/base64-kodieren-dekodieren">Base64 dekodieren</a>.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Ist mein JSON nach dem Formatieren noch dasselbe?</h3>
+<p>Ja. Nur Leerzeichen und Zeilenumbrüche ändern sich. Werte und Struktur bleiben gleich. Beim Sortieren ändert sich nur die Reihenfolge der Schlüssel.</p>
+<h3>Warum ist 3,50 in JSON ein Fehler?</h3>
+<p>JSON erlaubt als Dezimaltrennzeichen nur den Punkt. Schreib 3.50 statt 3,50.</p>
+<h3>Darf JSON Kommentare enthalten?</h3>
+<p>Nein. Standard-JSON erlaubt keine Kommentare. Manche Tools akzeptieren sie, die Datei ist dann aber kein gültiges JSON mehr.</p>
+<h3>Wird mein JSON hochgeladen?</h3>
+<p>Nein. Die Prüfung läuft komplett in deinem Browser.</p>
+<h3>Wie groß darf das JSON sein?</h3>
+<p>Mehrere Megabyte sind kein Problem. Die Grenze setzt nur der Arbeitsspeicher deines Geräts.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -70,54 +170,42 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
 </footer>
 
+
+
+<div class="tfx-toast" id="tfxToast" role="status" aria-live="polite"></div>
 <script>
-const input = document.getElementById('input');
-const output = document.getElementById('output');
-const status = document.getElementById('status');
-
-function showError(e) {
-  status.textContent = 'Ungültiges JSON: ' + e.message;
-  status.className = 'status error';
-  output.textContent = '';
-}
-
-function format() {
-  try {
-    const parsed = JSON.parse(input.value);
-    output.textContent = JSON.stringify(parsed, null, 2);
-    status.textContent = 'Gültiges JSON';
-    status.className = 'status ok';
-  } catch (e) {
-    showError(e);
-  }
-}
-
-function minify() {
-  try {
-    const parsed = JSON.parse(input.value);
-    output.textContent = JSON.stringify(parsed);
-    status.textContent = 'Gültiges JSON';
-    status.className = 'status ok';
-  } catch (e) {
-    showError(e);
-  }
-}
-
-document.getElementById('formatBtn').addEventListener('click', format);
-document.getElementById('minifyBtn').addEventListener('click', minify);
-document.getElementById('copyBtn').addEventListener('click', () => {
-  if (output.textContent) navigator.clipboard.writeText(output.textContent);
-});
+function $(i){return document.getElementById(i)}
+function toast(m){var t=$('tfxToast');t.textContent=m;t.classList.add('on');clearTimeout(window._tt);window._tt=setTimeout(function(){t.classList.remove('on')},1600)}
+function copy(s){if(!s)return;if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(s).then(function(){toast('Kopiert')},function(){fb(s)})}else fb(s)}
+function fb(s){var a=document.createElement('textarea');a.value=s;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Kopiert')}catch(e){}document.body.removeChild(a)}
+var nf=new Intl.NumberFormat('de-DE');
+var inp=$('input'),out=$('output'),st=$('status');
+function sortKeys(v){if(Array.isArray(v))return v.map(sortKeys);if(v&&typeof v==='object'){var o={};Object.keys(v).sort(function(a,b){return a.localeCompare(b,'de')}).forEach(function(k){o[k]=sortKeys(v[k])});return o}return v}
+function pos(text,msg){var m=msg.match(/position (\d+)/i),p=m?+m[1]:-1,l=msg.match(/line (\d+) column (\d+)/i);
+ if(l)return {line:+l[1],col:+l[2]};if(p<0)return null;var before=text.slice(0,p).split('\n');return {line:before.length,col:before[before.length-1].length+1}}
+function hint(text){if(/'[^']*'\s*:/.test(text))return ' Tipp: JSON erlaubt nur doppelte Anführungszeichen.';if(/,\s*[}\]]/.test(text))return ' Tipp: Nach dem letzten Element darf kein Komma stehen.';if(/^\s*[{,]\s*[A-Za-z_]\w*\s*:/m.test(text))return ' Tipp: Schlüssel müssen in doppelten Anführungszeichen stehen.';if(/\/\/|\/\*/.test(text))return ' Tipp: Kommentare sind in JSON nicht erlaubt.';return ''}
+function parse(){var t=inp.value.trim();if(!t){st.className='tfx-msg bad';st.textContent='Bitte zuerst JSON einfügen.';out.textContent='';return null}
+ try{var v=JSON.parse(t);return $('sort').checked?sortKeys(v):v}catch(e){var p=pos(t,e.message);st.className='tfx-msg bad';
+ st.textContent='Ungültiges JSON'+(p?' in Zeile '+p.line+', Spalte '+p.col:'')+'.'+hint(t);
+ if(p){var lines=t.split('\n'),a=Math.max(0,p.line-3),b=Math.min(lines.length,p.line+2),s='';for(var i=a;i<b;i++){s+=String(i+1).padStart(4,' ')+(i+1===p.line?' ▶ ':'   ')+lines[i]+'\n';if(i+1===p.line)s+='       '+' '.repeat(Math.max(0,p.col-1))+'^\n'}out.textContent=s}else out.textContent='';return null}}
+function ok(v,s){out.textContent=s;var n=0;JSON.stringify(v,function(k,x){n++;return x});st.className='tfx-msg ok';st.textContent='Gültiges JSON ✓ '+nf.format(n-1)+' Werte, '+nf.format(new Blob([s]).size)+' Bytes.'}
+$('formatBtn').onclick=function(){var v=parse();if(v===null&&st.className.indexOf('bad')>-1)return;var i=$('ind').value;ok(v,JSON.stringify(v,null,i==='t'?'\t':+i))};
+$('minifyBtn').onclick=function(){var v=parse();if(v===null&&st.className.indexOf('bad')>-1)return;ok(v,JSON.stringify(v))};
+$('copyBtn').onclick=function(){copy(out.textContent)};
+$('dlBtn').onclick=function(){if(!out.textContent||st.className.indexOf('ok')<0)return toast('Erst gültiges JSON formatieren');var u=URL.createObjectURL(new Blob([out.textContent],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='daten.json';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},500)};
+$('sample').onclick=function(){inp.value='{"shop":"Bäckerei Müller","stadt":"Köln","offen":true,"produkte":[{"name":"Brezel","preis":0.9},{"name":"Roggenbrot","preis":3.5,}]}';st.className='tfx-msg';out.textContent=''};
 </script>
-
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

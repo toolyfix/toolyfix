@@ -3,13 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CSV in JSON umwandeln – CSV zu JSON Konverter online | Toolyfix</title>
-<meta name="description" content="CSV in JSON umwandeln und zurück: Trennzeichen automatisch erkennen, Zahlen erkennen, deutsches Dezimalkomma, Windows-1252-Import, 4 JSON-Formate, Vorschau und Download. Kostenlos im Browser.">
+<!-- tf:seo -->
+<title>CSV in JSON umwandeln: Konverter online | Toolyfix</title>
+<meta name="description" content="CSV in JSON umwandeln und JSON in CSV ✓ Excel-Export mit Semikolon &amp; Umlauten ✓ Trennzeichen automatisch erkannt ✓ kostenlos, Daten bleiben lokal.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://toolyfix.de/tools/csv-zu-json">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CSV in JSON umwandeln – CSV zu JSON Konverter online | Toolyfix">
-<meta property="og:description" content="CSV in JSON umwandeln und zurück: Trennzeichen automatisch erkennen, Zahlen erkennen, deutsches Dezimalkomma, Windows-1252-Import, 4 JSON-Formate, Vorschau und Download. Kostenlos im Browser.">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="CSV in JSON umwandeln: Konverter online | Toolyfix">
+<meta property="og:description" content="CSV in JSON umwandeln und JSON in CSV ✓ Excel-Export mit Semikolon &amp; Umlauten ✓ Trennzeichen automatisch erkannt ✓ kostenlos, Daten bleiben lokal.">
 <meta property="og:url" content="https://toolyfix.de/tools/csv-zu-json">
+<meta property="og:image" content="https://toolyfix.de/assets/og/csv-zu-json.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CSV in JSON umwandeln: Konverter online | Toolyfix">
+<meta name="twitter:description" content="CSV in JSON umwandeln und JSON in CSV ✓ Excel-Export mit Semikolon &amp; Umlauten ✓ Trennzeichen automatisch erkannt ✓ kostenlos, Daten bleiben lokal.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/csv-zu-json.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "CSV in JSON umwandeln", "url": "https://toolyfix.de/tools/csv-zu-json", "description": "CSV in JSON umwandeln und JSON in CSV ✓ Excel-Export mit Semikolon & Umlauten ✓ Trennzeichen automatisch erkannt ✓ kostenlos, Daten bleiben lokal.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/csv-zu-json.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "CSV in JSON umwandeln", "item": "https://toolyfix.de/tools/csv-zu-json"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist der Konverter kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, ohne Anmeldung und ohne Begrenzung der Nutzung."}}, {"@type": "Question", "name": "Wird meine Datei hochgeladen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Datei wird nur in deinem Browser gelesen."}}, {"@type": "Question", "name": "Kann ich Excel-Dateien (.xlsx) direkt verwenden?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, das Tool liest CSV und Text. Speichere deine Excel-Tabelle zuvor über „Speichern unter“ als CSV, am besten als „CSV UTF-8“."}}, {"@type": "Question", "name": "Warum steht in meinem JSON alles in Anführungszeichen?", "acceptedAnswer": {"@type": "Answer", "text": "Dann ist „Zahlen und true/false erkennen“ deaktiviert, oder die Werte enthalten Zeichen, die nicht als Zahl lesbar sind, etwa Währungssymbole oder Leerzeichen innerhalb der Zahl."}}, {"@type": "Question", "name": "Wie gehe ich mit Datumsangaben um?", "acceptedAnswer": {"@type": "Answer", "text": "Datumswerte bleiben Text, weil JSON kein eigenes Datumsformat besitzt. Verwende nach Möglichkeit das internationale Format JJJJ-MM-TT, das sich in vielen Programmen eindeutig lesen lässt."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -56,7 +69,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.site-header,.site-footer,.tf-related,.tf-intro,.tf-wrap>h1,.tf-article,.tf-noprint,.toast{display:none!important}body{background:#fff}.tf-wrap{padding:0;max-width:none}}
-
 .mt{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
 .mt button.on{background:var(--blue);color:#fff}
 .hid{display:none}
@@ -70,8 +82,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .tw th,.tw td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:5px 8px;text-align:left;white-space:nowrap}
 .tw th{background:#eef1f6;position:sticky;top:0}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F9VY193ZMP');</script>
 </head>
 <body>
 <header class="site-header">
@@ -82,8 +92,9 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 </header>
 <main>
 <div class="tf-wrap">
+<p class="tf-crumb"><a href="/">Toolyfix</a> / CSV in JSON umwandeln</p>
 <h1>CSV in JSON umwandeln</h1>
-<p class="tf-intro">Konvertiere CSV-Dateien aus Excel oder Datenbanken in JSON und JSON zurück in CSV. Trennzeichen, Zahlenformat und Kodierung stellst du passend für deutsche Dateien ein.</p>
+<p class="tf-intro">Du hast eine CSV aus Excel und brauchst JSON für deine App oder API? Einfügen, Trennzeichen wird erkannt, fertiges JSON kopieren. Umgekehrt geht es auch.</p>
 <nav class="tf-related" aria-label="Passende Tools"><b>Passende Tools:</b><a href="/tools/json-formatter">JSON-Formatter</a><a href="/tools/base64-kodieren-dekodieren">Base64 Kodieren &amp; Dekodieren</a><a href="/tools/alphabetisch-sortieren">Alphabetisch Sortieren</a><a href="/tools/balkendiagramm-erstellen">Balkendiagramm Erstellen</a><a href="/tools/zeichenzaehler">Zeichenzähler</a></nav>
 
 <div class="mt tf-noprint">
@@ -239,10 +250,12 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -355,5 +368,6 @@ function mode(a){$('sA').classList.toggle('hid',!a);$('sB').classList.toggle('hi
 $('m1').onclick=function(){mode(true)};$('m2').onclick=function(){mode(false)};
 
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

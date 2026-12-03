@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ASCII Art Generator & Code Decoder – Text & Bild Umwandeln | Toolyfix</title>
-<meta name="description" content="Kostenloser ASCII Art Generator: Text oder Bild in ASCII-Art umwandeln, plus ASCII-Code Decoder für Dezimal, Hex und Binär. Direkt im Browser.">
+<!-- tf:seo -->
+<title>ASCII Art Generator: Text &amp; Bild in ASCII umwandeln | Toolyfix</title>
+<meta name="description" content="Text oder Foto in ASCII-Art verwandeln ✓ Banner für Code, Chat &amp; Discord ✓ ASCII-Code Tabelle: Text in Dezimal, Hex &amp; Binär ✓ kostenlos im Browser.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/ascii-art-generator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="ASCII Art Generator: Text &amp; Bild in ASCII umwandeln | Toolyfix">
+<meta property="og:description" content="Text oder Foto in ASCII-Art verwandeln ✓ Banner für Code, Chat &amp; Discord ✓ ASCII-Code Tabelle: Text in Dezimal, Hex &amp; Binär ✓ kostenlos im Browser.">
+<meta property="og:url" content="https://toolyfix.de/tools/ascii-art-generator">
+<meta property="og:image" content="https://toolyfix.de/assets/og/ascii-art-generator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ASCII Art Generator: Text &amp; Bild in ASCII umwandeln | Toolyfix">
+<meta name="twitter:description" content="Text oder Foto in ASCII-Art verwandeln ✓ Banner für Code, Chat &amp; Discord ✓ ASCII-Code Tabelle: Text in Dezimal, Hex &amp; Binär ✓ kostenlos im Browser.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/ascii-art-generator.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "ASCII Art Generator", "url": "https://toolyfix.de/tools/ascii-art-generator", "description": "Text oder Foto in ASCII-Art verwandeln ✓ Banner für Code, Chat & Discord ✓ ASCII-Code Tabelle: Text in Dezimal, Hex & Binär ✓ kostenlos im Browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/ascii-art-generator.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "ASCII Art Generator", "item": "https://toolyfix.de/tools/ascii-art-generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie mache ich aus einem Bild ASCII Art?", "acceptedAnswer": {"@type": "Answer", "text": "Im Modus „Bild zu ASCII“ ein Foto hochladen, die Breite einstellen und das Ergebnis kopieren oder als .txt herunterladen."}}, {"@type": "Question", "name": "Warum ist mein ASCII Banner verschoben?", "acceptedAnswer": {"@type": "Answer", "text": "Die Schrift hat keine feste Zeichenbreite. Setze das Banner in einen Code-Block oder nutze eine Monospace-Schrift."}}, {"@type": "Question", "name": "Welcher ASCII-Code ist A?", "acceptedAnswer": {"@type": "Answer", "text": "A hat den Dezimalwert 65, hexadezimal 41 und binär 01000001."}}, {"@type": "Question", "name": "Gehören Umlaute zu ASCII?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Ä, Ö, Ü und ß sind nicht im klassischen ASCII enthalten, sondern in erweiterten Zeichensätzen wie UTF-8."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,7 +37,6 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .mode-toggle { display: flex; gap: 8px; margin-bottom: 20px; }
   .mode-btn {
     padding: 10px 16px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -37,25 +45,21 @@
   .mode-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
   .mode-panel { display: none; }
   .mode-panel.active { display: block; }
-
   .options-row { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin: 16px 0; }
   .options-row label { font-size: 0.85rem; color: var(--ink-soft); }
   .options-row input[type="range"] { width: 160px; accent-color: var(--primary); vertical-align: middle; }
-
   .switch { position: relative; width: 44px; height: 24px; display: inline-block; vertical-align: middle; }
   .switch input { opacity: 0; width: 0; height: 0; }
   .slider-switch { position: absolute; inset: 0; background: var(--border); border-radius: 24px; cursor: pointer; transition: 0.15s; }
   .slider-switch::before { content: ""; position: absolute; height: 18px; width: 18px; left: 3px; top: 3px; background: white; border-radius: 50%; transition: 0.15s; }
   input:checked + .slider-switch { background: var(--primary); }
   input:checked + .slider-switch::before { transform: translateX(20px); }
-
   .dropzone {
     border: 2px dashed var(--border); border-radius: var(--radius); padding: 28px 20px;
     text-align: center; cursor: pointer; margin-bottom: 16px;
   }
   .dropzone.dragover { border-color: var(--primary); background: var(--accent-soft); }
   #imgFileInput { display: none; }
-
   #asciiOutput {
     background: #0b0e11; color: #e6e6e6; border-radius: var(--radius); padding: 16px;
     font-family: 'JetBrains Mono', 'Menlo', monospace; font-size: 6px; line-height: 6px;
@@ -81,8 +85,8 @@
     <h1>ASCII Art Generator</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/bild-komprimieren.html">🖼️ Bilder Komprimieren</a>
-      <a href="/tools/fallkonverter.html">Aa Fallkonverter</a>
+      <a href="/tools/bild-komprimieren">🖼️ Bilder Komprimieren</a>
+      <a href="/tools/fallkonverter">Aa Fallkonverter</a>
     </div>
 
     <p>Wandle Text in große ASCII-Banner um, konvertiere ein Foto direkt in ASCII-Art, oder nutze den ASCII-Code Decoder, um Text in Zahlencodes umzuwandeln und zurück. Alles läuft im Browser.</p>
@@ -154,37 +158,70 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>ASCII Art online erstellen: aus Text oder aus einem Foto</h2>
-      <p>ASCII-Art ist Bildkunst, die ausschließlich aus Text-Zeichen besteht – ursprünglich entstanden in den Anfangszeiten der Computertechnik, als Bildschirme und Drucker nur Text darstellen konnten. Dieser Generator bietet zwei Modi: Im Textmodus wandelst du ein Wort oder einen kurzen Satz in ein großes, aus Zeichen aufgebautes Banner um, das sich gut für Textdateien, Terminal-Ausgaben, Code-Kommentare oder Retro-Design eignet. Im Bildmodus konvertierst du ein echtes Foto in ein ASCII-Kunstwerk, bei dem jedes Zeichen die Helligkeit eines Bildbereichs repräsentiert.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So erstellst du ASCII Art:</b> Im Reiter „Text zu ASCII“ ein Wort eingeben und das Banner kopieren. Im Reiter „Bild zu ASCII“ ein Foto hochladen, Breite einstellen und als .txt speichern.</p>
+<h2>Was ist ASCII Art?</h2>
+<p>ASCII Art ist ein Bild, das nur aus Tastaturzeichen wie #, @, / und Punkten besteht. Die Technik stammt aus der Zeit, als Bildschirme und Drucker nur Text darstellen konnten. Heute ist sie Kult in Programmcode, Terminal-Programmen, Foren und Chats.</p>
 
-      <h2>Wie funktioniert die Umwandlung technisch?</h2>
-      <p>Bei beiden Modi funktioniert die Umwandlung nach demselben Prinzip: Das Bild (oder der gerenderte Text) wird auf ein Raster aus Zellen heruntergerechnet, und für jede Zelle wird die durchschnittliche Helligkeit ermittelt. Anschließend wird jeder Helligkeitsstufe ein passendes Zeichen aus einer Skala zugeordnet – von dichten, dunklen Zeichen wie "@" und "#" für dunkle Bereiche bis zu Leerzeichen für sehr helle Bereiche. Je feiner das Raster (mehr Zeichen Breite), desto detailreicher wird das Ergebnis, allerdings auch länger und schwerer lesbar bei kleiner Darstellung.</p>
+<h2>3 Modi in 1 Tool</h2>
+<table>
+<tr><th>Modus</th><th>Was er macht</th><th>Typischer Einsatz</th></tr>
+<tr><td>Text zu ASCII</td><td>Wort wird zu großem Zeichen-Banner</td><td>README, Code-Kommentar, Discord</td></tr>
+<tr><td>Bild zu ASCII</td><td>Foto wird zu Zeichenbild</td><td>Retro-Kunst, Profilbild, Geschenk</td></tr>
+<tr><td>ASCII-Code Decoder</td><td>Text ↔ Zahlencodes</td><td>Informatik, Rätsel, Debugging</td></tr>
+</table>
 
-      <h2>Die passende Breite wählen</h2>
-      <p>Eine geringere Zeichenbreite (40 bis 80 Zeichen) eignet sich gut für einfache Formen, Logos oder Textbanner, die auch in einer normalen Konsole oder E-Mail noch lesbar bleiben sollen. Eine höhere Breite (150 bis 220 Zeichen) liefert deutlich mehr Bilddetails, benötigt aber eine breite Textanzeige oder eine kleine Schriftgröße, um das Gesamtbild zu erkennen – am besten betrachtest du sehr breite ASCII-Kunstwerke in einem Text-Editor mit deaktiviertem Zeilenumbruch.</p>
+<h2>Bild in ASCII umwandeln: so wird es gut</h2>
+<p>Das Tool teilt dein Foto in ein Raster und ersetzt jede Zelle durch ein Zeichen. Dunkle Stellen werden zu dichten Zeichen wie @ oder #, helle zu Punkten oder Leerzeichen.</p>
+<h3>Die richtige Breite wählen</h3>
+<ul>
+<li><b>40 bis 80 Zeichen:</b> Für einfache Motive, Logos und Chats. Bleibt auch auf dem Handy lesbar.</li>
+<li><b>100 bis 150 Zeichen:</b> Guter Kompromiss für Porträts und Tiere.</li>
+<li><b>150+ Zeichen:</b> Viele Details, aber nur in einem Texteditor mit kleiner Schrift und ohne Zeilenumbruch gut sichtbar.</li>
+</ul>
+<h3>Welche Fotos am besten funktionieren</h3>
+<p>Am besten klappt es mit klarem Motiv, hohem Kontrast und ruhigem Hintergrund. Ein Porträt vor heller Wand wird viel besser als ein Gruppenfoto im Wald. Stell den Hintergrund vorher mit <a href="/tools/hintergrund-entfernen">Hintergrund entfernen</a> frei, dann wirkt das Ergebnis deutlich klarer.</p>
+<h3>Invertieren für dunkle Hintergründe</h3>
+<p>Auf schwarzem Hintergrund, etwa im Terminal oder im Dark Mode, wirken die Zeichen umgekehrt. Mit „Invertieren“ tauschst du Hell und Dunkel, damit das Bild dort richtig aussieht.</p>
 
-      <h2>Wann ist "Invertieren" sinnvoll?</h2>
-      <p>Standardmäßig werden dunkle Bildbereiche mit dichten Zeichen dargestellt, passend für eine helle Anzeige mit dunklem Text. Wenn du das Ergebnis dagegen auf einem dunklen Hintergrund verwenden möchtest (zum Beispiel in einem Terminal mit dunklem Farbschema), kehrt die Invertieren-Option die Zuordnung um, sodass helle Bildbereiche zu dichten Zeichen werden und das Bild auf dunklem Grund korrekt "positiv" statt wie ein Fotonegativ wirkt.</p>
+<h2>ASCII Banner im Code und auf Discord verwenden</h2>
+<p>Damit das Banner nicht verrutscht, braucht es eine Schrift mit fester Zeichenbreite, eine sogenannte Monospace-Schrift.</p>
+<ul>
+<li><b>Discord, Slack, GitHub:</b> Banner zwischen 3 Backticks setzen, also <code>```</code> davor und danach.</li>
+<li><b>Programmcode:</b> In einen Kommentarblock einfügen, etwa nach <code>/*</code> oder vor jede Zeile <code>#</code>.</li>
+<li><b>E-Mail:</b> Nur als Nur-Text-Mail sinnvoll, in HTML-Mails verschiebt sich die Schrift oft.</li>
+<li><b>WhatsApp:</b> Funktioniert mit 3 Backticks, aber nur bei schmalen Bannern.</li>
+</ul>
 
-      <h2>Wofür wird ASCII-Art heute noch genutzt?</h2>
-      <p>Auch wenn moderne Bildschirme längst hochauflösende Grafik darstellen können, hat ASCII-Art bis heute ihren Platz: als Signatur oder Banner in Textdateien und READMEs auf GitHub, als nostalgisches Gestaltungselement in Retro-Designs, als kreative Spielerei in Terminalprogrammen, oder einfach zum Spaß, um zu sehen, wie ein eigenes Foto als reine Zeichenkunst aussieht.</p>
+<h2>ASCII-Code Tabelle: Text in Zahlen umwandeln</h2>
+<p>Jedes Zeichen hat im ASCII-Standard eine feste Nummer zwischen 0 und 127. Der Decoder wandelt Text in diese Codes und zurück, wahlweise als Dezimal, Hexadezimal oder Binär.</p>
+<table>
+<tr><th>Zeichen</th><th>Dezimal</th><th>Hex</th><th>Binär</th></tr>
+<tr><td>A</td><td>65</td><td>41</td><td>01000001</td></tr>
+<tr><td>a</td><td>97</td><td>61</td><td>01100001</td></tr>
+<tr><td>0</td><td>48</td><td>30</td><td>00110000</td></tr>
+<tr><td>Leerzeichen</td><td>32</td><td>20</td><td>00100000</td></tr>
+<tr><td>!</td><td>33</td><td>21</td><td>00100001</td></tr>
+</table>
+<p>Merke: Groß- und Kleinbuchstaben liegen genau 32 Stellen auseinander. Umlaute wie ä und das ß gehören nicht zum klassischen ASCII, sie werden heute in UTF-8 mit 2 Bytes gespeichert. Für die Umrechnung ganzer Texte in Nullen und Einsen eignet sich der <a href="/tools/binaer-uebersetzer">Binär Übersetzer</a>.</p>
 
-      <h2>Text-Banner in eigene Projekte einbinden</h2>
-      <p>Ein per Textmodus erstelltes ASCII-Banner eignet sich gut als Kopfzeile in Code-Dateien, Konfigurationsdateien oder Terminal-Begrüßungsnachrichten (zum Beispiel in einer .bashrc-Datei). Da das Ergebnis reiner Text ist, kannst du es direkt in jede Textdatei einfügen, ohne dass eine Bilddatei oder Schriftart mitgeliefert werden muss.</p>
+<h2>Speichern und teilen</h2>
+<p>Mit „Kopieren“ landet das Ergebnis in der Zwischenablage, mit „Als .txt herunterladen“ bekommst du eine Textdatei. Öffne sie in einem Editor wie Notepad++ oder VS Code und schalte den Zeilenumbruch aus, dann siehst du das ganze Bild.</p>
 
-      <h2>ASCII-Code Decoder: Text in Zahlen umwandeln und zurück</h2>
-      <p>Neben der visuellen ASCII-Art bietet dieses Tool auch einen klassischen ASCII-Code Decoder: Er wandelt Text in die zugehörigen ASCII-Zahlencodes um (zum Beispiel wird aus "A" die Zahl 65) und umgekehrt auch Zahlencodes zurück in lesbaren Text. Das ist ein völlig anderes Konzept als die ASCII-Kunst weiter oben – hier geht es nicht um ein Bild aus Zeichen, sondern um die numerische Darstellung einzelner Buchstaben, wie sie Computer intern verwenden.</p>
-
-      <h2>Dezimal, Hexadezimal oder Binär</h2>
-      <p>Jedes Zeichen lässt sich in drei gängigen Zahlensystemen darstellen: <strong>Dezimal</strong> (das gewohnte Zehnersystem, z. B. 72 für "H"), <strong>Hexadezimal</strong> (Basis 16, häufig in der Programmierung verwendet, z. B. 48 für "H"), und <strong>Binär</strong> (Basis 2, die reine Nullen-und-Einsen-Darstellung, die Computer direkt verarbeiten, z. B. 01001000 für "H"). Wähle das gewünschte System aus, bevor du umwandelst oder decodierst.</p>
-
-      <h2>Wofür wird ein ASCII-Code-Decoder gebraucht?</h2>
-      <p>ASCII-Codes werden in der Informatik-Ausbildung häufig genutzt, um zu verstehen, wie Computer Text intern als Zahlen speichern. Auch beim Debuggen von Programmierproblemen (etwa unerwarteten Zeichen in einer Datei), beim Arbeiten mit Low-Level-Protokollen, oder einfach aus Neugier, welcher Zahlencode hinter einem bestimmten Zeichen steckt, ist ein schneller Decoder praktisch, ohne eine Tabelle nachschlagen zu müssen.</p>
-
-      <h2>Datenschutz</h2>
-      <p>Text und Bilder werden ausschließlich lokal in deinem Browser verarbeitet. Es findet keine Übertragung an einen Server statt.</p>
-    </article>
+<h2>Datenschutz</h2>
+<p>Fotos werden direkt in deinem Browser verarbeitet. Kein Bild wird hochgeladen.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie mache ich aus einem Bild ASCII Art?</h3>
+<p>Im Modus „Bild zu ASCII“ ein Foto hochladen, die Breite einstellen und das Ergebnis kopieren oder als .txt herunterladen.</p>
+<h3>Warum ist mein ASCII Banner verschoben?</h3>
+<p>Die Schrift hat keine feste Zeichenbreite. Setze das Banner in einen Code-Block oder nutze eine Monospace-Schrift.</p>
+<h3>Welcher ASCII-Code ist A?</h3>
+<p>A hat den Dezimalwert 65, hexadezimal 41 und binär 01000001.</p>
+<h3>Gehören Umlaute zu ASCII?</h3>
+<p>Nein. Ä, Ö, Ü und ß sind nicht im klassischen ASCII enthalten, sondern in erweiterten Zeichensätzen wie UTF-8.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -192,10 +229,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -377,5 +416,6 @@ document.getElementById('decodeBtn').addEventListener('click', () => {
 });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

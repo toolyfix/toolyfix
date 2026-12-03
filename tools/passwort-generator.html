@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Passwort-Generator – Sichere Passwörter erstellen | Toolyfix</title>
-<meta name="description" content="Kostenloser Passwort-Generator. Erstelle sichere, zufällige Passwörter mit einstellbarer Länge und Zeichenarten – direkt im Browser.">
+<!-- tf:seo -->
+<title>Passwort Generator: sicheres Passwort erstellen | Toolyfix</title>
+<meta name="description" content="Sicheres Passwort in 1 Sekunde ✓ Länge &amp; Zeichen frei wählbar ✓ Stärke-Anzeige ✓ wird nur in deinem Browser erzeugt, nie gespeichert ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/passwort-generator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Passwort Generator: sicheres Passwort erstellen | Toolyfix">
+<meta property="og:description" content="Sicheres Passwort in 1 Sekunde ✓ Länge &amp; Zeichen frei wählbar ✓ Stärke-Anzeige ✓ wird nur in deinem Browser erzeugt, nie gespeichert ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/passwort-generator">
+<meta property="og:image" content="https://toolyfix.de/assets/og/passwort-generator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Passwort Generator: sicheres Passwort erstellen | Toolyfix">
+<meta name="twitter:description" content="Sicheres Passwort in 1 Sekunde ✓ Länge &amp; Zeichen frei wählbar ✓ Stärke-Anzeige ✓ wird nur in deinem Browser erzeugt, nie gespeichert ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/passwort-generator.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Passwort Generator", "url": "https://toolyfix.de/tools/passwort-generator", "description": "Sicheres Passwort in 1 Sekunde ✓ Länge & Zeichen frei wählbar ✓ Stärke-Anzeige ✓ wird nur in deinem Browser erzeugt, nie gespeichert ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/passwort-generator.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Passwort Generator", "item": "https://toolyfix.de/tools/passwort-generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist der Passwort Generator sicher?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Er nutzt den kryptografischen Zufallsgenerator deines Browsers und erzeugt das Passwort lokal. Nichts wird gesendet oder gespeichert."}}, {"@type": "Question", "name": "Wie lang sollte ein Passwort 2026 sein?", "acceptedAnswer": {"@type": "Answer", "text": "Mindestens 12, besser 16 Zeichen mit Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen. Für E-Mail und Banking 20 Zeichen oder eine lange Passphrase."}}, {"@type": "Question", "name": "Warum werden I, l, 1, O und 0 weggelassen?", "acceptedAnswer": {"@type": "Answer", "text": "Diese Zeichen sehen sich in vielen Schriften zum Verwechseln ähnlich. Ohne sie lässt sich das Passwort fehlerfrei abtippen."}}, {"@type": "Question", "name": "Sollte ich Passwörter regelmäßig ändern?", "acceptedAnswer": {"@type": "Answer", "text": "Nur wenn es einen Anlass gibt, etwa ein Datenleck. Wichtiger sind lange, einzigartige Passwörter und Zwei-Faktor-Authentifizierung."}}, {"@type": "Question", "name": "Was mache ich, wenn eine Seite Sonderzeichen nicht erlaubt?", "acceptedAnswer": {"@type": "Answer", "text": "Sonderzeichen abwählen und die Länge um 2 bis 4 Zeichen erhöhen. So bleibt das Passwort ähnlich stark."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -22,17 +31,31 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <style>
-  #result { font-family: 'Menlo', 'Consolas', monospace; font-size: 1.3rem; text-align: center; padding: 20px; letter-spacing: 1px; word-break: break-all; }
-  .option-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--border); }
-  .option-row:last-child { border-bottom: none; }
-  .length-value { font-weight: 600; color: var(--primary); }
-  input[type="range"] { width: 100%; accent-color: var(--primary); }
-  .switch { position: relative; width: 44px; height: 24px; }
-  .switch input { opacity: 0; width: 0; height: 0; }
-  .slider { position: absolute; inset: 0; background: var(--border); border-radius: 24px; cursor: pointer; transition: 0.15s; }
-  .slider::before { content: ""; position: absolute; height: 18px; width: 18px; left: 3px; top: 3px; background: white; border-radius: 50%; transition: 0.15s; }
-  input:checked + .slider { background: var(--primary); }
-  input:checked + .slider::before { transform: translateX(20px); }
+.tfx-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-top:18px}
+.tfx-st{background:#f4f6fa;border-radius:10px;padding:10px 12px}
+.tfx-st b{display:block;font-family:'Space Grotesk',sans-serif;font-size:1.45rem;color:var(--primary);line-height:1.2}
+.tfx-st span{font-size:.8rem;color:var(--ink-soft)}
+.tfx-st.main{background:var(--primary)}.tfx-st.main b,.tfx-st.main span{color:#fff}
+.tfx-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tfx-btn{font:inherit;font-weight:600;font-size:.92rem;padding:9px 14px;border-radius:8px;border:1px solid var(--primary);background:#fff;color:var(--primary);cursor:pointer}
+.tfx-btn:hover{background:#eef1f6}.tfx-btn.pri{background:var(--primary);color:#fff}.tfx-btn.on{background:var(--primary);color:#fff}
+.tfx-btn:focus-visible,.tool-panel textarea:focus-visible,.tool-panel input:focus-visible,.tool-panel select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.tool-panel textarea{width:100%;min-height:200px;padding:12px;border:1px solid #c9c9bf;border-radius:8px;font:inherit;font-size:1rem;resize:vertical;background:#fff;color:var(--ink)}
+.tool-panel textarea.mono,.tfx-out.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9rem}
+.tfx-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:12px}
+.tfx-row label{font-size:.9rem;display:flex;gap:6px;align-items:center}
+.tfx-row select,.tfx-row input[type=number]{width:auto;padding:7px 10px;border:1px solid #c9c9bf;border-radius:8px;font:inherit}
+.tfx-msg{margin-top:12px;padding:10px 12px;border-radius:8px;font-size:.92rem;display:none}
+.tfx-msg.ok{display:block;background:#e7f4ec;color:#1f5e3b}.tfx-msg.bad{display:block;background:#fbe9e7;color:#8c1d13}
+.tfx-out{white-space:pre-wrap;word-break:break-word;background:#f9f9f6;border:1px solid var(--border);border-radius:8px;padding:12px;min-height:60px;margin-top:12px;max-height:520px;overflow:auto}
+.tfx-bar{height:10px;background:#e8e8df;border-radius:9px;overflow:hidden;margin:6px 0}
+.tfx-bar i{display:block;height:100%;border-radius:9px;background:var(--primary);transition:width .2s}
+.tfx-kw{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tfx-kw span{background:#eef1f6;border-radius:999px;padding:3px 10px;font-size:.85rem}
+.tfx-pw{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:1.25rem;word-break:break-all;background:#f9f9f6;border:1px solid var(--border);border-radius:8px;padding:14px;display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:8px}
+.tfx-pw button{flex:none}
+.tfx-toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--primary);color:#fff;padding:8px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.tfx-toast.on{opacity:1}
 </style>
 </head>
 <body>
@@ -48,49 +71,89 @@
 
 <main class="tool-page">
   <div class="container">
-    <p class="breadcrumb"><a href="/">Toolyfix</a> / Passwort-Generator</p>
-    <h1>Passwort-Generator</h1>
-    <p>Erstelle ein sicheres, zufälliges Passwort mit den Einstellungen deiner Wahl.</p>
-
+    <p class="breadcrumb"><a href="/">Toolyfix</a> / Passwort Generator</p>
+    <h1>Passwort Generator</h1>
+    <p>Brauchst du ein neues Passwort, das niemand errät? Länge wählen, Zeichen festlegen und das sichere Passwort kopieren. Es wird nur in deinem Browser erzeugt und nirgends gespeichert.</p>
     <div class="tool-panel">
-      <div class="tool-panel" id="result">Klicke auf "Passwort erstellen"</div>
-
-      <div class="field-row">
-        <button class="btn btn-primary" id="generateBtn">Passwort erstellen</button>
-        <button class="btn btn-ghost" id="copyBtn">Kopieren</button>
+      <div class="tfx-pw"><span id="pw" aria-live="polite">…</span><button class="tfx-btn pri" id="copyBtn" type="button">Kopieren</button></div>
+      <div class="tfx-bar"><i id="meter" style="width:0"></i></div>
+      <p id="strength" style="margin:0;font-size:.92rem"></p>
+      <div class="tfx-row">
+        <label for="length">Länge: <b id="lengthValue">16</b></label>
+        <input type="range" id="length" min="6" max="64" value="16" style="flex:1;min-width:180px">
       </div>
-
-      <div style="margin-top: 24px;">
-        <div class="option-row">
-          <label for="length">Länge</label>
-          <span class="length-value"><span id="lengthValue">16</span> Zeichen</span>
-        </div>
-        <input type="range" id="length" min="6" max="64" value="16">
-
-        <div class="option-row">
-          <label for="uppercase">Großbuchstaben (A–Z)</label>
-          <label class="switch"><input type="checkbox" id="uppercase" checked><span class="slider"></span></label>
-        </div>
-        <div class="option-row">
-          <label for="lowercase">Kleinbuchstaben (a–z)</label>
-          <label class="switch"><input type="checkbox" id="lowercase" checked><span class="slider"></span></label>
-        </div>
-        <div class="option-row">
-          <label for="numbers">Zahlen (0–9)</label>
-          <label class="switch"><input type="checkbox" id="numbers" checked><span class="slider"></span></label>
-        </div>
-        <div class="option-row">
-          <label for="symbols">Sonderzeichen (!@#$%)</label>
-          <label class="switch"><input type="checkbox" id="symbols"><span class="slider"></span></label>
-        </div>
+      <div class="tfx-row">
+        <label><input type="checkbox" id="uppercase" checked> Großbuchstaben (A bis Z)</label>
+        <label><input type="checkbox" id="lowercase" checked> Kleinbuchstaben (a bis z)</label>
+        <label><input type="checkbox" id="numbers" checked> Zahlen (0 bis 9)</label>
+        <label><input type="checkbox" id="symbols" checked> Sonderzeichen (!@#$%)</label>
+        <label><input type="checkbox" id="similar" checked> Verwechselbare Zeichen weglassen (I, l, 1, O, 0)</label>
       </div>
+      <div class="tfx-btns">
+        <button class="tfx-btn pri" id="generateBtn" type="button">Neues Passwort erstellen</button>
+        <button class="tfx-btn" id="multiBtn" type="button">5 Passwörter auf einmal</button>
+      </div>
+      <pre class="tfx-out mono" id="multi" hidden></pre>
     </div>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>Sicheres Passwort in 3 Schritten:</b> Länge auf mindestens 14 Zeichen stellen, alle 4 Zeichenarten aktiv lassen und auf „Kopieren“ klicken. Die Anzeige darunter zeigt dir, wie stark das Passwort ist.</p>
+<h2>Wie sicher ist das erzeugte Passwort?</h2>
+<p>Das Passwort wird mit dem kryptografischen Zufallsgenerator deines Browsers erzeugt, derselben Technik, die auch beim Online-Banking zum Einsatz kommt. Es gibt kein Muster, keinen Bezug zu dir und keine Kopie auf einem Server.</p>
+<p>Zusätzlich sorgt das Tool dafür, dass aus jeder gewählten Zeichenart mindestens 1 Zeichen enthalten ist. Viele Webseiten verlangen genau das, etwa „mindestens 1 Zahl und 1 Sonderzeichen“.</p>
 
-    <section class="explainer">
-      <h2>Was macht ein Passwort sicher?</h2>
-      <p>Ein sicheres Passwort ist lang (mindestens 12–16 Zeichen) und zufällig – also nicht aus echten Wörtern oder persönlichen Daten zusammengesetzt. Je mehr Zeichenarten (Groß-, Kleinbuchstaben, Zahlen, Sonderzeichen) verwendet werden, desto schwerer ist es zu erraten.</p>
-      <p>Dieses Passwort wird lokal in deinem Browser erzeugt und niemals an einen Server gesendet oder gespeichert.</p>
-    </section>
+<h2>Welche Länge ist sicher genug?</h2>
+<p>Für die meisten Konten reichen 14 bis 16 Zeichen mit allen Zeichenarten. Für E-Mail, Passwort-Manager und Banking nimmst du 20 oder mehr. Die Länge ist dabei wichtiger als exotische Sonderzeichen.</p>
+<table>
+<tr><th>Länge (alle Zeichenarten)</th><th>Stärke</th><th>Geeignet für</th></tr>
+<tr><td>8 Zeichen</td><td>Schwach bis mittel</td><td>Nur noch für unwichtige Konten</td></tr>
+<tr><td>12 Zeichen</td><td>Stark</td><td>Foren, Newsletter, Shops</td></tr>
+<tr><td>16 Zeichen</td><td>Sehr stark</td><td>Social Media, Cloud, Arbeitskonten</td></tr>
+<tr><td>20+ Zeichen</td><td>Sehr stark</td><td>E-Mail, Banking, Master-Passwort</td></tr>
+</table>
+<p>Die Stärkeanzeige rechnet mit der sogenannten Entropie in Bit. Jedes zusätzliche Bit verdoppelt die Zahl der Versuche, die ein Angreifer bräuchte. Ab etwa 80 Bit gilt ein zufälliges Passwort heute als praktisch nicht knackbar.</p>
+
+<h2>Die Einstellungen erklärt</h2>
+<ul>
+<li><b>Großbuchstaben, Kleinbuchstaben, Zahlen, Sonderzeichen:</b> Je mehr Zeichenarten, desto stärker bei gleicher Länge. Schalte nur dann etwas ab, wenn eine Webseite bestimmte Zeichen nicht akzeptiert.</li>
+<li><b>Verwechselbare Zeichen weglassen:</b> I, l, 1, O und 0 sehen in vielen Schriften gleich aus. Lass das Häkchen an, wenn du das Passwort abtippen oder vorlesen musst, etwa beim WLAN-Schlüssel.</li>
+<li><b>5 Passwörter auf einmal:</b> Praktisch, wenn du mehrere Konten neu absicherst oder dir das schönste Passwort aussuchen willst.</li>
+</ul>
+
+<h2>Diese Passwörter knacken Angreifer in Sekunden</h2>
+<p>Gestohlene Passwortlisten zeigen jedes Jahr dieselben Muster. Vermeide unbedingt:</p>
+<ul>
+<li>Zahlenfolgen wie 123456 oder 111111</li>
+<li>Wörter wie „passwort“, „hallo“ oder „schatz“, auch mit angehängter 1 oder !</li>
+<li>Namen von Partner, Kindern oder Haustieren und Geburtsdaten</li>
+<li>Tastaturmuster wie qwertz oder asdf</li>
+<li>Dasselbe Passwort für mehrere Konten</li>
+</ul>
+<p>Der letzte Punkt ist der gefährlichste. Wird 1 Shop gehackt, probieren Angreifer die Daten automatisch bei E-Mail, Amazon und PayPal aus. Darum gilt: für jedes Konto ein eigenes Passwort.</p>
+
+<h2>Wie merke ich mir so viele Passwörter?</h2>
+<p>Gar nicht, das übernimmt ein Passwort-Manager. Er speichert alle Passwörter verschlüsselt und füllt sie automatisch aus. Du merkst dir nur noch 1 starkes Master-Passwort. Gute Optionen sind der eingebaute Manager in deinem Browser oder Smartphone sowie eigenständige Programme wie Bitwarden, KeePass oder 1Password.</p>
+<h3>Master-Passwort als Passphrase</h3>
+<p>Für das eine Passwort, das du dir merken musst, eignet sich ein Satz aus 5 bis 6 zufälligen Wörtern, etwa „Kaktus-Regen-Fahrrad-Wolke-Senf“. Das ist lang, gut zu merken und trotzdem schwer zu erraten. Wichtig: Die Wörter müssen wirklich zufällig sein, kein Liedtext und kein Zitat.</p>
+
+<h2>Zusätzlicher Schutz: Zwei-Faktor-Authentifizierung</h2>
+<p>Schalte bei wichtigen Konten die Zwei-Faktor-Authentifizierung (2FA) ein. Dann reicht das Passwort allein nicht, es braucht zusätzlich einen Code aus einer App oder per SMS. Auch das Bundesamt für Sicherheit in der Informationstechnik (BSI) empfiehlt 2FA überall dort, wo sie angeboten wird.</p>
+
+<h2>Datenschutz</h2>
+<p>Das Passwort entsteht ausschließlich in deinem Browser. Es wird nicht übertragen, nicht gespeichert und nicht protokolliert. Sobald du die Seite schließt, ist es weg. Kopiere es deshalb direkt in deinen Passwort-Manager.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Ist der Passwort Generator sicher?</h3>
+<p>Ja. Er nutzt den kryptografischen Zufallsgenerator deines Browsers und erzeugt das Passwort lokal. Nichts wird gesendet oder gespeichert.</p>
+<h3>Wie lang sollte ein Passwort 2026 sein?</h3>
+<p>Mindestens 12, besser 16 Zeichen mit Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen. Für E-Mail und Banking 20 Zeichen oder eine lange Passphrase.</p>
+<h3>Warum werden I, l, 1, O und 0 weggelassen?</h3>
+<p>Diese Zeichen sehen sich in vielen Schriften zum Verwechseln ähnlich. Ohne sie lässt sich das Passwort fehlerfrei abtippen.</p>
+<h3>Sollte ich Passwörter regelmäßig ändern?</h3>
+<p>Nur wenn es einen Anlass gibt, etwa ein Datenleck. Wichtiger sind lange, einzigartige Passwörter und Zwei-Faktor-Authentifizierung.</p>
+<h3>Was mache ich, wenn eine Seite Sonderzeichen nicht erlaubt?</h3>
+<p>Sonderzeichen abwählen und die Länge um 2 bis 4 Zeichen erhöhen. So bleibt das Passwort ähnlich stark.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -98,58 +161,40 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
 </footer>
 
+
+
+<div class="tfx-toast" id="tfxToast" role="status" aria-live="polite"></div>
 <script>
-const lengthInput = document.getElementById('length');
-const lengthValue = document.getElementById('lengthValue');
-const result = document.getElementById('result');
-
-lengthInput.addEventListener('input', () => lengthValue.textContent = lengthInput.value);
-
-function generate() {
-  const upper = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
-  const lower = 'abcdefghijkmnopqrstuvwxyz';
-  const nums = '23456789';
-  const syms = '!@#$%^&*()-_=+';
-
-  let pool = '';
-  if (document.getElementById('uppercase').checked) pool += upper;
-  if (document.getElementById('lowercase').checked) pool += lower;
-  if (document.getElementById('numbers').checked) pool += nums;
-  if (document.getElementById('symbols').checked) pool += syms;
-
-  if (!pool) {
-    result.textContent = 'Bitte mindestens eine Zeichenart auswählen.';
-    return;
-  }
-
-  const len = parseInt(lengthInput.value, 10);
-  const bytes = new Uint32Array(len);
-  crypto.getRandomValues(bytes);
-  let pw = '';
-  for (let i = 0; i < len; i++) pw += pool[bytes[i] % pool.length];
-
-  result.textContent = pw;
-}
-
-document.getElementById('generateBtn').addEventListener('click', generate);
-document.getElementById('copyBtn').addEventListener('click', () => {
-  const text = result.textContent;
-  if (text && !text.startsWith('Klicke') && !text.startsWith('Bitte')) {
-    navigator.clipboard.writeText(text);
-  }
-});
-
-generate();
+function $(i){return document.getElementById(i)}
+function toast(m){var t=$('tfxToast');t.textContent=m;t.classList.add('on');clearTimeout(window._tt);window._tt=setTimeout(function(){t.classList.remove('on')},1600)}
+function copy(s){if(!s)return;if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(s).then(function(){toast('Kopiert')},function(){fb(s)})}else fb(s)}
+function fb(s){var a=document.createElement('textarea');a.value=s;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Kopiert')}catch(e){}document.body.removeChild(a)}
+var nf=new Intl.NumberFormat('de-DE');
+var SETS={uppercase:['ABCDEFGHIJKLMNOPQRSTUVWXYZ','IO'],lowercase:['abcdefghijklmnopqrstuvwxyz','l'],numbers:['0123456789','01'],symbols:['!@#$%&*+-_=?.:;',''] };
+function rnd(n){var a=new Uint32Array(1),lim=Math.floor(4294967296/n)*n;do{crypto.getRandomValues(a)}while(a[0]>=lim);return a[0]%n}
+function pools(){var sim=$('similar').checked;return Object.keys(SETS).filter(function(k){return $(k).checked}).map(function(k){var s=SETS[k][0];if(sim)s=s.split('').filter(function(c){return SETS[k][1].indexOf(c)<0}).join('');return s})}
+function make(){var P=pools(),len=+$('length').value;if(!P.length)return null;var all=P.join(''),c=P.map(function(p){return p[rnd(p.length)]});
+ while(c.length<len)c.push(all[rnd(all.length)]);c=c.slice(0,len);for(var i=c.length-1;i>0;i--){var j=rnd(i+1),t=c[i];c[i]=c[j];c[j]=t}return {pw:c.join(''),bits:len*Math.log2(all.length)}}
+function rate(b){if(b<40)return ['Schwach: leicht zu knacken','#b3261e',25];if(b<60)return ['Mittel: für unwichtige Konten','#E9A93B',50];if(b<80)return ['Stark: gut für die meisten Konten','#3A7D5C',78];return ['Sehr stark: auch für E-Mail und Banking','#1f7a45',100]}
+function gen(){var r=make();if(!r){$('pw').textContent='Bitte mindestens eine Zeichenart wählen.';$('strength').textContent='';$('meter').style.width='0';return}
+ $('pw').textContent=r.pw;var q=rate(r.bits);$('meter').style.width=q[2]+'%';$('meter').style.background=q[1];$('strength').innerHTML='<b>'+q[0]+'</b> · ca. '+Math.round(r.bits)+' Bit Entropie'}
+$('length').oninput=function(){$('lengthValue').textContent=this.value;gen()};
+['uppercase','lowercase','numbers','symbols','similar'].forEach(function(k){$(k).onchange=gen});
+$('generateBtn').onclick=gen;$('copyBtn').onclick=function(){var t=$('pw').textContent;if(t&&t.indexOf('Bitte')!==0)copy(t)};
+$('multiBtn').onclick=function(){var a=[];for(var i=0;i<5;i++){var r=make();if(r)a.push(r.pw)}$('multi').hidden=false;$('multi').textContent=a.join('\n')};
+gen();
 </script>
-
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

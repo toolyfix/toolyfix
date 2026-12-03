@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dateien Umbenennen – Massenumbenennung Online | Toolyfix</title>
-<meta name="description" content="Mehrere Dateien gleichzeitig umbenennen: Präfix, Suffix, Suchen & Ersetzen, Nummerierung. Live-Vorschau, Download als ZIP mit den umbenannten Dateien.">
+<!-- tf:seo -->
+<title>Mehrere Dateien gleichzeitig umbenennen online | Toolyfix</title>
+<meta name="description" content="Hunderte Dateien auf einmal umbenennen ✓ Nummerierung, Präfix &amp; Suchen/Ersetzen ✓ Vorschau vor dem Download ✓ als ZIP ✓ kostenlos, ohne Software.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/dateien-umbenennen">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Mehrere Dateien gleichzeitig umbenennen online | Toolyfix">
+<meta property="og:description" content="Hunderte Dateien auf einmal umbenennen ✓ Nummerierung, Präfix &amp; Suchen/Ersetzen ✓ Vorschau vor dem Download ✓ als ZIP ✓ kostenlos, ohne Software.">
+<meta property="og:url" content="https://toolyfix.de/tools/dateien-umbenennen">
+<meta property="og:image" content="https://toolyfix.de/assets/og/dateien-umbenennen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mehrere Dateien gleichzeitig umbenennen online | Toolyfix">
+<meta name="twitter:description" content="Hunderte Dateien auf einmal umbenennen ✓ Nummerierung, Präfix &amp; Suchen/Ersetzen ✓ Vorschau vor dem Download ✓ als ZIP ✓ kostenlos, ohne Software.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/dateien-umbenennen.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Mehrere Dateien gleichzeitig umbenennen", "url": "https://toolyfix.de/tools/dateien-umbenennen", "description": "Hunderte Dateien auf einmal umbenennen ✓ Nummerierung, Präfix & Suchen/Ersetzen ✓ Vorschau vor dem Download ✓ als ZIP ✓ kostenlos, ohne Software.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/dateien-umbenennen.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Mehrere Dateien gleichzeitig umbenennen", "item": "https://toolyfix.de/tools/dateien-umbenennen"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Werden meine Originaldateien verändert?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Du bekommst umbenannte Kopien als ZIP, die Originale bleiben unverändert."}}, {"@type": "Question", "name": "Bleibt die Dateiendung erhalten?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Endungen wie .jpg oder .pdf werden nicht verändert."}}, {"@type": "Question", "name": "Wie viele Dateien kann ich umbenennen?", "acceptedAnswer": {"@type": "Answer", "text": "Hunderte sind kein Problem. Bei sehr großen Dateien teilst du die Arbeit besser auf."}}, {"@type": "Question", "name": "Warum steht Foto_10 vor Foto_2?", "acceptedAnswer": {"@type": "Answer", "text": "Weil ohne führende Nullen Zeichen für Zeichen sortiert wird. Stelle 3 Stellen ein, dann heißt es Foto_002."}}, {"@type": "Question", "name": "Funktioniert das auch auf dem Handy?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, du kannst auf dem Smartphone mehrere Dateien auswählen. Für viele große Fotos ist ein Computer aber angenehmer."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,18 +37,15 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .dropzone {
     border: 2px dashed var(--border); border-radius: var(--radius); padding: 28px 20px;
     text-align: center; cursor: pointer; margin-bottom: 20px;
   }
   .dropzone.dragover { border-color: var(--primary); background: var(--accent-soft); }
   #fileInput { display: none; }
-
   .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 20px; }
   @media (max-width: 640px) { .options-grid { grid-template-columns: 1fr; } }
   .options-grid label { font-size: 0.82rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
-
   .switch { position: relative; width: 44px; height: 24px; display: inline-block; }
   .switch input { opacity: 0; width: 0; height: 0; }
   .slider-switch { position: absolute; inset: 0; background: var(--border); border-radius: 24px; cursor: pointer; transition: 0.15s; }
@@ -47,7 +53,6 @@
   input:checked + .slider-switch { background: var(--primary); }
   input:checked + .slider-switch::before { transform: translateX(20px); }
   .switch-row { display: flex; align-items: center; gap: 10px; height: 38px; font-size: 0.88rem; }
-
   table.preview-table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 0.9rem; }
   table.preview-table th, table.preview-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
   table.preview-table th { color: var(--ink-soft); font-weight: 600; font-size: 0.8rem; }
@@ -67,10 +72,10 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Dateien Umbenennen</p>
-    <h1>Dateien Umbenennen</h1>
+    <h1>Mehrere Dateien gleichzeitig umbenennen</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/slug-generator.html">/# Slug Generator</a>
+      <a href="/tools/slug-generator">/# Slug Generator</a>
     </div>
 
     <p>Wähle mehrere Dateien aus, lege ein Umbenennungsmuster fest, und lade die umbenannten Dateien gesammelt als ZIP herunter.</p>
@@ -122,28 +127,94 @@
       <p style="font-size:0.85rem; color:var(--ink-soft);" id="statusLine"></p>
     </div>
 
-    <article class="explainer">
-      <h2>Mehrere Dateien gleichzeitig umbenennen – ohne Datei für Datei von Hand</h2>
-      <p>Wer schon einmal versucht hat, 50 Urlaubsfotos oder eine ganze Ordnerstruktur mit Dokumenten manuell umzubenennen, kennt das Problem: Datei für Datei einzeln umzubenennen kostet enorm viel Zeit und ist fehleranfällig. Dieses Tool erlaubt es, ein einheitliches Umbenennungsmuster auf beliebig viele Dateien gleichzeitig anzuwenden und das Ergebnis direkt als fertiges ZIP-Archiv herunterzuladen.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So benennst du viele Dateien auf einmal um:</b> Dateien auswählen, einen neuen Namen mit Nummerierung festlegen, zum Beispiel „Urlaub_Italien_001“, in der Vorschau kontrollieren und als ZIP herunterladen.</p>
+<h2>Wofür du die Massenumbenennung brauchst</h2>
+<p>Dateien einzeln umzubenennen kostet bei 50 oder mehr Dateien schnell eine Stunde. Mit dem Tool erledigst du das in 1 Minute.</p>
+<ul>
+<li><b>Fotos sortieren:</b> „IMG_4711.jpg“ wird zu „Hochzeit_Anna_Ben_001.jpg“.</li>
+<li><b>Scans und Belege:</b> „Scan_2026.pdf“ wird zu „Rechnung_2026_001.pdf“ für die Steuererklärung.</li>
+<li><b>Produktbilder für den Shop:</b> Einheitliche Namen mit Artikelnummer.</li>
+<li><b>SEO für Bilder:</b> Sprechende Dateinamen wie „gartenstuhl-holz-1.jpg“ statt Kameranummern.</li>
+<li><b>Musik und Dokumente:</b> Unerwünschte Zusätze wie „(1)“ oder „Kopie“ entfernen.</li>
+</ul>
 
-      <h2>Warum ein ZIP-Download statt direkter Umbenennung auf der Festplatte?</h2>
-      <p>Aus Sicherheitsgründen dürfen Webseiten grundsätzlich nicht direkt auf deine Festplatte zugreifen und dort Dateien umbenennen oder verändern – das würde ein erhebliches Sicherheitsrisiko darstellen, wenn jede beliebige Webseite das könnte. Stattdessen erstellt dieses Tool Kopien deiner Dateien mit den neuen Namen und verpackt sie in eine ZIP-Datei, die du herunterlädst und bei Bedarf über die ursprünglichen Dateien in deinem Dateimanager kopierst.</p>
+<h2>Die Umbenennungs-Muster im Überblick</h2>
+<table>
+<tr><th>Funktion</th><th>Beispiel vorher</th><th>Beispiel nachher</th></tr>
+<tr><td>Neuer Name + Nummer</td><td>IMG_4711.jpg</td><td>Urlaub_001.jpg</td></tr>
+<tr><td>Präfix (vorne)</td><td>Rechnung.pdf</td><td>2026_Rechnung.pdf</td></tr>
+<tr><td>Suffix (vor der Endung)</td><td>Logo.png</td><td>Logo_final.png</td></tr>
+<tr><td>Suchen und Ersetzen</td><td>Bild Kopie.jpg</td><td>Bild.jpg</td></tr>
+<tr><td>Groß- und Kleinschreibung</td><td>FOTO.JPG</td><td>foto.jpg</td></tr>
+</table>
+<p>Alle Muster lassen sich kombinieren. Die Dateiendung bleibt immer erhalten, damit sich die Datei weiter öffnen lässt.</p>
 
-      <h2>Die verfügbaren Umbenennungsmuster</h2>
-      <p><strong>Präfix:</strong> fügt einen festgelegten Text an den Anfang jedes Dateinamens an, zum Beispiel wird aus "foto1.jpg" mit dem Präfix "Urlaub_" die Datei "Urlaub_foto1.jpg". <strong>Suffix:</strong> fügt Text direkt vor der Dateiendung ein, sodass "foto1.jpg" mit dem Suffix "_bearbeitet" zu "foto1_bearbeitet.jpg" wird. <strong>Suchen & Ersetzen:</strong> ersetzt einen bestimmten Textbaustein durch einen anderen in allen Dateinamen gleichzeitig, praktisch um zum Beispiel "IMG" durchgängig durch "Foto" zu ersetzen. <strong>Fortlaufende Nummerierung:</strong> hängt an jede Datei eine laufende Nummer an, mit einstellbarer Startzahl und Anzahl der Stellen (z. B. 001, 002, 003 bei 3 Stellen).</p>
+<h2>Nummerierung richtig einstellen</h2>
+<p>Bei „Stellen“ legst du fest, wie viele Ziffern die Nummer hat. Mit 3 Stellen entsteht 001, 002 bis 999. Das ist wichtig, damit Windows und macOS die Dateien in der richtigen Reihenfolge anzeigen. Ohne führende Nullen steht „Foto_10“ vor „Foto_2“.</p>
+<p>Mit „Start bei“ beginnst du die Nummerierung zum Beispiel bei 101, wenn du an eine bestehende Serie anschließen willst.</p>
 
-      <h2>Alle Muster gleichzeitig kombinieren</h2>
-      <p>Die verschiedenen Umbenennungsregeln werden nacheinander angewendet und lassen sich beliebig kombinieren – du kannst zum Beispiel gleichzeitig ein Präfix hinzufügen, einen Textbaustein ersetzen und eine fortlaufende Nummerierung aktivieren. Die Live-Vorschau zeigt dir sofort, wie der finale Dateiname aussehen wird, bevor du etwas herunterlädst.</p>
+<h2>Warum ein ZIP-Download?</h2>
+<p>Ein Browser darf aus Sicherheitsgründen keine Dateien auf deiner Festplatte direkt umbenennen. Darum erstellt das Tool Kopien mit neuen Namen und packt sie in eine ZIP-Datei. Die Originale bleiben unverändert. Entpacke das ZIP und ersetze die alten Dateien, wenn alles passt.</p>
+<p>Bei sehr vielen großen Dateien, etwa 2 GB Videos, kann der Arbeitsspeicher knapp werden. Teile die Arbeit dann in mehrere Durchgänge.</p>
 
-      <h2>Groß- und Kleinschreibung vereinheitlichen</h2>
-      <p>Wenn eine Sammlung von Dateien aus unterschiedlichen Quellen stammt, ist die Groß- und Kleinschreibung der Dateinamen oft uneinheitlich. Mit der Option "alles klein" oder "ALLES GROSS" lässt sich das mit einem Klick für alle Dateien gleichzeitig vereinheitlichen, unabhängig davon, wie die Dateien ursprünglich benannt waren. Die Dateiendung selbst bleibt davon unberührt.</p>
+<h2>Gute Dateinamen: 6 Regeln</h2>
+<ol>
+<li>Keine Leerzeichen, besser Unterstrich oder Bindestrich.</li>
+<li>Keine Umlaute und Sonderzeichen wie ä, ß, &amp; oder ?, die auf Servern Probleme machen.</li>
+<li>Datum im Format JJJJ-MM-TT vorne, dann sortieren sich Dateien chronologisch.</li>
+<li>Führende Nullen bei Nummern.</li>
+<li>Kurz, aber eindeutig.</li>
+<li>Für Bilder im Web: Kleinbuchstaben und beschreibende Wörter. Hilfe bietet der <a href="/tools/slug-generator">Slug Generator</a>.</li>
+</ol>
 
-      <h2>Für welche Dateitypen funktioniert das?</h2>
-      <p>Das Tool funktioniert unabhängig vom Dateityp – Fotos, PDFs, Word-Dokumente, Musikdateien oder beliebige andere Dateien lassen sich gleichzeitig umbenennen. Da nur der Dateiname geändert wird, bleibt der eigentliche Dateiinhalt exakt unverändert erhalten.</p>
+<h2>Alternativen in Windows und macOS</h2>
+<table>
+<tr><th>System</th><th>Eingebaute Funktion</th><th>Grenze</th></tr>
+<tr><td>Windows</td><td>Dateien markieren, F2, Namen eingeben</td><td>Erzeugt nur „Name (1)“, „Name (2)“</td></tr>
+<tr><td>macOS</td><td>Dateien markieren, Rechtsklick, Umbenennen</td><td>Gut, aber nur auf dem Mac</td></tr>
+<tr><td>Dieses Tool</td><td>Alle Muster kombinierbar mit Vorschau</td><td>Ausgabe als ZIP</td></tr>
+</table>
 
-      <h2>Datenschutz</h2>
-      <p>Alle Dateien werden ausschließlich lokal in deinem Browser verarbeitet und in das ZIP-Archiv gepackt. Es findet kein Upload auf einen Server statt.</p>
-    </article>
+<h2>Datenschutz</h2>
+<p>Die Dateien werden nur in deinem Browser gelesen und neu verpackt. Kein Foto und kein Dokument wird hochgeladen. Bilder verkleinerst du vorher mit <a href="/tools/bild-komprimieren">Bilder komprimieren</a>.</p>
+
+<h2>Praxisbeispiel: Belege für die Steuererklärung</h2>
+<p>Du hast 40 gescannte Belege mit Namen wie „Scan_0001.pdf“. So machst du daraus eine Ablage, die dein Steuerberater sofort versteht:</p>
+<ol>
+<li>Alle PDFs auswählen.</li>
+<li>Neuer Name: „2026_Beleg“, Nummerierung mit 3 Stellen ab 1.</li>
+<li>Vorschau prüfen: „2026_Beleg_001.pdf“ bis „2026_Beleg_040.pdf“.</li>
+<li>ZIP herunterladen, entpacken und in den Ordner „Steuer 2026“ legen.</li>
+</ol>
+<p>Mein Tipp: Sortiere die Dateien vorher im Explorer nach Datum. Dann entspricht die Nummer der zeitlichen Reihenfolge.</p>
+
+<h2>Suchen und Ersetzen clever nutzen</h2>
+<p>Mit Suchen und Ersetzen entfernst du störende Teile aus vielen Namen auf einmal:</p>
+<table>
+<tr><th>Problem</th><th>Suchen</th><th>Ersetzen durch</th></tr>
+<tr><td>„ - Kopie“ nach dem Kopieren</td><td> - Kopie</td><td>(leer lassen)</td></tr>
+<tr><td>Leerzeichen in Dateinamen</td><td>(Leerzeichen)</td><td>_</td></tr>
+<tr><td>Altes Jahr im Namen</td><td>2025</td><td>2026</td></tr>
+<tr><td>Kamera-Kürzel</td><td>IMG_</td><td>Urlaub_</td></tr>
+</table>
+
+<h2>Dateinamen und Bilder-SEO</h2>
+<p>Google liest Dateinamen von Bildern als kleines Signal für den Inhalt. „rotes-sommerkleid-baumwolle.jpg“ ist besser als „DSC_0815.jpg“. Für Shops lohnt es sich, alle Produktbilder einmal sauber umzubenennen, bevor sie hochgeladen werden. Danach sind sie auch intern viel leichter zu finden.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Werden meine Originaldateien verändert?</h3>
+<p>Nein. Du bekommst umbenannte Kopien als ZIP, die Originale bleiben unverändert.</p>
+<h3>Bleibt die Dateiendung erhalten?</h3>
+<p>Ja. Endungen wie .jpg oder .pdf werden nicht verändert.</p>
+<h3>Wie viele Dateien kann ich umbenennen?</h3>
+<p>Hunderte sind kein Problem. Bei sehr großen Dateien teilst du die Arbeit besser auf.</p>
+<h3>Warum steht Foto_10 vor Foto_2?</h3>
+<p>Weil ohne führende Nullen Zeichen für Zeichen sortiert wird. Stelle 3 Stellen ein, dann heißt es Foto_002.</p>
+<h3>Funktioniert das auch auf dem Handy?</h3>
+<p>Ja, du kannst auf dem Smartphone mehrere Dateien auswählen. Für viele große Fotos ist ein Computer aber angenehmer.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -151,10 +222,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -259,5 +332,6 @@ downloadZipBtn.addEventListener('click', async () => {
 });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

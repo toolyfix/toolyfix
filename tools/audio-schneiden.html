@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Audio Schneiden Online – Kostenloser Audio Cutter | Toolyfix</title>
-<meta name="description" content="Audio kostenlos online zuschneiden: Anfang und Ende festlegen, Wellenform ansehen, mit Fade-In/Fade-Out. Als WAV herunterladen, direkt im Browser ohne Upload.">
+<!-- tf:seo -->
+<title>MP3 schneiden online: Audio kostenlos kürzen | Toolyfix</title>
+<meta name="description" content="MP3, WAV oder Sprachnachricht schneiden ✓ Anfang &amp; Ende per Wellenform wählen ✓ Klingelton erstellen ✓ ohne Upload, ohne Software ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/audio-schneiden">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="MP3 schneiden online: Audio kostenlos kürzen | Toolyfix">
+<meta property="og:description" content="MP3, WAV oder Sprachnachricht schneiden ✓ Anfang &amp; Ende per Wellenform wählen ✓ Klingelton erstellen ✓ ohne Upload, ohne Software ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/audio-schneiden">
+<meta property="og:image" content="https://toolyfix.de/assets/og/audio-schneiden.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MP3 schneiden online: Audio kostenlos kürzen | Toolyfix">
+<meta name="twitter:description" content="MP3, WAV oder Sprachnachricht schneiden ✓ Anfang &amp; Ende per Wellenform wählen ✓ Klingelton erstellen ✓ ohne Upload, ohne Software ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/audio-schneiden.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Audio schneiden online: MP3 kürzen", "url": "https://toolyfix.de/tools/audio-schneiden", "description": "MP3, WAV oder Sprachnachricht schneiden ✓ Anfang & Ende per Wellenform wählen ✓ Klingelton erstellen ✓ ohne Upload, ohne Software ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/audio-schneiden.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Audio schneiden online: MP3 kürzen", "item": "https://toolyfix.de/tools/audio-schneiden"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann ich MP3 online schneiden ohne Programm?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Datei hier laden, Bereich markieren und herunterladen. Du brauchst keine Software."}}, {"@type": "Question", "name": "Warum bekomme ich eine WAV statt MP3?", "acceptedAnswer": {"@type": "Answer", "text": "WAV speichert ohne zusätzlichen Qualitätsverlust. Für MP3 kannst du die Datei danach umwandeln."}}, {"@type": "Question", "name": "Kann ich WhatsApp-Sprachnachrichten schneiden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Sprachnachrichten im OGG- oder Opus-Format lassen sich in den meisten Browsern öffnen."}}, {"@type": "Question", "name": "Wird meine Datei hochgeladen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, die Bearbeitung läuft vollständig in deinem Browser."}}, {"@type": "Question", "name": "Wie lang darf die Audiodatei sein?", "acceptedAnswer": {"@type": "Answer", "text": "Auch Dateien mit 30 bis 60 Minuten funktionieren meist. Sehr lange Dateien brauchen viel Arbeitsspeicher, vor allem auf älteren Handys."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,14 +37,12 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .dropzone {
     border: 2px dashed var(--border); border-radius: var(--radius); padding: 32px 20px;
     text-align: center; cursor: pointer; margin-bottom: 16px;
   }
   .dropzone.dragover { border-color: var(--primary); background: var(--accent-soft); }
   #fileInput { display: none; }
-
   #waveformWrap { position: relative; display: none; margin-bottom: 16px; user-select: none; }
   #waveformCanvas { width: 100%; height: 140px; display: block; border-radius: var(--radius); background: var(--bg); cursor: crosshair; }
   #selectionOverlay {
@@ -52,17 +59,14 @@
   }
   .handle-left { left: -7px; }
   .handle-right { right: -7px; }
-
   #playhead {
     position: absolute; top: 0; bottom: 0; width: 2px; background: #fff;
     box-shadow: 0 0 4px rgba(0,0,0,0.6); pointer-events: none; display: none; z-index: 5;
   }
-
   .time-row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
   .time-field { display: flex; flex-direction: column; gap: 6px; }
   .time-field label { font-size: 0.82rem; color: var(--ink-soft); }
   .time-field input { width: 110px; }
-
   .options-row { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
   .switch { position: relative; width: 44px; height: 24px; display: inline-block; }
   .switch input { opacity: 0; width: 0; height: 0; }
@@ -87,10 +91,10 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Audio Schneiden</p>
-    <h1>Audio Schneiden</h1>
+    <h1>Audio schneiden online: MP3 kürzen</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/timer-stoppuhr.html">⏱️ Timer & Stoppuhr</a>
+      <a href="/tools/timer-stoppuhr">⏱️ Timer & Stoppuhr</a>
     </div>
 
     <p>Lade eine Audiodatei hoch, wähle Anfang und Ende anhand der Wellenform aus, und lade den zugeschnittenen Abschnitt als WAV-Datei herunter – alles direkt im Browser, ohne Upload auf einen Server.</p>
@@ -133,28 +137,92 @@
       <p style="font-size:0.85rem; color:var(--ink-soft);" id="statusLine"></p>
     </div>
 
-    <article class="explainer">
-      <h2>Audio online zuschneiden – ohne Software-Installation</h2>
-      <p>Dieser Audio Cutter erlaubt es dir, aus einer beliebigen Audiodatei einen bestimmten Abschnitt herauszuschneiden – etwa um einen Klingelton zu erstellen, einen bestimmten Song-Ausschnitt für Social Media vorzubereiten, oder eine Sprachaufnahme auf den relevanten Teil zu kürzen. Die gesamte Verarbeitung läuft direkt im Browser über die Web Audio API, ohne dass eine Software installiert oder eine Datei irgendwohin hochgeladen werden muss.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So schneidest du eine MP3:</b> Datei auswählen, Start und Ende auf der Wellenform ziehen oder in Sekunden eintragen, mit „Auswahl anhören“ prüfen und „Zuschneiden &amp; Herunterladen“ klicken. Du erhältst eine WAV-Datei.</p>
+<h2>So funktioniert der Audio Cutter</h2>
+<p>Das Tool dekodiert deine Datei im Browser und zeigt sie als Wellenform. Laute Stellen sind hohe Ausschläge, Stille ist eine flache Linie. So findest du Anfang und Ende eines Abschnitts ohne lange Suche.</p>
+<ol>
+<li>Datei per Klick oder Drag and Drop laden.</li>
+<li>Den markierten Bereich ziehen oder an den Rändern anpassen.</li>
+<li>Werte bei Bedarf in Sekunden mit 1 Nachkommastelle eintragen.</li>
+<li>„Auswahl anhören“ zum Prüfen.</li>
+<li>Optional Fade-In und Fade-Out aktivieren.</li>
+<li>Zuschneiden und als WAV herunterladen.</li>
+</ol>
 
-      <h2>Die Wellenform zur Orientierung nutzen</h2>
-      <p>Nach dem Hochladen zeigt das Tool die Wellenform deiner Audiodatei an – eine visuelle Darstellung der Lautstärke über die Zeit. Das hilft dir, Sprechpausen, laute Passagen oder den Beginn und das Ende eines bestimmten Abschnitts schnell zu erkennen, ohne die gesamte Datei mehrfach anhören zu müssen. Die markierte Fläche zeigt deinen aktuell ausgewählten Bereich.</p>
+<h2>Welche Formate funktionieren?</h2>
+<p>Alles, was dein Browser abspielen kann. Das sind fast immer:</p>
+<table>
+<tr><th>Format</th><th>Typische Herkunft</th></tr>
+<tr><td>MP3</td><td>Musik, Podcasts, Downloads</td></tr>
+<tr><td>WAV</td><td>Aufnahmen, Audio-Software</td></tr>
+<tr><td>M4A / AAC</td><td>iPhone-Sprachmemos, iTunes</td></tr>
+<tr><td>OGG / Opus</td><td>WhatsApp-Sprachnachrichten, Telegram</td></tr>
+<tr><td>FLAC</td><td>Verlustfreie Musiksammlungen</td></tr>
+</table>
+<p>Auch die Tonspur aus manchen Videodateien wie MP4 lässt sich öffnen.</p>
 
-      <h2>Start- und Endpunkt präzise festlegen</h2>
-      <p>Trage Start- und Endzeit direkt als Zahl in Sekunden ein, oder passe die Auswahl bequem per Maus oder Finger an: Ziehe die beiden orangenen Griffe am Rand der markierten Fläche, um Anfang und Ende einzeln zu verschieben, oder ziehe die gesamte markierte Fläche, um die Auswahl bei gleicher Länge zu verschieben. Ein Klick und Ziehen auf einer noch nicht markierten Stelle der Wellenform erstellt eine komplett neue Auswahl. Über "Auswahl anhören" kannst du jederzeit genau den Bereich vorab abspielen, der beim Zuschneiden tatsächlich verwendet wird.</p>
+<h2>Warum wird als WAV gespeichert?</h2>
+<p>WAV ist unkomprimiert. Es gibt also keinen zusätzlichen Qualitätsverlust beim Speichern, und jedes Gerät kann es abspielen. Der Nachteil: Die Datei ist größer, etwa 10 MB pro Minute in Stereo.</p>
+<p>Brauchst du MP3, etwa für einen Upload mit Größenlimit, wandle die WAV anschließend in einem Programm wie Audacity oder VLC um. Für Klingeltöne von 30 Sekunden ist WAV meist kein Problem.</p>
 
-      <h2>Fade-In und Fade-Out gegen abrupte Schnitte</h2>
-      <p>Ein hart geschnittener Audioausschnitt beginnt und endet oft mit einem hörbaren "Klick" oder einem abrupten Lautstärkesprung, besonders wenn der Schnitt mitten in einem Ton liegt. Mit aktiviertem Fade-In/Fade-Out blendet das Tool die ersten und letzten 0,3 Sekunden sanft ein beziehungsweise aus, was besonders bei Klingeltönen oder Musik-Ausschnitten deutlich professioneller klingt.</p>
+<h2>Fade-In und Fade-Out gegen Knacken</h2>
+<p>Schneidest du mitten in einen Ton, entsteht am Rand oft ein kurzes Knacken. Mit Fade-In und Fade-Out wird die Lautstärke in den ersten und letzten 0,3 Sekunden sanft angehoben und abgesenkt. Für Klingeltöne und Musik solltest du das immer einschalten. Für Sprachaufnahmen, die du weiterverarbeiten willst, lass es aus.</p>
 
-      <h2>Warum wird als WAV statt MP3 exportiert?</h2>
-      <p>Die Umwandlung in das MP3-Format erfordert einen komplexen Kompressions-Algorithmus (Encoder), der im Browser nicht ohne zusätzliche, oft sehr große Zusatzbibliotheken verfügbar ist. Das WAV-Format speichert Audio dagegen unkomprimiert und lässt sich direkt und zuverlässig im Browser erzeugen. WAV-Dateien sind zwar größer als MP3s, werden aber von praktisch jedem Programm, Smartphone und Betriebssystem anstandslos abgespielt und lassen sich bei Bedarf mit einem separaten Tool in MP3 umwandeln.</p>
+<h2>Klingelton erstellen</h2>
+<h3>Android</h3>
+<p>WAV oder MP3 in den Ordner „Ringtones“ kopieren, dann unter Einstellungen, Töne und Vibration auswählen. Ideal sind 20 bis 30 Sekunden.</p>
+<h3>iPhone</h3>
+<p>Apple verlangt das Format M4R und maximal 40 Sekunden. Schneide den Abschnitt hier zu und wandle ihn dann über GarageBand oder die Musik-App am Computer um. Der Weg ist etwas umständlich, aber kostenlos.</p>
 
-      <h2>Welche Dateiformate werden unterstützt?</h2>
-      <p>Als Eingabeformat werden die gängigen Audioformate wie MP3, WAV, M4A und OGG unterstützt, abhängig davon, welche Formate dein Browser grundsätzlich dekodieren kann – moderne Versionen von Chrome, Edge, Firefox und Safari decken die üblichen Formate zuverlässig ab.</p>
+<h2>Weitere Anwendungen</h2>
+<ul>
+<li><b>Sprachnachrichten:</b> Nur den wichtigen Teil einer langen WhatsApp-Nachricht speichern.</li>
+<li><b>Podcast und Interviews:</b> Stille und Versprecher am Anfang und Ende entfernen.</li>
+<li><b>Präsentationen und Videos:</b> Hintergrundmusik auf die richtige Länge bringen.</li>
+<li><b>Lehrer und Trainer:</b> Hörbeispiele für den Unterricht zuschneiden.</li>
+</ul>
 
-      <h2>Datenschutz</h2>
-      <p>Deine Audiodatei wird ausschließlich lokal in deinem Browser verarbeitet. Es findet kein Upload auf einen Server statt, und die Datei wird nirgendwo gespeichert.</p>
-    </article>
+<h2>Urheberrecht beachten</h2>
+<p>Musik, die du gekauft hast, darfst du für den privaten Gebrauch schneiden, etwa als Klingelton. Öffentlich verwenden, zum Beispiel in YouTube-Videos oder auf Veranstaltungen, darfst du geschützte Musik nur mit Lizenz. Nutze dafür lizenzfreie Musik.</p>
+
+<h2>Datenschutz</h2>
+<p>Deine Audiodatei wird nur im Browser verarbeitet und nicht hochgeladen. Private Sprachnachrichten bleiben auf deinem Gerät. Die Größe der fertigen Datei schätzt du mit dem <a href="/tools/dateigroesse-rechner">Dateigröße Rechner</a>.</p>
+
+<h2>Praxisbeispiel: Intro für einen Podcast</h2>
+<ol>
+<li>Lade dein Musikstück (lizenzfrei) als MP3.</li>
+<li>Suche auf der Wellenform einen ruhigen Einstieg und markiere 10 bis 15 Sekunden.</li>
+<li>Fade-In und Fade-Out einschalten.</li>
+<li>Mit „Auswahl anhören“ prüfen, ob der Schluss sauber ausklingt.</li>
+<li>Herunterladen und in deinem Podcast-Programm vor die Aufnahme legen.</li>
+</ol>
+
+<h2>Wie groß wird die fertige Datei?</h2>
+<table>
+<tr><th>Länge</th><th>WAV (Stereo, 44,1 kHz)</th><th>MP3 (128 kbit/s) zum Vergleich</th></tr>
+<tr><td>30 Sekunden</td><td>ca. 5 MB</td><td>ca. 0,5 MB</td></tr>
+<tr><td>1 Minute</td><td>ca. 10 MB</td><td>ca. 1 MB</td></tr>
+<tr><td>5 Minuten</td><td>ca. 50 MB</td><td>ca. 5 MB</td></tr>
+</table>
+<p>Für kurze Ausschnitte ist WAV kein Problem. Lange Aufnahmen solltest du danach in MP3 umwandeln, bevor du sie per Mail verschickst.</p>
+
+<h2>Präzise schneiden</h2>
+<p>Zoome gedanklich in die Wellenform: Stille ist eine flache Linie, Sprache sind kurze Blöcke. Setze den Schnitt in eine kurze Pause zwischen 2 Wörtern, dann hört man ihn nicht. Feinkorrekturen machst du über die Felder Start und Ende in Sekunden.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Kann ich MP3 online schneiden ohne Programm?</h3>
+<p>Ja. Datei hier laden, Bereich markieren und herunterladen. Du brauchst keine Software.</p>
+<h3>Warum bekomme ich eine WAV statt MP3?</h3>
+<p>WAV speichert ohne zusätzlichen Qualitätsverlust. Für MP3 kannst du die Datei danach umwandeln.</p>
+<h3>Kann ich WhatsApp-Sprachnachrichten schneiden?</h3>
+<p>Ja. Sprachnachrichten im OGG- oder Opus-Format lassen sich in den meisten Browsern öffnen.</p>
+<h3>Wird meine Datei hochgeladen?</h3>
+<p>Nein, die Bearbeitung läuft vollständig in deinem Browser.</p>
+<h3>Wie lang darf die Audiodatei sein?</h3>
+<p>Auch Dateien mit 30 bis 60 Minuten funktionieren meist. Sehr lange Dateien brauchen viel Arbeitsspeicher, vor allem auf älteren Handys.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -162,10 +230,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -255,6 +325,7 @@ function drawWaveform() {
 }
 
 function updateOverlay() {
+  if (!audioBuffer) return;
   const wrapWidth = waveformCanvas.clientWidth;
   const start = parseFloat(startInput.value) || 0;
   const end = parseFloat(endInput.value) || audioBuffer.duration;
@@ -284,6 +355,7 @@ function clientXOf(e) { return e.touches ? e.touches[0].clientX : e.clientX; }
 
 function beginDrag(mode, e) {
   if (!audioBuffer) return;
+  if (!audioBuffer) return;
   dragMode = mode;
   dragStartTime = timeAtClientX(clientXOf(e));
   dragOrigStart = parseFloat(startInput.value) || 0;
@@ -294,6 +366,7 @@ function beginDrag(mode, e) {
 
 waveformCanvas.addEventListener('mousedown', e => {
   if (!audioBuffer) return;
+  if (!audioBuffer) return;
   const t = timeAtClientX(e.clientX);
   startInput.value = t.toFixed(2);
   endInput.value = t.toFixed(2);
@@ -301,6 +374,7 @@ waveformCanvas.addEventListener('mousedown', e => {
   updateOverlay();
 });
 waveformCanvas.addEventListener('touchstart', e => {
+  if (!audioBuffer) return;
   if (!audioBuffer) return;
   const t = timeAtClientX(e.touches[0].clientX);
   startInput.value = t.toFixed(2);
@@ -415,6 +489,7 @@ function stopPlayback() {
 
 playSelectionBtn.addEventListener('click', () => {
   if (!audioBuffer) return;
+  if (!audioBuffer) return;
 
   if (isPlaying) {
     stopPlayback();
@@ -496,6 +571,7 @@ function interleave(buffer) {
 
 cutBtn.addEventListener('click', () => {
   if (!audioBuffer) return;
+  if (!audioBuffer) return;
   const { start, end } = getSelection();
   const trimmed = extractBuffer(start, end);
   const blob = bufferToWav(trimmed);
@@ -520,5 +596,6 @@ resetBtn.addEventListener('click', () => {
 window.addEventListener('resize', () => { if (audioBuffer) { drawWaveform(); updateOverlay(); } });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

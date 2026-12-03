@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Altersrechner – Exaktes Alter in Jahren, Monaten & Tagen | Toolyfix</title>
-<meta name="description" content="Kostenloser Altersrechner: Berechne dein exaktes Alter in Jahren, Monaten und Tagen, plus gelebte Tage, Stunden, nächster Geburtstag und Sternzeichen.">
+<!-- tf:seo -->
+<title>Altersrechner: Wie alt bin ich genau? | Toolyfix</title>
+<meta name="description" content="Exaktes Alter in Jahren, Monaten &amp; Tagen berechnen ✓ gelebte Tage &amp; Stunden ✓ nächster Geburtstag &amp; Sternzeichen ✓ Alter an Stichtag ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/altersrechner">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Altersrechner: Wie alt bin ich genau? | Toolyfix">
+<meta property="og:description" content="Exaktes Alter in Jahren, Monaten &amp; Tagen berechnen ✓ gelebte Tage &amp; Stunden ✓ nächster Geburtstag &amp; Sternzeichen ✓ Alter an Stichtag ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/altersrechner">
+<meta property="og:image" content="https://toolyfix.de/assets/og/altersrechner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Altersrechner: Wie alt bin ich genau? | Toolyfix">
+<meta name="twitter:description" content="Exaktes Alter in Jahren, Monaten &amp; Tagen berechnen ✓ gelebte Tage &amp; Stunden ✓ nächster Geburtstag &amp; Sternzeichen ✓ Alter an Stichtag ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/altersrechner.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Altersrechner: Wie alt bin ich genau?", "url": "https://toolyfix.de/tools/altersrechner", "description": "Exaktes Alter in Jahren, Monaten & Tagen berechnen ✓ gelebte Tage & Stunden ✓ nächster Geburtstag & Sternzeichen ✓ Alter an Stichtag ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/altersrechner.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Altersrechner: Wie alt bin ich genau?", "item": "https://toolyfix.de/tools/altersrechner"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie alt bin ich genau?", "acceptedAnswer": {"@type": "Answer", "text": "Geburtsdatum eingeben, dann zeigt der Rechner dein Alter in Jahren, Monaten und Tagen sowie die gelebten Tage."}}, {"@type": "Question", "name": "Werden Schaltjahre berücksichtigt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Schaltjahre und unterschiedliche Monatslängen fließen automatisch ein."}}, {"@type": "Question", "name": "Kann ich das Alter an einem anderen Datum berechnen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Wähle „Bestimmtes Datum“ und gib den Stichtag ein."}}, {"@type": "Question", "name": "Wann ist man 10.000 Tage alt?", "acceptedAnswer": {"@type": "Answer", "text": "Mit etwa 27 Jahren und 4 Monaten. Der Rechner zeigt deine gelebten Tage genau an."}}, {"@type": "Question", "name": "Wie berechne ich den Altersunterschied zwischen 2 Personen?", "acceptedAnswer": {"@type": "Answer", "text": "Ältere Person als Geburtsdatum, Geburtsdatum der jüngeren als Stichtag eingeben. Das Ergebnis ist der genaue Abstand."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -25,30 +34,25 @@
   .date-row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
   .date-field { flex: 1; min-width: 200px; }
   .date-field label { font-size: 0.85rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
-
   .as-of-toggle { display: flex; gap: 8px; margin-bottom: 12px; }
   .aot-btn {
     padding: 8px 14px; border-radius: var(--radius); border: 1px solid var(--border);
     background: var(--surface); cursor: pointer; font-size: 0.85rem; font-weight: 600;
   }
   .aot-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-
   .headline-result {
     text-align: center; padding: 28px 16px; background: var(--bg); border-radius: var(--radius); margin: 20px 0;
   }
   .headline-result .big { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.6rem, 5vw, 2.4rem); font-weight: 700; color: var(--primary-dark); }
-
   .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; }
   @media (max-width: 640px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
   .stat-box { background: var(--bg); border-radius: var(--radius); padding: 16px; text-align: center; }
   .stat-box .value { font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--primary); display: block; }
   .stat-box .label { font-size: 0.78rem; color: var(--ink-soft); }
-
   .extra-row { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 16px; }
   .extra-card { flex: 1; min-width: 200px; background: var(--accent-soft); border-radius: var(--radius); padding: 16px; }
   .extra-card .ex-label { font-size: 0.8rem; color: var(--primary-dark); }
   .extra-card .ex-value { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; color: var(--primary-dark); }
-
   .related-tools { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 40px; }
   .related-tools a {
     padding: 10px 16px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -71,8 +75,8 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Altersrechner</p>
-    <h1>Altersrechner</h1>
-    <p>Berechne dein exaktes Alter in Jahren, Monaten und Tagen – inklusive gelebter Tage, Stunden, nächstem Geburtstag und Sternzeichen.</p>
+    <h1>Altersrechner: Wie alt bin ich genau?</h1>
+    <p>Wie alt bist du exakt in Jahren, Monaten und Tagen, wie viele Tage hast du schon gelebt oder wie alt war jemand an einem bestimmten Datum? Geburtsdatum eingeben und alles auf einen Blick sehen.</p>
 
     <div class="tool-panel">
       <div class="date-row">
@@ -125,35 +129,87 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Alter online berechnen: exakt in Jahren, Monaten und Tagen</h2>
-      <p>Dieser Altersrechner ermittelt dein exaktes Alter zwischen zwei Daten – standardmäßig zwischen deinem Geburtsdatum und dem heutigen Tag, alternativ auch bis zu einem beliebigen anderen Datum in der Zukunft oder Vergangenheit. Das ist praktisch für Bewerbungsformulare, Behördenanträge, das Ausfüllen von Verträgen, oder einfach, um genau zu wissen, wie viele Tage du bereits auf der Welt bist.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So berechnest du dein Alter:</b> Geburtsdatum eingeben und „Alter berechnen“ klicken. Du siehst dein Alter in Jahren, Monaten und Tagen, die gelebten Tage und Stunden, den nächsten Geburtstag und dein Sternzeichen.</p>
+<h2>Was der Altersrechner alles zeigt</h2>
+<table>
+<tr><th>Angabe</th><th>Beispiel</th></tr>
+<tr><td>Genaues Alter</td><td>34 Jahre, 7 Monate, 12 Tage</td></tr>
+<tr><td>Gelebte Tage</td><td>12.640 Tage</td></tr>
+<tr><td>Gelebte Stunden und Wochen</td><td>303.360 Stunden, 1.805 Wochen</td></tr>
+<tr><td>Nächster Geburtstag</td><td>In 142 Tagen, an einem Samstag</td></tr>
+<tr><td>Sternzeichen</td><td>Waage</td></tr>
+</table>
 
-      <h2>Wie wird das genaue Alter berechnet?</h2>
-      <p>Anders als eine einfache Differenz der Jahreszahlen berücksichtigt dieser Rechner den kompletten Kalender, inklusive Schaltjahren und der unterschiedlichen Anzahl an Tagen pro Monat. Das Ergebnis "X Jahre, Y Monate, Z Tage" gibt genau an, wie viel Zeit seit deinem Geburtsdatum vergangen ist, exakt bis zum Tag. Zusätzlich zeigt das Tool dieselbe Zeitspanne in anderen Einheiten an: als Gesamtzahl der Monate, Wochen, Tage, Stunden und Minuten, was oft überraschend ist, wenn man zum ersten Mal sieht, wie viele Tage man tatsächlich schon gelebt hat.</p>
+<h2>So wird das genaue Alter berechnet</h2>
+<p>Der Rechner zählt zuerst die vollen Jahre seit der Geburt, dann die vollen Monate seit dem letzten Geburtstag und zuletzt die restlichen Tage. Schaltjahre und unterschiedlich lange Monate werden dabei automatisch berücksichtigt.</p>
+<p>Beispiel: Geboren am 15. März 1990, gerechnet bis 3. Dezember 2026. Volle Jahre: 36 (letzter Geburtstag 15. März 2026). Volle Monate danach: 8 (bis 15. November). Restliche Tage: 18. Ergebnis: 36 Jahre, 8 Monate, 18 Tage.</p>
 
-      <h2>Wofür braucht man einen Altersrechner?</h2>
-      <p>Ein exakter Altersrechner wird häufig für formale Zwecke gebraucht, etwa um bei einer Bewerbung, einem Visumsantrag oder einem Vertrag das genaue Alter zum Stichtag anzugeben, statt es im Kopf zu berechnen und sich dabei möglicherweise zu vertun. Auch für Altersgrenzen – zum Beispiel Mindestalter für bestimmte Tätigkeiten, Versicherungen oder Fahrschulen – ist die exakte Berechnung bis zum Tag manchmal relevant, nicht nur die Jahreszahl.</p>
+<h2>Alter an einem bestimmten Datum berechnen</h2>
+<p>Mit „Berechnen bis: Bestimmtes Datum“ siehst du, wie alt jemand an einem Stichtag war oder sein wird. Das brauchst du häufiger als gedacht:</p>
+<ul>
+<li><b>Einschulung:</b> In vielen Bundesländern muss das Kind bis zu einem Stichtag 6 Jahre alt sein.</li>
+<li><b>Führerschein:</b> Begleitetes Fahren ab 17, Klasse B ab 18.</li>
+<li><b>Rente:</b> Wann ist das gesetzliche Rentenalter erreicht?</li>
+<li><b>Sportvereine:</b> Altersklassen richten sich oft nach dem Alter an einem Stichtag.</li>
+<li><b>Ahnenforschung:</b> Wie alt war die Urgroßmutter bei der Hochzeit?</li>
+</ul>
 
-      <h2>Alter zu einem bestimmten Datum berechnen</h2>
-      <p>Mit der Option "Bestimmtes Datum" kannst du berechnen, wie alt du (oder jemand anderes) an einem bestimmten Tag in der Vergangenheit oder Zukunft warst oder sein wirst – zum Beispiel, wie alt du am ersten Schultag deines Kindes sein wirst, oder wie alt eine historische Person an einem bestimmten Ereignisdatum war. Trage dazu einfach das gewünschte Zieldatum anstelle des heutigen Tages ein.</p>
+<h2>Wichtige Altersgrenzen in Deutschland</h2>
+<table>
+<tr><th>Alter</th><th>Was gilt</th></tr>
+<tr><td>7 Jahre</td><td>Beschränkte Geschäftsfähigkeit (Taschengeld-Käufe)</td></tr>
+<tr><td>14 Jahre</td><td>Strafmündigkeit, freie Wahl der Religion</td></tr>
+<tr><td>16 Jahre</td><td>Wahlrecht bei der Europawahl und in einigen Bundesländern, Führerschein AM, A1</td></tr>
+<tr><td>17 Jahre</td><td>Begleitetes Fahren mit Führerschein B</td></tr>
+<tr><td>18 Jahre</td><td>Volljährigkeit, volle Geschäftsfähigkeit, Bundestagswahl</td></tr>
+</table>
+<p>Diese Angaben sind ein Überblick. Für rechtliche Fragen gilt immer die aktuelle Fassung der jeweiligen Gesetze.</p>
 
-      <h2>Nächster Geburtstag: Countdown und Wochentag</h2>
-      <p>Zusätzlich zum aktuellen Alter zeigt dieser Rechner an, wie viele Tage es noch bis zum nächsten Geburtstag sind, und an welchem Wochentag dieser Geburtstag fällt. Das ist praktisch für die Planung einer Feier oder um sich rechtzeitig an anstehende Geburtstage von Familie und Freunden zu erinnern.</p>
+<h2>Geburtstag am 29. Februar</h2>
+<p>Wer am 29. Februar geboren ist, hat nur alle 4 Jahre echten Geburtstag. Der Rechner behandelt das korrekt: In Nicht-Schaltjahren gilt das neue Lebensjahr nach Ablauf des 28. Februar als vollendet. So sieht es auch das deutsche Recht.</p>
 
-      <h2>Was passiert bei einem Geburtstag am 29. Februar?</h2>
-      <p>Wer an einem Schalttag (29. Februar) geboren wurde, hat in den meisten Jahren streng genommen kein exaktes Geburtsdatum, da der 29. Februar nur alle vier Jahre vorkommt. Dieser Rechner behandelt den 28. Februar in Nicht-Schaltjahren als den nächstgelegenen gültigen Geburtstag für die Countdown-Berechnung, was der in Deutschland üblichen Praxis entspricht.</p>
+<h2>Sternzeichen automatisch</h2>
+<p>Aus Tag und Monat ermittelt das Tool dein westliches Sternzeichen. Die Grenzen zwischen den Zeichen können je nach Jahr um 1 Tag schwanken. Wenn du genau an einer Grenze geboren bist, schau im Zweifel in ein Horoskop mit Geburtszeit.</p>
 
-      <h2>Sternzeichen automatisch bestimmt</h2>
-      <p>Als kleines Extra zeigt dieser Rechner auch das westliche Sternzeichen an, das zu deinem Geburtsdatum gehört, basierend auf den klassischen Datumsgrenzen der zwölf Tierkreiszeichen. Das ist rein unterhaltungsbasiert und hat keinen wissenschaftlichen Hintergrund, wird aber von vielen Nutzern gerne mit angeschaut.</p>
+<h2>Lustige Meilensteine</h2>
+<p>Feiere doch mal deinen 10.000. Lebenstag, den erreichst du mit etwa 27 Jahren und 4 Monaten. Oder deine 1 Milliarde Sekunden mit etwa 31 Jahren und 8 Monaten. Den genauen Termin für deinen nächsten Meilenstein rechnest du mit dem <a href="/tools/datumsrechner">Datumsrechner</a> aus.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Alle Berechnungen finden ausschließlich lokal in deinem Browser statt. Dein Geburtsdatum wird nicht gespeichert und nicht an einen Server übertragen.</p>
-    </article>
+<h2>Weitere passende Tools</h2>
+<p>Den Countdown bis zum nächsten Geburtstag siehst du live im <a href="/tools/geburtstags-countdown">Geburtstags Countdown</a>. Für die Tage zwischen 2 beliebigen Daten nimmst du den Datumsrechner. Dein Geburtsdatum wird dabei nur im Browser verarbeitet und nirgends gespeichert.</p>
+
+<h2>Alter in anderen Einheiten</h2>
+<table>
+<tr><th>Alter</th><th>Tage (ca.)</th><th>Stunden (ca.)</th></tr>
+<tr><td>1 Jahr</td><td>365</td><td>8.760</td></tr>
+<tr><td>18 Jahre</td><td>6.575</td><td>157.800</td></tr>
+<tr><td>30 Jahre</td><td>10.957</td><td>263.000</td></tr>
+<tr><td>50 Jahre</td><td>18.262</td><td>438.300</td></tr>
+</table>
+
+<h2>Wie alt bin ich in Hundejahren?</h2>
+<p>Die alte Regel „1 Menschenjahr = 7 Hundejahre“ ist zu ungenau. Hunde altern im 1. Jahr sehr schnell und danach langsamer, große Rassen schneller als kleine. Als grobe Faustregel gilt: Ein 1-jähriger Hund entspricht etwa einem 15-jährigen Menschen, ein 2-jähriger etwa 24 Jahren, danach kommen rund 4 bis 5 Menschenjahre pro Hundejahr dazu.</p>
+
+<h2>Altersunterschied berechnen</h2>
+<p>Du willst wissen, wie viele Jahre zwischen dir und deinen Geschwistern oder deinem Partner liegen? Gib das ältere Geburtsdatum als Geburtsdatum ein und das jüngere unter „Bestimmtes Datum“. Das Ergebnis ist der genaue Altersunterschied in Jahren, Monaten und Tagen.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie alt bin ich genau?</h3>
+<p>Geburtsdatum eingeben, dann zeigt der Rechner dein Alter in Jahren, Monaten und Tagen sowie die gelebten Tage.</p>
+<h3>Werden Schaltjahre berücksichtigt?</h3>
+<p>Ja. Schaltjahre und unterschiedliche Monatslängen fließen automatisch ein.</p>
+<h3>Kann ich das Alter an einem anderen Datum berechnen?</h3>
+<p>Ja. Wähle „Bestimmtes Datum“ und gib den Stichtag ein.</p>
+<h3>Wann ist man 10.000 Tage alt?</h3>
+<p>Mit etwa 27 Jahren und 4 Monaten. Der Rechner zeigt deine gelebten Tage genau an.</p>
+<h3>Wie berechne ich den Altersunterschied zwischen 2 Personen?</h3>
+<p>Ältere Person als Geburtsdatum, Geburtsdatum der jüngeren als Stichtag eingeben. Das Ergebnis ist der genaue Abstand.</p>
+</section>
+</article>
 
     <div class="related-tools">
-      <a href="/tools/digitaluhr.html">🕐 Digitaluhr</a>
-      <a href="/tools/wecker-online.html">⏰ Wecker Online</a>
+      <a href="/tools/digitaluhr">🕐 Digitaluhr</a>
+      <a href="/tools/wecker-online">⏰ Wecker Online</a>
     </div>
   </div>
 </main>
@@ -162,10 +218,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -265,5 +323,6 @@ function calc() {
 document.getElementById('calcBtn').addEventListener('click', calc);
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

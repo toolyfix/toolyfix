@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alphabetisch Sortieren – Listen Sortieren Online | Toolyfix</title>
-<meta name="description" content="Listen kostenlos alphabetisch sortieren, mit deutschen Sortierregeln, natürlicher Zahlensortierung, Duplikate entfernen und Sortierung nach Länge.">
+<!-- tf:seo -->
+<title>Alphabetisch sortieren online: Listen A bis Z | Toolyfix</title>
+<meta name="description" content="Liste alphabetisch sortieren in 1 Sekunde ✓ Umlaute richtig nach deutscher Regel ✓ Duplikate entfernen ✓ A bis Z oder Z bis A ✓ kostenlos, ohne Excel.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/alphabetisch-sortieren">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Alphabetisch sortieren online: Listen A bis Z | Toolyfix">
+<meta property="og:description" content="Liste alphabetisch sortieren in 1 Sekunde ✓ Umlaute richtig nach deutscher Regel ✓ Duplikate entfernen ✓ A bis Z oder Z bis A ✓ kostenlos, ohne Excel.">
+<meta property="og:url" content="https://toolyfix.de/tools/alphabetisch-sortieren">
+<meta property="og:image" content="https://toolyfix.de/assets/og/alphabetisch-sortieren.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alphabetisch sortieren online: Listen A bis Z | Toolyfix">
+<meta name="twitter:description" content="Liste alphabetisch sortieren in 1 Sekunde ✓ Umlaute richtig nach deutscher Regel ✓ Duplikate entfernen ✓ A bis Z oder Z bis A ✓ kostenlos, ohne Excel.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/alphabetisch-sortieren.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Alphabetisch sortieren", "url": "https://toolyfix.de/tools/alphabetisch-sortieren", "description": "Liste alphabetisch sortieren in 1 Sekunde ✓ Umlaute richtig nach deutscher Regel ✓ Duplikate entfernen ✓ A bis Z oder Z bis A ✓ kostenlos, ohne Excel.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/alphabetisch-sortieren.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Alphabetisch sortieren", "item": "https://toolyfix.de/tools/alphabetisch-sortieren"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie werden Umlaute sortiert?", "acceptedAnswer": {"@type": "Answer", "text": "Nach DIN 5007: ä wie a, ö wie o, ü wie u und ß wie ss. „Äpfel“ steht also neben „Apfel“."}}, {"@type": "Question", "name": "Kann ich Z bis A sortieren?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, über die Option Reihenfolge kannst du absteigend sortieren."}}, {"@type": "Question", "name": "Wie entferne ich doppelte Einträge?", "acceptedAnswer": {"@type": "Answer", "text": "Aktiviere die Duplikat-Option. Gleiche Zeilen bleiben dann nur einmal stehen."}}, {"@type": "Question", "name": "Warum steht Datei 10 vor Datei 2?", "acceptedAnswer": {"@type": "Answer", "text": "Das passiert bei reiner Zeichensortierung. Mit der natürlichen Sortierung werden Zahlen richtig erkannt."}}, {"@type": "Question", "name": "Gibt es eine Begrenzung der Listenlänge?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Auch Listen mit vielen tausend Zeilen werden in Sekunden sortiert."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,11 +37,9 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 16px 0; }
   @media (max-width: 640px) { .options-grid { grid-template-columns: 1fr; } }
   .option-block label.opt-label { font-size: 0.82rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
-
   .switch { position: relative; width: 44px; height: 24px; display: inline-block; }
   .switch input { opacity: 0; width: 0; height: 0; }
   .slider-switch { position: absolute; inset: 0; background: var(--border); border-radius: 24px; cursor: pointer; transition: 0.15s; }
@@ -40,7 +47,6 @@
   input:checked + .slider-switch { background: var(--primary); }
   input:checked + .slider-switch::before { transform: translateX(20px); }
   .switch-row { display: flex; align-items: center; gap: 10px; height: 38px; font-size: 0.88rem; }
-
   .textarea-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   @media (max-width: 780px) { .textarea-pair { grid-template-columns: 1fr; } }
   .textarea-pair label { font-size: 0.85rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
@@ -60,11 +66,11 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Alphabetisch Sortieren</p>
-    <h1>Alphabetisch Sortieren</h1>
+    <h1>Alphabetisch sortieren</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/anagramm-finder.html">🔤 Anagramm Finder</a>
-      <a href="/tools/slug-generator.html">/# Slug Generator</a>
+      <a href="/tools/anagramm-finder">🔤 Anagramm Finder</a>
+      <a href="/tools/slug-generator">/# Slug Generator</a>
     </div>
 
     <p>Sortiere eine Liste von Wörtern, Namen oder Zeilen alphabetisch – mit korrekten deutschen Sortierregeln, natürlicher Zahlensortierung und Optionen zum Entfernen von Duplikaten.</p>
@@ -121,28 +127,75 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Listen alphabetisch sortieren – mit korrekten deutschen Regeln</h2>
-      <p>Dieses Tool sortiert eine beliebige Liste von Namen, Wörtern oder anderen Textzeilen alphabetisch. Anders als eine einfache technische Sortierung nach Zeichencode berücksichtigt die Option "Deutsche Sortierregeln" die im Deutschen üblichen Sortiergewohnheiten, bei denen Umlaute wie ä, ö und ü wie ihre Grundbuchstaben a, o und u behandelt werden – so wie es auch in deutschen Telefonbüchern, Wörterbüchern und Namenslisten üblich ist.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So sortierst du eine Liste:</b> Jeden Eintrag in eine eigene Zeile schreiben oder aus Excel einfügen, Reihenfolge wählen und „Ergebnis kopieren“ klicken. Ä wird wie A einsortiert, ß wie ss.</p>
+<h2>Listen sortieren ohne Excel</h2>
+<p>Das Tool sortiert jede Liste in Sekunden alphabetisch, egal ob 10 oder 10.000 Einträge. Du musst kein Programm öffnen und keine Formel kennen.</p>
+<ul>
+<li>Teilnehmerlisten und Klassenlisten nach Nachnamen</li>
+<li>Vokabeln und Glossare für Schule oder Studium</li>
+<li>Literaturverzeichnisse für Hausarbeiten</li>
+<li>Produkt- und Kategorielisten für Onlineshops</li>
+<li>Tags, Keywords und Dateinamen</li>
+</ul>
 
-      <h2>Warum sortiert der Computer Umlaute sonst falsch ein?</h2>
-      <p>Computer sortieren Text standardmäßig nach dem numerischen Code jedes Zeichens (Unicode). Dabei landen Umlaute rein technisch oft weit hinten in der Reihenfolge, weit nach dem Buchstaben Z, weil ihr Zeichencode höher ist als der der normalen lateinischen Buchstaben. Das führt dazu, dass zum Beispiel "Özdemir" bei einer rein technischen Sortierung nach "Zimmermann" einsortiert würde, obwohl es alphabetisch (wie im Telefonbuch) zwischen "Ozon" und "Paar" stehen sollte. Die deutschen Sortierregeln in diesem Tool korrigieren genau dieses Verhalten.</p>
+<h2>Umlaute richtig sortieren: das Problem vieler Tools</h2>
+<p>Einfache Programme sortieren nach dem Zeichencode. Dann landet „Äpfel“ hinter „Zucker“, weil Ä im Computer eine höhere Nummer hat als Z. Für deutsche Listen ist das falsch.</p>
+<p>Dieses Tool nutzt die deutsche Sortierregel nach DIN 5007. Dabei gilt:</p>
+<table>
+<tr><th>Zeichen</th><th>wird einsortiert wie</th><th>Beispiel</th></tr>
+<tr><td>ä, ö, ü</td><td>a, o, u</td><td>Äpfel steht bei Apfel</td></tr>
+<tr><td>ß</td><td>ss</td><td>Straße steht bei Strasse</td></tr>
+<tr><td>Groß und klein</td><td>gleich</td><td>apfel und Apfel stehen zusammen</td></tr>
+</table>
+<h3>Wann die strikte Zeichenfolge besser ist</h3>
+<p>Für Programmcode, Dateinamen auf Servern oder Datenbank-Schlüssel brauchst du manchmal die exakte Reihenfolge nach Zeichencode. Dafür gibt es die strikte Sortiermethode. Für normale Texte nimmst du immer die deutsche Sortierung.</p>
 
-      <h2>Strikte Zeichenreihenfolge für technische Zwecke</h2>
-      <p>Schaltest du die deutschen Sortierregeln aus, sortiert das Tool stattdessen nach der exakten technischen Zeichenreihenfolge (Unicode-Codepunkt). Das ist sinnvoll, wenn du zum Beispiel Programmcode, Datenbankschlüssel oder andere technische Bezeichner sortieren möchtest, bei denen die exakte, reproduzierbare Zeichenfolge wichtiger ist als die sprachlich "natürliche" Reihenfolge.</p>
+<h2>Zahlen natürlich sortieren</h2>
+<p>Computer sortieren „Datei 10“ oft vor „Datei 2“, weil sie Zeichen für Zeichen vergleichen. Die natürliche Sortierung erkennt Zahlen und ordnet richtig: Datei 1, Datei 2, Datei 10. Das ist wichtig für Kapitel, Rechnungsnummern und Fotos.</p>
 
-      <h2>Duplikate automatisch entfernen</h2>
-      <p>Bei längeren Listen, die aus mehreren Quellen zusammengeführt wurden (zum Beispiel beim Kombinieren mehrerer Namenslisten oder E-Mail-Verteiler), kommt es häufig zu doppelten Einträgen. Mit der Option "Doppelte Zeilen entfernen" bereinigt das Tool die Liste automatisch, während sie sortiert wird, sodass jeder Eintrag nur noch einmal erscheint.</p>
+<h2>Duplikate entfernen</h2>
+<p>Mit der Duplikat-Option werden doppelte Zeilen automatisch gelöscht. Das ist praktisch, wenn du mehrere Listen zusammengefügt hast, etwa Anmeldungen aus 2 Formularen. Achte auf Schreibweisen: „Müller“ und „Mueller“ gelten als unterschiedliche Einträge.</p>
 
-      <h2>Sortierung nach Länge statt Alphabet</h2>
-      <p>Manchmal ist nicht die alphabetische Reihenfolge relevant, sondern die Länge der Einträge – zum Beispiel um die kürzesten oder längsten Wörter in einer Liste zu identifizieren, oder um eine Liste von Produktnamen nach Textlänge für ein Layout zu ordnen. Mit dieser Option sortierst du stattdessen nach der Zeichenanzahl jeder Zeile, bei gleicher Länge alphabetisch als Tie-Breaker.</p>
+<h2>Nach Länge sortieren</h2>
+<p>Neben dem Alphabet kannst du nach der Länge der Einträge sortieren. Das hilft bei Keyword-Listen, Domainnamen oder wenn du kurze Begriffe für Buttons und Menüs suchst.</p>
 
-      <h2>Anwendungsbeispiele</h2>
-      <p>Alphabetisches Sortieren wird häufig gebraucht, um Namenslisten für Klassenlisten, Teilnehmerlisten oder Adressbücher zu ordnen, um Wortlisten für Vokabellisten oder Glossare vorzubereiten, oder um Aufzählungen in Dokumenten und Präsentationen in eine logische Reihenfolge zu bringen, bevor sie veröffentlicht werden.</p>
+<h2>So sortierst du eine Liste aus Excel oder Word</h2>
+<ol>
+<li>Spalte in Excel markieren und kopieren, oder Liste aus Word kopieren.</li>
+<li>Hier einfügen. Jede Zeile wird ein Eintrag.</li>
+<li>Reihenfolge (A bis Z oder Z bis A) und Optionen wählen.</li>
+<li>„Ergebnis kopieren“ klicken und zurück in Excel oder Word einfügen.</li>
+</ol>
+<p>Steht deine Liste mit Kommas in einer Zeile, etwa „Anna, Ben, Clara“, wandle sie vorher mit dem <a href="/tools/kommaliste-umwandeln">Kommaliste Umwandler</a> in eine Spalte um.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Die gesamte Sortierung findet lokal in deinem Browser statt. Deine eingegebene Liste wird nicht an einen Server übertragen oder gespeichert.</p>
-    </article>
+<h2>Nach Nachnamen sortieren: so geht es</h2>
+<p>Steht der Vorname vorne, sortiert das Tool nach dem Vornamen. Für eine Sortierung nach Nachnamen schreibst du die Liste im Format „Nachname, Vorname“. In Excel geht das mit der Funktion „Text in Spalten“, danach setzt du die Spalten in neuer Reihenfolge zusammen.</p>
+
+<h2>Sortieren in Word, Excel und Google Docs</h2>
+<table>
+<tr><th>Programm</th><th>So geht es</th></tr>
+<tr><td>Excel</td><td>Daten, Sortieren, A bis Z</td></tr>
+<tr><td>Word</td><td>Start, Absatz, Sortieren-Symbol (A bis Z mit Pfeil)</td></tr>
+<tr><td>Google Docs</td><td>Nur über Add-ons, darum ist ein Online-Tool hier schneller</td></tr>
+</table>
+
+<h2>Datenschutz</h2>
+<p>Deine Liste wird ausschließlich im Browser sortiert. Namenslisten mit personenbezogenen Daten verlassen dein Gerät nicht. Das ist für Lehrkräfte, Vereine und Personalabteilungen ein wichtiger Punkt.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie werden Umlaute sortiert?</h3>
+<p>Nach DIN 5007: ä wie a, ö wie o, ü wie u und ß wie ss. „Äpfel“ steht also neben „Apfel“.</p>
+<h3>Kann ich Z bis A sortieren?</h3>
+<p>Ja, über die Option Reihenfolge kannst du absteigend sortieren.</p>
+<h3>Wie entferne ich doppelte Einträge?</h3>
+<p>Aktiviere die Duplikat-Option. Gleiche Zeilen bleiben dann nur einmal stehen.</p>
+<h3>Warum steht Datei 10 vor Datei 2?</h3>
+<p>Das passiert bei reiner Zeichensortierung. Mit der natürlichen Sortierung werden Zahlen richtig erkannt.</p>
+<h3>Gibt es eine Begrenzung der Listenlänge?</h3>
+<p>Nein. Auch Listen mit vielen tausend Zeilen werden in Sekunden sortiert.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -150,10 +203,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -214,5 +269,6 @@ document.getElementById('copyBtn').addEventListener('click', () => {
 });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

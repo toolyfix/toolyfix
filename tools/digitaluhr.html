@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Digitaluhr Online – Mit Weltzeit & Vollbild | Toolyfix</title>
-<meta name="description" content="Kostenlose Digitaluhr online: 12- oder 24-Stunden-Format, Sekundenanzeige, mehrere Zeitzonen gleichzeitig und Vollbildmodus als Tischuhr.">
+<!-- tf:seo -->
+<title>Uhrzeit online: Digitaluhr mit Sekunden &amp; Vollbild | Toolyfix</title>
+<meta name="description" content="Wie spät ist es genau? ✓ Uhrzeit mit Sekunden, groß im Vollbild ✓ Weltzeit für New York, London &amp; Tokio ✓ 24h oder 12h ✓ kostenlos als Tischuhr.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/digitaluhr">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Uhrzeit online: Digitaluhr mit Sekunden &amp; Vollbild | Toolyfix">
+<meta property="og:description" content="Wie spät ist es genau? ✓ Uhrzeit mit Sekunden, groß im Vollbild ✓ Weltzeit für New York, London &amp; Tokio ✓ 24h oder 12h ✓ kostenlos als Tischuhr.">
+<meta property="og:url" content="https://toolyfix.de/tools/digitaluhr">
+<meta property="og:image" content="https://toolyfix.de/assets/og/digitaluhr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Uhrzeit online: Digitaluhr mit Sekunden &amp; Vollbild | Toolyfix">
+<meta name="twitter:description" content="Wie spät ist es genau? ✓ Uhrzeit mit Sekunden, groß im Vollbild ✓ Weltzeit für New York, London &amp; Tokio ✓ 24h oder 12h ✓ kostenlos als Tischuhr.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/digitaluhr.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Uhrzeit online: Digitaluhr", "url": "https://toolyfix.de/tools/digitaluhr", "description": "Wie spät ist es genau? ✓ Uhrzeit mit Sekunden, groß im Vollbild ✓ Weltzeit für New York, London & Tokio ✓ 24h oder 12h ✓ kostenlos als Tischuhr.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/digitaluhr.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Uhrzeit online: Digitaluhr", "item": "https://toolyfix.de/tools/digitaluhr"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie spät ist es in Deutschland?", "acceptedAnswer": {"@type": "Answer", "text": "Die Uhr oben zeigt die Zeit deines Geräts. Ist dein Gerät auf Deutschland eingestellt, siehst du MEZ bzw. MESZ."}}, {"@type": "Question", "name": "Wann wird die Uhr umgestellt?", "acceptedAnswer": {"@type": "Answer", "text": "Am letzten Sonntag im März auf Sommerzeit und am letzten Sonntag im Oktober auf Winterzeit."}}, {"@type": "Question", "name": "Warum zeigt die Uhr eine falsche Zeit?", "acceptedAnswer": {"@type": "Answer", "text": "Die Uhr übernimmt die Systemzeit deines Geräts. Aktiviere dort die automatische Zeiteinstellung."}}, {"@type": "Question", "name": "Kann ich mehrere Zeitzonen gleichzeitig sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Füge unter der Uhr weitere Städte hinzu."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen MEZ und UTC?", "acceptedAnswer": {"@type": "Answer", "text": "MEZ liegt 1 Stunde vor UTC, die Sommerzeit MESZ 2 Stunden."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -31,14 +40,12 @@
     color: var(--primary-dark); letter-spacing: 2px; line-height: 1;
   }
   #mainDate { font-size: 1rem; color: var(--ink-soft); margin-top: 12px; }
-
   .toggle-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
   .toggle-btn {
     padding: 9px 16px; border-radius: var(--radius); border: 1px solid var(--border);
     background: var(--surface); cursor: pointer; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 0.85rem;
   }
   .toggle-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-
   .worldclock-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
   .worldclock-card {
     background: var(--bg); border-radius: var(--radius); padding: 16px; position: relative;
@@ -49,10 +56,8 @@
     position: absolute; top: 8px; right: 8px; background: none; border: none; cursor: pointer;
     color: var(--ink-soft); font-size: 1rem;
   }
-
   .add-city-row { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
   .add-city-row select { flex: 1; min-width: 200px; }
-
   /* Fullscreen desk-clock mode */
   body.fullscreen-mode {
     background: #0b0e11;
@@ -93,8 +98,8 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Digitaluhr</p>
-    <h1>Digitaluhr</h1>
-    <p>Deine aktuelle Uhrzeit groß und übersichtlich, mit 12/24-Stunden-Format, optionaler Sekundenanzeige, mehreren Zeitzonen gleichzeitig und einem Vollbildmodus als Tischuhr.</p>
+    <h1>Uhrzeit online: Digitaluhr</h1>
+    <p>Wie spät ist es genau, auf die Sekunde? Hier siehst du die aktuelle Uhrzeit groß und gut lesbar, dazu Weltzeiten von New York bis Tokio. Mit Vollbild wird dein Bildschirm zur Tischuhr.</p>
 
     <div class="tool-panel">
       <div class="clock-display">
@@ -133,28 +138,92 @@
       <div class="worldclock-grid" id="worldclockGrid"></div>
     </div>
 
-    <article class="explainer">
-      <h2>Digitaluhr online: mehr als nur die Uhrzeit anzeigen</h2>
-      <p>Diese Digitaluhr zeigt nicht nur die aktuelle Zeit deines Geräts groß und gut lesbar an, sondern bietet zusätzliche Funktionen, die eine einfache Systemuhr nicht hat: ein umschaltbares 12- oder 24-Stunden-Format, eine optionale Sekundenanzeige, gleichzeitige Anzeige mehrerer Zeitzonen weltweit, und einen Vollbildmodus, der die Seite in eine große, gut ablesbare Tischuhr verwandelt – praktisch für einen zweiten Bildschirm, ein Tablet am Nachttisch oder eine Präsentation.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>Die aktuelle Uhrzeit</b> steht groß oben auf der Seite und läuft sekundengenau mit. Sie richtet sich nach der Zeitzone deines Geräts, in Deutschland also MEZ im Winter und MESZ im Sommer.</p>
+<h2>Wie genau ist die angezeigte Uhrzeit?</h2>
+<p>Die Uhr zeigt die Systemzeit deines Geräts. Smartphones, Windows und macOS gleichen die Uhrzeit automatisch über das Internet mit Zeitservern ab, meist auf Bruchteile einer Sekunde genau. In Deutschland ist die offizielle Zeitquelle die Physikalisch-Technische Bundesanstalt (PTB) in Braunschweig mit ihren Atomuhren.</p>
+<h3>Uhr geht falsch? So stellst du die Zeit richtig ein</h3>
+<ul>
+<li><b>Windows:</b> Einstellungen, Zeit und Sprache, Datum und Uhrzeit, „Uhrzeit automatisch festlegen“ einschalten und „Jetzt synchronisieren“ klicken.</li>
+<li><b>macOS:</b> Systemeinstellungen, Allgemein, Datum und Uhrzeit, „Automatisch einstellen“.</li>
+<li><b>iPhone und Android:</b> In den Datum- und Uhrzeit-Einstellungen „Automatisch“ aktivieren.</li>
+</ul>
 
-      <h2>24-Stunden-Format vs. 12-Stunden-Format</h2>
-      <p>In Deutschland, Österreich und der Schweiz ist das 24-Stunden-Format (auch "Militärzeit" genannt, obwohl das ein irreführender Begriff ist) der übliche Standard – die Uhrzeit läuft von 00:00 bis 23:59 durch, ohne die Zusätze "vormittags" oder "nachmittags". Im englischsprachigen Raum, etwa in den USA, wird dagegen meist das 12-Stunden-Format mit AM/PM verwendet. Mit dem Umschalter oben kannst du zwischen beiden Formaten wechseln, je nachdem, was für dich gewohnter ist oder für wen du die Uhr anzeigst.</p>
+<h2>Sommerzeit und Winterzeit in Deutschland</h2>
+<p>Deutschland nutzt im Winter die Mitteleuropäische Zeit (MEZ, UTC+1) und im Sommer die Mitteleuropäische Sommerzeit (MESZ, UTC+2).</p>
+<table>
+<tr><th>Umstellung</th><th>Wann</th><th>Was passiert</th></tr>
+<tr><td>Beginn Sommerzeit</td><td>Letzter Sonntag im März</td><td>Um 2 Uhr wird die Uhr auf 3 Uhr vorgestellt</td></tr>
+<tr><td>Beginn Winterzeit</td><td>Letzter Sonntag im Oktober</td><td>Um 3 Uhr wird die Uhr auf 2 Uhr zurückgestellt</td></tr>
+</table>
+<p>Eselsbrücke: Im Frühling stellt man die Gartenmöbel vor das Haus, im Herbst zurück in den Schuppen. Die Digitaluhr stellt sich automatisch um.</p>
 
-      <h2>Warum eine Sekundenanzeige nützlich sein kann</h2>
-      <p>Für die meisten alltäglichen Zwecke reicht die Anzeige von Stunden und Minuten aus. Es gibt jedoch Situationen, in denen die Sekundenanzeige hilfreich ist – etwa beim Timing von Präsentationen, beim Synchronisieren mehrerer Geräte oder Uhren, oder einfach aus Neugier, wie genau die aktuelle Uhrzeit gerade ist. Du kannst die Sekundenanzeige über den entsprechenden Button ein- und ausblenden, je nachdem, was du gerade brauchst.</p>
+<h2>Weltzeituhr: Uhrzeit in anderen Ländern</h2>
+<p>Unter der Hauptuhr fügst du weitere Zeitzonen hinzu. Ideal für Telefonate mit Familie im Ausland, Meetings mit internationalen Teams oder um zu prüfen, ob ein Spiel in den USA schon läuft.</p>
+<table>
+<tr><th>Stadt</th><th>Unterschied zu Deutschland (Winter)</th></tr>
+<tr><td>London</td><td>1 Stunde früher</td></tr>
+<tr><td>New York</td><td>6 Stunden früher</td></tr>
+<tr><td>Los Angeles</td><td>9 Stunden früher</td></tr>
+<tr><td>Dubai</td><td>3 Stunden später</td></tr>
+<tr><td>Neu-Delhi</td><td>4,5 Stunden später</td></tr>
+<tr><td>Tokio</td><td>8 Stunden später</td></tr>
+<tr><td>Sydney</td><td>10 Stunden später</td></tr>
+</table>
+<p>Die Unterschiede ändern sich, weil viele Länder zu anderen Terminen oder gar nicht auf Sommerzeit umstellen. Die Weltuhr rechnet das automatisch richtig.</p>
 
-      <h2>Weltzeituhr: mehrere Zeitzonen auf einen Blick</h2>
-      <p>Wenn du regelmäßig mit Menschen in anderen Zeitzonen kommunizierst – sei es für die Arbeit mit internationalen Kollegen, für Videocalls mit Familie im Ausland, oder für die Planung von Reisen – ist es hilfreich, mehrere Uhrzeiten gleichzeitig im Blick zu haben, ohne jedes Mal eine Zeitzonenumrechnung im Kopf machen zu müssen. Wähle einfach eine Stadt aus der Liste und füge sie als zusätzliche Uhr hinzu. Die Zeitzone wird automatisch korrekt berechnet, inklusive Sommerzeit-Umstellungen, da die Berechnung auf den offiziellen Zeitzonendaten deines Browsers basiert.</p>
+<h2>24-Stunden- oder 12-Stunden-Format?</h2>
+<p>In Deutschland ist das 24-Stunden-Format Standard, 15:30 statt 3:30 PM. Das 12-Stunden-Format mit AM und PM ist in den USA, Kanada und Australien üblich. Für Termine mit englischsprachigen Partnern kannst du umschalten.</p>
 
-      <h2>Vollbildmodus als Tischuhr oder Desktop-Uhr</h2>
-      <p>Der Vollbildmodus blendet alle überflüssigen Elemente aus und zeigt nur noch die große Uhrzeit auf dunklem Hintergrund an – ideal, um ein altes Tablet als Nachttischuhr zu verwenden, die Uhr während eines Videocalls im Hintergrund laufen zu lassen, oder sie auf einem zweiten Monitor im Büro anzuzeigen. Mit einem Klick auf "Vollbild beenden" kehrst du jederzeit zur normalen Ansicht zurück.</p>
+<h2>Vollbild: Bildschirm als Tischuhr nutzen</h2>
+<p>Mit „Als Tischuhr (Vollbild)“ füllt die Uhrzeit den ganzen Bildschirm. Praktisch für:</p>
+<ul>
+<li><b>Klassenzimmer und Prüfungen:</b> Uhr per Beamer gut sichtbar für alle.</li>
+<li><b>Präsentationen und Bühne:</b> Redner behalten die Zeit im Blick.</li>
+<li><b>Homeoffice:</b> Altes Tablet als Schreibtischuhr.</li>
+<li><b>Livestreams:</b> Uhr als Fensterquelle in OBS.</li>
+</ul>
+<p>Mein Tipp für Tablets: Schalte in den Einstellungen die automatische Bildschirmsperre aus, sonst wird die Uhr nach ein paar Minuten dunkel.</p>
 
-      <h2>Warum die Uhrzeit auf dem Computer manchmal falsch angezeigt wird</h2>
-      <p>Diese Digitaluhr liest die Uhrzeit direkt von deinem Gerät (Computer, Tablet oder Smartphone) aus. Wenn die angezeigte Uhrzeit nicht stimmt, liegt das in der Regel nicht an diesem Tool, sondern an einer falschen Zeitzonen- oder Uhrzeiteinstellung in deinem Betriebssystem. Die meisten Geräte synchronisieren ihre Uhrzeit automatisch über das Internet (NTP), was in den Systemeinstellungen unter "Datum und Uhrzeit automatisch einstellen" aktiviert sein sollte.</p>
+<h2>Sekunden anzeigen</h2>
+<p>Für den Alltag reicht Stunde und Minute. Die Sekundenanzeige hilft, wenn du genau zu einer bestimmten Zeit etwas starten willst, etwa beim Ticketverkauf, bei Online-Auktionen oder bei einem Livestream. Für Zeitmessungen nimmst du besser die <a href="/tools/timer-stoppuhr">Stoppuhr</a>.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Diese Uhr läuft vollständig lokal in deinem Browser, basierend auf der Systemzeit deines Geräts. Es werden keine Zeitdaten an einen Server übertragen oder gespeichert.</p>
-    </article>
+<h2>Passende Tools rund um die Zeit</h2>
+<p>Zum Wecken nutzt du den <a href="/tools/wecker-online">Online-Wecker</a>, für die Tage bis zu einem Termin den <a href="/tools/countdown-timer">Countdown Timer</a>. Alles läuft im Browser, ohne Anmeldung.</p>
+
+<h2>Uhrzeit als Bildschirmschoner nutzen</h2>
+<p>Öffne die Uhr im Vollbild auf einem alten Laptop oder Tablet. Damit der Bildschirm nicht ausgeht:</p>
+<ul>
+<li><b>Windows:</b> Einstellungen, System, Netzbetrieb, Bildschirm ausschalten nach „Nie“.</li>
+<li><b>macOS:</b> Systemeinstellungen, Sperrbildschirm, Bildschirm ausschalten „Nie“.</li>
+<li><b>iPad:</b> Einstellungen, Anzeige &amp; Helligkeit, Automatische Sperre „Nie“.</li>
+<li><b>Android-Tablet:</b> Einstellungen, Display, Bildschirm-Timeout auf den höchsten Wert.</li>
+</ul>
+<p>Ein Netzteil anschließen, sonst ist der Akku nach ein paar Stunden leer.</p>
+
+<h2>Zeitzonen-Kürzel erklärt</h2>
+<table>
+<tr><th>Kürzel</th><th>Bedeutung</th></tr>
+<tr><td>UTC</td><td>Koordinierte Weltzeit, Grundlage aller Zeitzonen</td></tr>
+<tr><td>MEZ / CET</td><td>Mitteleuropäische Zeit, UTC+1</td></tr>
+<tr><td>MESZ / CEST</td><td>Mitteleuropäische Sommerzeit, UTC+2</td></tr>
+<tr><td>EST / EDT</td><td>US-Ostküste, UTC−5 bzw. UTC−4</td></tr>
+<tr><td>JST</td><td>Japan, UTC+9, ohne Sommerzeit</td></tr>
+</table>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie spät ist es in Deutschland?</h3>
+<p>Die Uhr oben zeigt die Zeit deines Geräts. Ist dein Gerät auf Deutschland eingestellt, siehst du MEZ bzw. MESZ.</p>
+<h3>Wann wird die Uhr umgestellt?</h3>
+<p>Am letzten Sonntag im März auf Sommerzeit und am letzten Sonntag im Oktober auf Winterzeit.</p>
+<h3>Warum zeigt die Uhr eine falsche Zeit?</h3>
+<p>Die Uhr übernimmt die Systemzeit deines Geräts. Aktiviere dort die automatische Zeiteinstellung.</p>
+<h3>Kann ich mehrere Zeitzonen gleichzeitig sehen?</h3>
+<p>Ja. Füge unter der Uhr weitere Städte hinzu.</p>
+<h3>Was ist der Unterschied zwischen MEZ und UTC?</h3>
+<p>MEZ liegt 1 Stunde vor UTC, die Sommerzeit MESZ 2 Stunden.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -162,10 +231,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -269,5 +340,6 @@ setInterval(tick, 1000);
 tick();
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>
