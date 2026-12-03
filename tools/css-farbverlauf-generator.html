@@ -3,13 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CSS Farbverlauf Generator – linear, radial & conic Gradient erstellen | Toolyfix</title>
-<meta name="description" content="CSS Farbverlauf Generator: linear-gradient, radial-gradient und conic-gradient visuell erstellen, mit Transparenz, Presets, Tailwind-Ausgabe und PNG-Export. Kostenlos, ohne Anmeldung.">
+<!-- tf:seo -->
+<title>CSS Farbverlauf Generator: Gradient erstellen | Toolyfix</title>
+<meta name="description" content="CSS Gradient visuell erstellen ✓ linear, radial &amp; conic ✓ Farben &amp; Winkel frei wählbar ✓ fertigen CSS-Code mit 1 Klick kopieren ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://toolyfix.de/tools/css-farbverlauf-generator">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CSS Farbverlauf Generator – linear, radial & conic Gradient erstellen | Toolyfix">
-<meta property="og:description" content="CSS Farbverlauf Generator: linear-gradient, radial-gradient und conic-gradient visuell erstellen, mit Transparenz, Presets, Tailwind-Ausgabe und PNG-Export. Kostenlos, ohne Anmeldung.">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="CSS Farbverlauf Generator: Gradient erstellen | Toolyfix">
+<meta property="og:description" content="CSS Gradient visuell erstellen ✓ linear, radial &amp; conic ✓ Farben &amp; Winkel frei wählbar ✓ fertigen CSS-Code mit 1 Klick kopieren ✓ kostenlos.">
 <meta property="og:url" content="https://toolyfix.de/tools/css-farbverlauf-generator">
+<meta property="og:image" content="https://toolyfix.de/assets/og/css-farbverlauf-generator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CSS Farbverlauf Generator: Gradient erstellen | Toolyfix">
+<meta name="twitter:description" content="CSS Gradient visuell erstellen ✓ linear, radial &amp; conic ✓ Farben &amp; Winkel frei wählbar ✓ fertigen CSS-Code mit 1 Klick kopieren ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/css-farbverlauf-generator.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "CSS Farbverlauf Generator", "url": "https://toolyfix.de/tools/css-farbverlauf-generator", "description": "CSS Gradient visuell erstellen ✓ linear, radial & conic ✓ Farben & Winkel frei wählbar ✓ fertigen CSS-Code mit 1 Klick kopieren ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/css-farbverlauf-generator.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "CSS Farbverlauf Generator", "item": "https://toolyfix.de/tools/css-farbverlauf-generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist der Generator kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, vollständig und ohne Registrierung."}}, {"@type": "Question", "name": "Kann ich den Code kommerziell verwenden?", "acceptedAnswer": {"@type": "Answer", "text": "Der erzeugte Code ist dein eigener. Du kannst ihn in privaten und kommerziellen Projekten einsetzen."}}, {"@type": "Question", "name": "Wie viele Farben kann ich verwenden?", "acceptedAnswer": {"@type": "Answer", "text": "Bis zu acht Farbstopps. Mindestens zwei werden für einen Verlauf benötigt."}}, {"@type": "Question", "name": "Was bedeutet der Winkel bei konischen Verläufen?", "acceptedAnswer": {"@type": "Answer", "text": "Er bestimmt, wo der Verlauf beginnt. Null Grad liegt oben, der Verlauf läuft im Uhrzeigersinn."}}, {"@type": "Question", "name": "Kann ich einen vorhandenen Verlauf importieren?", "acceptedAnswer": {"@type": "Answer", "text": "Aktuell nicht. Nutze die Vorlagen als Ausgangspunkt und passe Farben und Positionen an."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -56,7 +69,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.site-header,.site-footer,.tf-related,.tf-intro,.tf-wrap>h1,.tf-article,.tf-noprint,.toast{display:none!important}body{background:#fff}.tf-wrap{padding:0;max-width:none}}
-
 #pv{height:240px;border-radius:12px;border:1px solid var(--line);transition:none}
 .smp{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:14px}
 .smp .tx{font-size:clamp(2rem,9vw,3.4rem);font-weight:800;line-height:1.1}
@@ -77,8 +89,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .rg{display:flex;gap:10px;align-items:center}.rg input[type=range]{flex:1}.rg input[type=number]{width:84px}
 @media(max-width:560px){.st{grid-template-columns:44px 1fr 34px}.st .al{grid-column:1/3}}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F9VY193ZMP');</script>
 </head>
 <body>
 <header class="site-header">
@@ -89,8 +99,9 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 </header>
 <main>
 <div class="tf-wrap">
+<p class="tf-crumb"><a href="/">Toolyfix</a> / CSS Farbverlauf Generator</p>
 <h1>CSS Farbverlauf Generator</h1>
-<p class="tf-intro">Gestalte lineare, radiale und kegelförmige Farbverläufe mit bis zu acht Farbstopps und kopiere den fertigen CSS-Code – oder exportiere den Verlauf als PNG.</p>
+<p class="tf-intro">Du willst einen Farbverlauf für deine Website, aber keine Zeit für CSS-Syntax? Farben und Richtung wählen, Vorschau ansehen, Code kopieren.</p>
 <nav class="tf-related" aria-label="Passende Tools"><b>Passende Tools:</b><a href="/tools/farbwaehler">Farbwähler</a><a href="/tools/farbpalette-generator">Farbpalette Generator</a><a href="/tools/seitenverhaeltnis-rechner">Seitenverhältnis Rechner</a><a href="/tools/bild-komprimieren">Bilder Komprimieren</a></nav>
 
 <section class="tf-card">
@@ -217,10 +228,12 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -317,5 +330,6 @@ $('png').onclick=function(){
 vis();list();paint();
 
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

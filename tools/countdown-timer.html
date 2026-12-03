@@ -3,13 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Countdown Timer online – Countdown bis zum Datum, Weihnachten, Urlaub | Toolyfix</title>
-<meta name="description" content="Countdown Timer: Tage, Stunden, Minuten und Sekunden bis zu deinem Wunschtermin. Mehrere Countdowns, Vorlagen, Werktage, Vollbild, teilbarer Link und Alarmton. Kostenlos im Browser.">
+<!-- tf:seo -->
+<title>Countdown Timer bis Datum: Tage bis Weihnachten | Toolyfix</title>
+<meta name="description" content="Wie viele Tage noch? ✓ Countdown bis Weihnachten, Urlaub, Hochzeit oder Silvester ✓ live bis zur Sekunde ✓ teilen per Link ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://toolyfix.de/tools/countdown-timer">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Countdown Timer online – Countdown bis zum Datum, Weihnachten, Urlaub | Toolyfix">
-<meta property="og:description" content="Countdown Timer: Tage, Stunden, Minuten und Sekunden bis zu deinem Wunschtermin. Mehrere Countdowns, Vorlagen, Werktage, Vollbild, teilbarer Link und Alarmton. Kostenlos im Browser.">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Countdown Timer bis Datum: Tage bis Weihnachten | Toolyfix">
+<meta property="og:description" content="Wie viele Tage noch? ✓ Countdown bis Weihnachten, Urlaub, Hochzeit oder Silvester ✓ live bis zur Sekunde ✓ teilen per Link ✓ kostenlos.">
 <meta property="og:url" content="https://toolyfix.de/tools/countdown-timer">
+<meta property="og:image" content="https://toolyfix.de/assets/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Countdown Timer bis Datum: Tage bis Weihnachten | Toolyfix">
+<meta name="twitter:description" content="Wie viele Tage noch? ✓ Countdown bis Weihnachten, Urlaub, Hochzeit oder Silvester ✓ live bis zur Sekunde ✓ teilen per Link ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/home.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Countdown Timer", "url": "https://toolyfix.de/tools/countdown-timer", "description": "Wie viele Tage noch? ✓ Countdown bis Weihnachten, Urlaub, Hochzeit oder Silvester ✓ live bis zur Sekunde ✓ teilen per Link ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/home.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Countdown Timer", "item": "https://toolyfix.de/tools/countdown-timer"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist der Countdown Timer kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, ohne Anmeldung und ohne Einschränkung der Anzahl."}}, {"@type": "Question", "name": "Wie viele Countdowns kann ich speichern?", "acceptedAnswer": {"@type": "Answer", "text": "Beliebig viele. Praktisch ist die Menge nur durch den Speicherplatz deines Browsers begrenzt."}}, {"@type": "Question", "name": "Funktioniert der Countdown auch auf dem Smartphone?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, die Anzeige skaliert mit dem Bildschirm. Für den Alarmton muss die Seite geöffnet bleiben."}}, {"@type": "Question", "name": "Kann ich den Countdown in meine Webseite einbetten?", "acceptedAnswer": {"@type": "Answer", "text": "Dieses Tool ist für die persönliche Nutzung gedacht. Für Webseiten brauchst du ein eigenes Skript."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen Countdown und Timer?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Countdown zählt bis zu einem festen Datum, ein Timer zählt eine festgelegte Dauer herunter. Für Dauern nutzt du den Timer und die Stoppuhr."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -56,7 +69,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.site-header,.site-footer,.tf-related,.tf-intro,.tf-wrap>h1,.tf-article,.tf-noprint,.toast{display:none!important}body{background:#fff}.tf-wrap{padding:0;max-width:none}}
-
 .disp{--cd:#1D3557;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 14px;text-align:center}
 .disp .tt{font-size:clamp(1.2rem,4.5vw,1.8rem);font-weight:700;color:var(--cd);margin:0 0 14px;overflow-wrap:anywhere}
 .dg{display:flex;justify-content:center;gap:clamp(6px,2vw,16px);flex-wrap:wrap}
@@ -85,8 +97,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .cl button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer}
 .cl button.rm{color:var(--bad)}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F9VY193ZMP');</script>
 </head>
 <body>
 <header class="site-header">
@@ -97,8 +107,9 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 </header>
 <main>
 <div class="tf-wrap">
+<p class="tf-crumb"><a href="/">Toolyfix</a> / Countdown Timer</p>
 <h1>Countdown Timer</h1>
-<p class="tf-intro">Zähle live herunter bis zu deinem Termin: Urlaub, Prüfung, Weihnachten oder Hochzeit. Speichere mehrere Countdowns, teile sie per Link und zeige sie im Vollbild.</p>
+<p class="tf-intro">Wie viele Tage noch bis Weihnachten, Urlaub oder Hochzeit? Wähle das Datum und sieh den Countdown live bis zur Sekunde, zum Teilen per Link.</p>
 <nav class="tf-related" aria-label="Passende Tools"><b>Passende Tools:</b><a href="/tools/geburtstags-countdown">Geburtstags Countdown</a><a href="/tools/timer-stoppuhr">Timer &amp; Stoppuhr</a><a href="/tools/wecker-online">Wecker Online</a><a href="/tools/digitaluhr">Digitaluhr</a><a href="/tools/kalender-generator">Kalender Generator</a></nav>
 
 <section class="disp" id="disp" aria-live="off">
@@ -222,10 +233,12 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -321,5 +334,6 @@ $('cl').addEventListener('click',function(e){
 setInterval(tick,500);
 
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

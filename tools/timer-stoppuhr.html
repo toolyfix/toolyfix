@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Timer & Stoppuhr Online – Mit Runden & Vollbild | Toolyfix</title>
-<meta name="description" content="Kostenloser Timer und Stoppuhr online. Countdown mit Alarmton, Stoppuhr mit Rundenzeiten, Vollbildmodus. Direkt im Browser, ohne Anmeldung.">
+<!-- tf:seo -->
+<title>Stoppuhr &amp; Timer online: mit Alarm &amp; Runden | Toolyfix</title>
+<meta name="description" content="Stoppuhr online mit Rundenzeiten &amp; Timer mit Alarmton ✓ 1, 5, 10 Minuten mit 1 Klick ✓ Vollbild für Sport, Küche &amp; Unterricht ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/timer-stoppuhr">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Stoppuhr &amp; Timer online: mit Alarm &amp; Runden | Toolyfix">
+<meta property="og:description" content="Stoppuhr online mit Rundenzeiten &amp; Timer mit Alarmton ✓ 1, 5, 10 Minuten mit 1 Klick ✓ Vollbild für Sport, Küche &amp; Unterricht ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/timer-stoppuhr">
+<meta property="og:image" content="https://toolyfix.de/assets/og/timer-stoppuhr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stoppuhr &amp; Timer online: mit Alarm &amp; Runden | Toolyfix">
+<meta name="twitter:description" content="Stoppuhr online mit Rundenzeiten &amp; Timer mit Alarmton ✓ 1, 5, 10 Minuten mit 1 Klick ✓ Vollbild für Sport, Küche &amp; Unterricht ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/timer-stoppuhr.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Stoppuhr & Timer online", "url": "https://toolyfix.de/tools/timer-stoppuhr", "description": "Stoppuhr online mit Rundenzeiten & Timer mit Alarmton ✓ 1, 5, 10 Minuten mit 1 Klick ✓ Vollbild für Sport, Küche & Unterricht ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/timer-stoppuhr.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Stoppuhr & Timer online", "item": "https://toolyfix.de/tools/timer-stoppuhr"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Läuft die Stoppuhr weiter, wenn ich den Tab wechsle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Sie rechnet mit der Systemzeit und zeigt beim Zurückkehren die korrekte Zeit."}}, {"@type": "Question", "name": "Warum klingelt der Timer nicht?", "acceptedAnswer": {"@type": "Answer", "text": "Prüfe Lautstärke und Stummschalter. Der Tab muss geöffnet bleiben und das Handy darf nicht gesperrt sein."}}, {"@type": "Question", "name": "Kann ich Rundenzeiten speichern?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Klicke während der Messung auf „Runde“. Die Zeiten erscheinen in einer Liste."}}, {"@type": "Question", "name": "Gibt es einen Vollbildmodus?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, für Timer und Stoppuhr. Ideal für Beamer, Sporthalle und Küche."}}, {"@type": "Question", "name": "Kann ich den Timer pausieren?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Mit „Pause“ hältst du ihn an und setzt ihn später an derselben Stelle fort."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,7 +37,6 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .mode-toggle { display: flex; gap: 8px; margin-bottom: 20px; }
   .mode-btn {
     padding: 10px 18px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -37,35 +45,29 @@
   .mode-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
   .mode-panel { display: none; }
   .mode-panel.active { display: block; }
-
   .big-display {
     text-align: center; padding: 48px 16px; background: var(--bg); border-radius: var(--radius); margin-bottom: 20px;
   }
   #timerDisplay, #stopwatchDisplay {
     font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.6rem, 10vw, 4.5rem); font-weight: 700; color: var(--primary-dark);
   }
-
   .timer-set-row { display: flex; gap: 12px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap; }
   .timer-set-field { display: flex; flex-direction: column; align-items: center; gap: 6px; }
   .timer-set-field input { width: 80px; text-align: center; font-size: 1.3rem; }
   .timer-set-field label { font-size: 0.78rem; color: var(--ink-soft); }
-
   .preset-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-bottom: 20px; }
   .preset-btn {
     padding: 7px 14px; border-radius: var(--radius); border: 1px solid var(--border);
     background: var(--surface); cursor: pointer; font-size: 0.82rem; font-weight: 600;
   }
-
   .control-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
   .control-row .btn { min-width: 110px; }
-
   .lap-list { max-height: 220px; overflow-y: auto; }
   .lap-item {
     display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border);
     font-family: 'Space Grotesk', sans-serif; font-size: 0.95rem;
   }
   .lap-item .lap-num { color: var(--ink-soft); font-family: 'Inter', sans-serif; font-size: 0.85rem; }
-
   /* Fullscreen mode */
   body.fs-mode { background: #0b0e11; }
   body.fs-mode .site-header, body.fs-mode .explainer, body.fs-mode .site-footer,
@@ -96,11 +98,11 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Timer & Stoppuhr</p>
-    <h1>Timer & Stoppuhr</h1>
+    <h1>Stoppuhr &amp; Timer online</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/wecker-online.html">⏰ Wecker Online</a>
-      <a href="/tools/digitaluhr.html">🕐 Digitaluhr</a>
+      <a href="/tools/wecker-online">⏰ Wecker Online</a>
+      <a href="/tools/digitaluhr">🕐 Digitaluhr</a>
     </div>
 
     <p>Countdown-Timer mit Alarmton für Kochen, Sport oder Pausen, plus eine Stoppuhr mit Rundenzeiten – beides mit Vollbildmodus für gute Ablesbarkeit aus der Distanz.</p>
@@ -149,28 +151,93 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Timer und Stoppuhr online: zwei Werkzeuge, ein Tool</h2>
-      <p>Ein Timer zählt von einer eingestellten Zeit rückwärts bis null und meldet sich dann mit einem Alarmton – ideal zum Kochen, für Trainingsintervalle, Pausen oder Präsentationen. Eine Stoppuhr macht das Gegenteil: Sie zählt ab dem Start aufwärts und misst, wie viel Zeit vergangen ist – klassisch für Sport, Experimente oder die Zeitmessung bei Wettbewerben. Dieses Tool vereint beides in einer Oberfläche, sodass du nicht zwischen zwei verschiedenen Webseiten wechseln musst.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>Stoppuhr:</b> Reiter „Stoppuhr“, „Start“ klicken, mit „Runde“ Zwischenzeiten speichern. <b>Timer:</b> Reiter „Timer“, Zeit einstellen oder eine Vorlage wie „5 Min“ wählen und starten. Am Ende ertönt ein Alarm.</p>
+<h2>Timer: Countdown mit Alarmton</h2>
+<p>Der Timer zählt eine eingestellte Zeit herunter und gibt am Ende einen Alarmton aus. Stunden, Minuten und Sekunden stellst du frei ein oder nimmst eine Vorlage.</p>
+<table>
+<tr><th>Vorlage</th><th>Typischer Einsatz</th></tr>
+<tr><td>1 Min</td><td>Plank, Zähneputzen, Tee ziehen lassen</td></tr>
+<tr><td>5 Min</td><td>Pause, Eier kochen (wachsweich), Präsentationsteil</td></tr>
+<tr><td>10 Min</td><td>Nudeln, Gruppenarbeit, Meditation</td></tr>
+<tr><td>15 Min</td><td>Powernap, Stand-up-Meeting</td></tr>
+<tr><td>30 Min</td><td>Lernblock, Backofen, Workout</td></tr>
+</table>
 
-      <h2>Timer mit Voreinstellungen für häufige Zeiten</h2>
-      <p>Für häufig genutzte Zeitspannen wie 1, 5, 10, 15 oder 30 Minuten stehen Schnellauswahl-Buttons bereit, sodass du nicht jedes Mal manuell Stunden, Minuten und Sekunden eintippen musst. Für alle anderen Zeiten kannst du die Felder frei einstellen, zum Beispiel für einen 7-minütigen Eier-Timer oder eine 90-minütige Arbeitsphase nach der Pomodoro-Methode.</p>
+<h2>Stoppuhr mit Rundenzeiten</h2>
+<p>Die Stoppuhr zeigt Hundertstelsekunden an. Mit „Runde“ speicherst du Zwischenzeiten, ohne die Messung anzuhalten. Die Liste zeigt jede Runde einzeln und die Gesamtzeit.</p>
+<ul>
+<li><b>Laufen und Schwimmen:</b> Zeit pro Runde auf der Bahn messen.</li>
+<li><b>Intervalltraining:</b> Belastung und Pause vergleichen.</li>
+<li><b>Sportunterricht:</b> Mehrere Läufer nacheinander erfassen.</li>
+<li><b>Präsentation üben:</b> Zeit pro Folie notieren.</li>
+<li><b>Arbeit und Haushalt:</b> Wie lange dauert eine Aufgabe wirklich?</li>
+</ul>
+<p>Für die Umrechnung deiner Laufzeiten in Pace und Zielzeiten nutzt du den <a href="/tools/pace-rechner">Pace Rechner</a>.</p>
 
-      <h2>Warum ertönt kein Alarm, wenn der Timer abläuft?</h2>
-      <p>Browser blockieren automatisch abspielende Töne, solange du noch nicht mit der Seite interagiert hast. Da du den Timer aber selbst über den Start-Button auslöst, ist diese Interaktion in der Regel bereits erfolgt, und der Alarmton sollte zuverlässig funktionieren. Wichtig ist außerdem, dass dieser Browser-Tab geöffnet bleibt, während der Timer läuft – ein geschlossener Tab kann den Alarm nicht mehr auslösen.</p>
+<h2>Vollbild für Sporthalle, Küche und Klassenzimmer</h2>
+<p>Im Vollbild füllen die Ziffern den ganzen Bildschirm. Per Beamer oder Fernseher sehen alle die Zeit, etwa bei Prüfungen, Workshops oder beim Zirkeltraining. Ich nutze das gern für Pausen in Seminaren: 10 Minuten groß an die Wand, dann weiß jeder Bescheid.</p>
 
-      <h2>Stoppuhr mit Rundenzeiten (Lap-Funktion)</h2>
-      <p>Während die Stoppuhr läuft, kannst du per Klick auf "Runde" Zwischenzeiten festhalten, ohne die Gesamtmessung zu unterbrechen. Das ist besonders nützlich beim Laufen oder Schwimmen, um die Zeit für jede einzelne Runde zu protokollieren, oder bei Experimenten, bei denen mehrere Teilschritte zeitlich erfasst werden müssen.</p>
+<h2>Kein Alarm zu hören? So löst du das</h2>
+<ol>
+<li><b>Einmal auf die Seite klicken:</b> Browser spielen Töne erst nach einer Interaktion ab. Der Klick auf „Start“ reicht.</li>
+<li><b>Lautstärke und Stummschalter prüfen</b>, auch am Handy-Seitenschalter.</li>
+<li><b>Tab nicht schließen.</b> Ein Tab im Hintergrund funktioniert, ein geschlossener nicht.</li>
+<li><b>Energiesparen:</b> Gesperrte Handys pausieren Webseiten. Lass den Bildschirm an.</li>
+</ol>
 
-      <h2>Vollbildmodus für bessere Ablesbarkeit</h2>
-      <p>Der Vollbildmodus zeigt die Zeit besonders groß auf dunklem Hintergrund an und blendet alle anderen Elemente aus. Das ist praktisch, wenn du den Timer oder die Stoppuhr von weiter weg ablesen musst – etwa beim Sport im Raum, während einer Präsentation, oder wenn das Gerät auf der Arbeitsplatte in der Küche steht, während du kochst.</p>
+<h2>Wie genau ist die Zeitmessung?</h2>
+<p>Die Stoppuhr rechnet mit der Systemzeit und nicht mit einfachem Hochzählen. Dadurch bleibt sie auch genau, wenn der Tab kurz im Hintergrund war. Die Anzeige wird etwa 30 Mal pro Sekunde aktualisiert. Für offizielle Wettkämpfe gilt aber: Handmessungen haben immer eine Reaktionszeit von etwa 0,1 bis 0,2 Sekunden beim Drücken.</p>
 
-      <h2>Genauigkeit der Zeitmessung</h2>
-      <p>Die Stoppuhr misst auf Hundertstelsekunden genau, basierend auf der internen Systemzeit deines Geräts. Für alltägliche Zwecke wie Sport, Kochen oder Spiele ist diese Genauigkeit mehr als ausreichend. Für professionelle Wettkampfzeitmessung mit Anforderungen an zertifizierte Präzision werden dagegen spezialisierte Hardware-Zeitmessgeräte eingesetzt.</p>
+<h2>Timer für Lernen und Konzentration</h2>
+<h3>Pomodoro-Technik</h3>
+<p>25 Minuten konzentriert arbeiten, 5 Minuten Pause, nach 4 Runden 15 bis 30 Minuten Pause. Stelle den Timer auf 25 Minuten und lege das Handy weg.</p>
+<h3>Lernblöcke für Prüfungen</h3>
+<p>Viele Schüler und Studierende lernen in Blöcken von 45 bis 50 Minuten. Mit dem Timer hältst du die Pausen ein, statt sie zu verlängern.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Timer und Stoppuhr laufen vollständig lokal in deinem Browser. Es werden keine Zeiten oder Daten an einen Server übertragen oder gespeichert.</p>
-    </article>
+<h2>Stoppuhr, Timer, Wecker oder Countdown?</h2>
+<table>
+<tr><th>Frage</th><th>Tool</th></tr>
+<tr><td>Wie lange dauert es?</td><td>Stoppuhr</td></tr>
+<tr><td>Sag mir in 10 Minuten Bescheid</td><td>Timer</td></tr>
+<tr><td>Sag mir um 14:00 Bescheid</td><td><a href="/tools/wecker-online">Wecker</a></td></tr>
+<tr><td>Wie viele Tage bis Weihnachten?</td><td><a href="/tools/countdown-timer">Countdown</a></td></tr>
+</table>
+
+<h2>Datenschutz</h2>
+<p>Stoppuhr und Timer laufen komplett in deinem Browser. Es werden keine Daten gespeichert oder übertragen.</p>
+
+<h2>Küchentimer: typische Garzeiten</h2>
+<table>
+<tr><th>Gericht</th><th>Zeit</th></tr>
+<tr><td>Ei weich (Größe M, kochend ins Wasser)</td><td>ca. 5 bis 6 Minuten</td></tr>
+<tr><td>Ei hart</td><td>ca. 9 bis 10 Minuten</td></tr>
+<tr><td>Spaghetti</td><td>8 bis 10 Minuten, siehe Packung</td></tr>
+<tr><td>Reis</td><td>15 bis 20 Minuten</td></tr>
+<tr><td>Schwarzer Tee</td><td>3 bis 5 Minuten</td></tr>
+<tr><td>Grüner Tee</td><td>2 bis 3 Minuten</td></tr>
+</table>
+<p>Die Zeiten sind Richtwerte. Herd, Topf und Menge verändern sie.</p>
+
+<h2>Intervalltraining mit Timer</h2>
+<p>Beim HIIT wechseln kurze, harte Belastungen mit Pausen. Ein einfacher Plan: 40 Sekunden Übung, 20 Sekunden Pause, 8 Runden. Stell den Timer jeweils neu oder nutze die Stoppuhr mit Rundenfunktion und behalte die Anzeige im Vollbild im Blick.</p>
+
+<h2>Stoppuhr für Präsentationen</h2>
+<p>Übe deinen Vortrag mit der Stoppuhr und drück bei jedem Folienwechsel auf „Runde“. Danach siehst du genau, welcher Teil zu lang ist. Als Faustregel gelten 1 bis 2 Minuten pro Folie. Den gesprochenen Text kannst du vorher im <a href="/tools/wortzaehler">Wortzähler</a> prüfen, der auch die Sprechzeit schätzt.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Läuft die Stoppuhr weiter, wenn ich den Tab wechsle?</h3>
+<p>Ja. Sie rechnet mit der Systemzeit und zeigt beim Zurückkehren die korrekte Zeit.</p>
+<h3>Warum klingelt der Timer nicht?</h3>
+<p>Prüfe Lautstärke und Stummschalter. Der Tab muss geöffnet bleiben und das Handy darf nicht gesperrt sein.</p>
+<h3>Kann ich Rundenzeiten speichern?</h3>
+<p>Ja. Klicke während der Messung auf „Runde“. Die Zeiten erscheinen in einer Liste.</p>
+<h3>Gibt es einen Vollbildmodus?</h3>
+<p>Ja, für Timer und Stoppuhr. Ideal für Beamer, Sporthalle und Küche.</p>
+<h3>Kann ich den Timer pausieren?</h3>
+<p>Ja. Mit „Pause“ hältst du ihn an und setzt ihn später an derselben Stelle fort.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -178,10 +245,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -399,5 +468,6 @@ function renderLaps() {
 }
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

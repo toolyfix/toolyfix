@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Slug Generator – URL Slugs Erstellen | Toolyfix</title>
-<meta name="description" content="Kostenloser Slug Generator: Wandle Titel in saubere URL-Slugs um. Umlaute korrekt (ä→ae, ß→ss), Bindestrich oder Unterstrich, Stoppwörter entfernen, mehrere Zeilen auf einmal.">
+<!-- tf:seo -->
+<title>Slug Generator: SEO-freundliche URL erstellen | Toolyfix</title>
+<meta name="description" content="Aus Titel wird saubere URL ✓ Umlaute korrekt (ä → ae) ✓ Stoppwörter entfernen ✓ viele Titel auf einmal ✓ ideal für WordPress &amp; Shopify ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/slug-generator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Slug Generator: SEO-freundliche URL erstellen | Toolyfix">
+<meta property="og:description" content="Aus Titel wird saubere URL ✓ Umlaute korrekt (ä → ae) ✓ Stoppwörter entfernen ✓ viele Titel auf einmal ✓ ideal für WordPress &amp; Shopify ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/slug-generator">
+<meta property="og:image" content="https://toolyfix.de/assets/og/slug-generator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Slug Generator: SEO-freundliche URL erstellen | Toolyfix">
+<meta name="twitter:description" content="Aus Titel wird saubere URL ✓ Umlaute korrekt (ä → ae) ✓ Stoppwörter entfernen ✓ viele Titel auf einmal ✓ ideal für WordPress &amp; Shopify ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/slug-generator.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Slug Generator: SEO-URL erstellen", "url": "https://toolyfix.de/tools/slug-generator", "description": "Aus Titel wird saubere URL ✓ Umlaute korrekt (ä → ae) ✓ Stoppwörter entfernen ✓ viele Titel auf einmal ✓ ideal für WordPress & Shopify ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/slug-generator.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Slug Generator: SEO-URL erstellen", "item": "https://toolyfix.de/tools/slug-generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist ein Slug?", "acceptedAnswer": {"@type": "Answer", "text": "Der lesbare Teil der URL nach der Domain, zum Beispiel „datum-berechnen“ in toolyfix.de/blog/datum-berechnen."}}, {"@type": "Question", "name": "Wie werden Umlaute im Slug geschrieben?", "acceptedAnswer": {"@type": "Answer", "text": "Als ae, oe, ue und ss. So bleibt das Wort lesbar und es entstehen keine kodierten Zeichen."}}, {"@type": "Question", "name": "Soll ich Bindestriche oder Unterstriche nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Bindestriche. Google erkennt sie als Trennung zwischen Wörtern."}}, {"@type": "Question", "name": "Darf ich den Slug nachträglich ändern?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, aber richte dann eine 301-Weiterleitung von der alten auf die neue URL ein."}}, {"@type": "Question", "name": "Sollte das Jahr im Slug stehen?", "acceptedAnswer": {"@type": "Answer", "text": "Nur wenn der Inhalt dauerhaft an das Jahr gebunden ist. Für Artikel, die du aktualisieren willst, lass es weg."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -50,18 +59,15 @@
   input:checked + .slider-switch { background: var(--primary); }
   input:checked + .slider-switch::before { transform: translateX(20px); }
   .switch-row { display: flex; align-items: center; gap: 10px; height: 38px; }
-
   .stopwords-box { display: none; margin-bottom: 20px; }
   .stopwords-box.visible { display: block; }
   .stopwords-box textarea { font-size: 0.85rem; }
-
   #output {
     font-family: 'Menlo', 'Consolas', monospace;
     font-size: 0.95rem;
     min-height: 120px;
     background: var(--bg);
   }
-
   .textarea-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   @media (max-width: 780px) {
     .textarea-pair { grid-template-columns: 1fr; }
@@ -83,8 +89,8 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Slug Generator</p>
-    <h1>Slug Generator</h1>
-    <p>Wandle einen Titel oder mehrere Zeilen in saubere URL-Slugs um. Deutsche Umlaute werden korrekt übersetzt (ä → ae, nicht nur a), nicht einfach entfernt.</p>
+    <h1>Slug Generator: SEO-URL erstellen</h1>
+    <p>Dein WordPress- oder Shop-Titel soll eine kurze, saubere URL bekommen? Titel eingeben und du erhältst den Slug mit korrekten Umlauten (ä → ae), ohne Sonderzeichen und auf Wunsch ohne Füllwörter.</p>
 
     <div class="tool-panel">
       <div class="options-grid">
@@ -139,34 +145,84 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Was ist ein URL-Slug und wofür wird er gebraucht?</h2>
-      <p>Ein URL-Slug ist der lesbare Teil einer Webadresse, der eine bestimmte Seite eindeutig identifiziert – zum Beispiel steht in der Adresse example.de/blog/slug-generator-erstellen der Teil "slug-generator-erstellen" für den Slug. Ein guter Slug ist kurz, gut lesbar, besteht nur aus Kleinbuchstaben, Zahlen und Bindestrichen, und beschreibt den Inhalt der Seite treffend – sowohl für Menschen als auch für Suchmaschinen. Dieser Slug Generator wandelt einen beliebigen Titel automatisch in ein solches sauberes Format um.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So erstellst du einen Slug:</b> Titel eingeben, zum Beispiel „Die 10 besten Tipps für Äpfel im Garten“. Ergebnis: <code>10-besten-tipps-aepfel-garten</code>. Mehrere Titel? Einfach jeden in eine neue Zeile.</p>
+<h2>Was ist ein URL-Slug?</h2>
+<p>Der Slug ist der lesbare Teil der Adresse hinter der Domain. In <code>toolyfix.de/blog/datum-berechnen</code> ist „datum-berechnen“ der Slug. Er sagt Menschen und Google auf einen Blick, worum es auf der Seite geht.</p>
 
-      <h2>Warum sind saubere Slugs wichtig für SEO?</h2>
-      <p>Suchmaschinen wie Google nutzen die URL einer Seite als einen von vielen Rankingfaktoren. Eine URL wie example.de/p?id=48291 sagt weder Google noch dem Nutzer etwas über den Inhalt der Seite, während example.de/kaffeemaschine-testsieger sofort erkennen lässt, worum es geht. Zusätzlich werden lesbare Slugs häufiger angeklickt, wenn sie in den Suchergebnissen angezeigt werden, weil Nutzer intuitiv einschätzen können, ob die Seite relevant ist. Auch beim Teilen eines Links in sozialen Netzwerken oder per E-Mail wirkt eine kurze, verständliche URL vertrauenswürdiger als eine mit kryptischen Zeichen oder Parametern.</p>
+<h2>Warum gute Slugs für SEO wichtig sind</h2>
+<ul>
+<li><b>Klickrate:</b> In den Suchergebnissen und beim Teilen sieht man die URL. Eine klare Adresse wirkt vertrauenswürdiger als <code>?p=4711</code>.</li>
+<li><b>Relevanz:</b> Das Haupt-Keyword im Slug ist ein kleines, aber klares Signal für das Thema.</li>
+<li><b>Teilen und Merken:</b> Kurze URLs passen in Social-Media-Beiträge, Präsentationen und auf Flyer.</li>
+<li><b>Fehlerfreie Links:</b> Ohne Leerzeichen und Sonderzeichen gibt es keine kaputten Links wie <code>%C3%A4</code>.</li>
+</ul>
 
-      <h2>Warum deutsche Umlaute besondere Behandlung brauchen</h2>
-      <p>Viele einfache Slug-Tools entfernen Umlaute einfach und wandeln ä in a, ö in o und ü in u um – das verändert jedoch die Bedeutung des Wortes und kann zu Verwechslungen führen (aus "Größe" würde "grosse" oder schlimmer "groe" statt der korrekten Form "groesse"). Die korrekte deutsche Transliteration ersetzt ä durch ae, ö durch oe, ü durch ue und ß durch ss – genau wie es auch bei der manuellen Adressumschreibung, in E-Mail-Adressen und in Domainnamen ohne Umlaute üblich ist. Dieser Generator wendet automatisch diese korrekte Umschreibung an, statt die Umlaute einfach zu verschlucken.</p>
+<h2>Umlaute richtig umwandeln: ae statt a</h2>
+<p>Viele Systeme entfernen bei Umlauten einfach die Punkte. Aus „Größe“ wird dann „grosse“ oder schlimmer „grse“. Dieser Generator schreibt Umlaute so, wie man es im Deutschen gewohnt ist:</p>
+<table>
+<tr><th>Zeichen</th><th>wird zu</th><th>Beispiel</th></tr>
+<tr><td>ä, ö, ü</td><td>ae, oe, ue</td><td>Brötchen → broetchen</td></tr>
+<tr><td>ß</td><td>ss</td><td>Straße → strasse</td></tr>
+<tr><td>é, è, ñ</td><td>e, e, n</td><td>Café → cafe</td></tr>
+<tr><td>&amp;</td><td>und</td><td>Tipps &amp; Tricks → tipps-und-tricks</td></tr>
+</table>
 
-      <h2>Bindestrich oder Unterstrich als Trennzeichen?</h2>
-      <p>Google und die meisten SEO-Experten empfehlen den Bindestrich (-) als Trennzeichen in URLs, weil Google einzelne, durch Bindestriche getrennte Wörter als separate Suchbegriffe erkennt, während Unterstriche (_) historisch von manchen Suchmaschinen als Verbindung zwischen den Wörtern interpretiert wurden (aus "wort_wort" wurde teilweise "wortwort" statt zwei getrennter Begriffe). Für die meisten Webseiten, Blogs und Shopsysteme ist der Bindestrich daher die sicherere und empfohlene Wahl. Der Unterstrich wird gelegentlich noch für interne Kennungen, Dateinamen oder in speziellen Systemen verwendet, bei denen der Bindestrich bereits anderweitig belegt ist.</p>
+<h2>Bindestrich oder Unterstrich?</h2>
+<p>Nimm den Bindestrich. Google behandelt ihn als Worttrennung, beim Unterstrich werden Wörter teilweise zusammengelesen. Den Unterstrich brauchst du nur für Dateinamen oder technische Kennungen, in denen Bindestriche nicht erlaubt sind.</p>
 
-      <h2>Stoppwörter entfernen – sinnvoll oder nicht?</h2>
-      <p>Stoppwörter sind häufige Füllwörter wie "und", "der", "für" oder "mit", die für die Bedeutung eines Satzes wichtig sind, in einem Slug aber oft nur unnötige Länge hinzufügen, ohne zusätzliche Suchrelevanz zu bringen. Aus dem Titel "Die besten Rezepte für den Sommer" würde ohne Stoppwörter der Slug "besten-rezepte-sommer" statt "die-besten-rezepte-fuer-den-sommer" entstehen – kürzer, prägnanter und trotzdem verständlich. Für Blogartikel und Produktseiten ist das Entfernen von Stoppwörtern meist empfehlenswert, für Slugs, die exakt einem offiziellen Titel entsprechen müssen (zum Beispiel Buchtitel oder Firmennamen), sollte die Option eher deaktiviert bleiben.</p>
+<h2>Stoppwörter entfernen: sinnvoll oder nicht?</h2>
+<p>Stoppwörter sind kleine Wörter wie „der“, „die“, „und“, „für“ oder „mit“. Sie machen den Slug länger, ohne Inhalt zu liefern. Aus „Wie du einen Lebenslauf für die Bewerbung schreibst“ wird so <code>lebenslauf-bewerbung-schreiben</code>.</p>
+<p>Aber Vorsicht: Manchmal verändert das Weglassen den Sinn. „Leben ohne Zucker“ sollte nicht zu „leben-zucker“ werden. Die Stoppwortliste lässt sich deshalb bearbeiten.</p>
 
-      <h2>Slugs im Bulk-Modus für ganze Listen erstellen</h2>
-      <p>Wenn du mehrere Seitentitel gleichzeitig in Slugs umwandeln möchtest, zum Beispiel für eine Migration von einem alten CMS zu einem neuen System, kannst du einfach jeden Titel in eine eigene Zeile im Eingabefeld schreiben. Das Tool erzeugt dann für jede Zeile automatisch den passenden Slug in der gleichen Reihenfolge im Ausgabefeld, sodass du die komplette Liste mit einem Klick kopieren und in eine Tabelle oder ein CMS einfügen kannst.</p>
+<h2>Die ideale Slug-Länge</h2>
+<p>3 bis 5 Wörter sind ein guter Richtwert. Die Option „Maximale Länge“ kürzt automatisch an einer Wortgrenze. Lass Jahreszahlen weg, wenn du den Artikel später aktualisieren willst: <code>steuer-tipps</code> bleibt aktuell, <code>steuer-tipps-2026</code> veraltet.</p>
+<table>
+<tr><th>Schlecht</th><th>Besser</th></tr>
+<tr><td>/die-10-allerbesten-tipps-wie-man-im-jahr-2026-endlich-abnehmen-kann</td><td>/abnehmen-tipps</td></tr>
+<tr><td>/produkt?id=4711</td><td>/rotwein-trocken-italien</td></tr>
+<tr><td>/Über_Uns</td><td>/ueber-uns</td></tr>
+</table>
 
-      <h2>Wo werden Slugs überall verwendet?</h2>
-      <p>Slugs kommen nicht nur bei Blogartikeln vor, sondern auch bei Produktseiten in Onlineshops, bei Kategorieseiten, in der Dokumentenverwaltung, in Wissensdatenbanken und Wikis, bei Veranstaltungsseiten und sogar außerhalb von Webseiten – etwa als eindeutige ID in Datenbanken, als Dateiname beim Export von Inhalten, oder als Ordnername in Projektstrukturen. Überall dort, wo ein menschenlesbarer, aber technisch sicherer Bezeichner benötigt wird, ist ein Slug die passende Lösung.</p>
+<h2>Viele Slugs auf einmal erstellen</h2>
+<p>Für Shops und Blogs mit vielen Seiten fügst du alle Titel untereinander ein. Jede Zeile ergibt einen Slug, und mit „Alle Slugs kopieren“ übernimmst du die Liste in Excel oder dein CMS-Import.</p>
 
-      <h2>Häufige Fehler bei der manuellen Slug-Erstellung</h2>
-      <p>Wer Slugs von Hand schreibt, vergisst häufig, Leerzeichen konsequent durch das gewählte Trennzeichen zu ersetzen, lässt Großbuchstaben stehen, die zu Problemen bei case-sensitiven Servern führen können, oder übersieht Sonderzeichen wie Anführungszeichen, Schrägstriche oder Klammern, die in einer URL technisch problematisch sind. Auch doppelte Trennzeichen (zum Beispiel durch zwei aufeinanderfolgende Leerzeichen im Originaltitel) werden oft übersehen. Dieses Tool behandelt all diese Fälle automatisch: Sonderzeichen werden entfernt, mehrere Trennzeichen hintereinander werden zu einem zusammengefasst, und führende oder abschließende Trennzeichen werden abgeschnitten.</p>
+<h2>Slug in WordPress, Shopify und Co. ändern</h2>
+<ul>
+<li><b>WordPress:</b> Im Editor rechts unter „URL“ oder „Permalink“.</li>
+<li><b>Shopify:</b> Unten auf der Produktseite unter „Suchmaschinen-Eintrag bearbeiten“.</li>
+<li><b>Wix und Jimdo:</b> In den SEO-Einstellungen der Seite.</li>
+</ul>
+<p><b>Wichtig:</b> Änderst du den Slug einer Seite, die schon bei Google ist, richte eine 301-Weiterleitung von der alten auf die neue Adresse ein. Sonst verlierst du Rankings und Besucher landen auf einer Fehlerseite. Die Länge deines Titels prüfst du mit dem <a href="/tools/zeichenzaehler">Zeichenzähler</a>.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Alle eingegebenen Titel werden ausschließlich lokal in deinem Browser in Slugs umgewandelt. Es findet keine Übertragung an einen Server statt.</p>
-    </article>
+<h2>Beispiele aus WordPress und Shops</h2>
+<table>
+<tr><th>Titel</th><th>Slug</th></tr>
+<tr><td>Rezept: Omas Apfelkuchen mit Streuseln</td><td>omas-apfelkuchen-streuseln</td></tr>
+<tr><td>Die 7 besten Wanderwege im Schwarzwald</td><td>besten-wanderwege-schwarzwald</td></tr>
+<tr><td>Größentabelle für Damen &amp; Herren</td><td>groessentabelle-damen-herren</td></tr>
+<tr><td>Über uns</td><td>ueber-uns</td></tr>
+</table>
+
+<h2>Slugs für Kategorien und Mehrsprachigkeit</h2>
+<p>Halte die Struktur flach. <code>/blog/apfelkuchen</code> ist besser als <code>/blog/2026/11/rezepte/kuchen/apfelkuchen</code>. Bei mehrsprachigen Seiten bekommt jede Sprache ihren eigenen übersetzten Slug, etwa <code>/de/ueber-uns</code> und <code>/en/about-us</code>.</p>
+
+<h2>Keyword im Slug: ja, aber natürlich</h2>
+<p>Das wichtigste Suchwort gehört in den Slug, aber nur einmal. „schuhe-kaufen-schuhe-online-schuhe-guenstig“ wirkt wie Spam und bringt keinen Vorteil. Denk an Menschen, die den Link lesen: Versteht man sofort, worum es geht, ist der Slug gut.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Was ist ein Slug?</h3>
+<p>Der lesbare Teil der URL nach der Domain, zum Beispiel „datum-berechnen“ in toolyfix.de/blog/datum-berechnen.</p>
+<h3>Wie werden Umlaute im Slug geschrieben?</h3>
+<p>Als ae, oe, ue und ss. So bleibt das Wort lesbar und es entstehen keine kodierten Zeichen.</p>
+<h3>Soll ich Bindestriche oder Unterstriche nutzen?</h3>
+<p>Bindestriche. Google erkennt sie als Trennung zwischen Wörtern.</p>
+<h3>Darf ich den Slug nachträglich ändern?</h3>
+<p>Ja, aber richte dann eine 301-Weiterleitung von der alten auf die neue URL ein.</p>
+<h3>Sollte das Jahr im Slug stehen?</h3>
+<p>Nur wenn der Inhalt dauerhaft an das Jahr gebunden ist. Für Artikel, die du aktualisieren willst, lass es weg.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -174,10 +230,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -202,7 +260,7 @@ const umlautMap = {
 };
 
 function replaceUmlauts(str) {
-  return str.replace(/[äöüÄÖÜß]/g, ch => umlautMap[ch]);
+  return str.replace(/[äöüÄÖÜß]/g, ch => umlautMap[ch]).replace(/\s*&\s*/g, ' und ').replace(/\s+\+\s+/g, ' plus ');
 }
 
 function slugifyLine(line) {
@@ -231,8 +289,10 @@ function slugifyLine(line) {
 
   const maxLen = parseInt(maxLengthInput.value, 10);
   if (maxLen > 0 && s.length > maxLen) {
-    s = s.slice(0, maxLen);
-    // avoid ending mid-separator run
+    const cut = s.slice(0, maxLen + 1);
+    const lastSep = cut.lastIndexOf(separator);
+    // an einer Wortgrenze kürzen, wenn möglich
+    s = (s.charAt(maxLen) === separator) ? s.slice(0, maxLen) : (lastSep > 0 ? cut.slice(0, lastSep) : s.slice(0, maxLen));
     s = s.replace(new RegExp(escSep + '+$'), '');
   }
 
@@ -270,5 +330,6 @@ copyBtn.addEventListener('click', () => {
 update();
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

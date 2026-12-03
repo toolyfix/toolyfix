@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Farbpalette Generator – Farbschemata Erstellen | Toolyfix</title>
-<meta name="description" content="Kostenloser Farbpalette Generator: Erstelle komplementäre, analoge, triadische oder monochromatische Farbschemata aus einer Basisfarbe. Farben sperren, neu generieren, als CSS oder HEX-Liste exportieren.">
+<!-- tf:seo -->
+<title>Farbpalette Generator: Farbschema erstellen | Toolyfix</title>
+<meta name="description" content="Passende Farben finden ✓ Farbschema aus 1 Basisfarbe ✓ komplementär, analog &amp; Triade ✓ Farben sperren ✓ Export als CSS &amp; HEX ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/farbpalette-generator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Farbpalette Generator: Farbschema erstellen | Toolyfix">
+<meta property="og:description" content="Passende Farben finden ✓ Farbschema aus 1 Basisfarbe ✓ komplementär, analog &amp; Triade ✓ Farben sperren ✓ Export als CSS &amp; HEX ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/farbpalette-generator">
+<meta property="og:image" content="https://toolyfix.de/assets/og/farbpalette-generator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Farbpalette Generator: Farbschema erstellen | Toolyfix">
+<meta name="twitter:description" content="Passende Farben finden ✓ Farbschema aus 1 Basisfarbe ✓ komplementär, analog &amp; Triade ✓ Farben sperren ✓ Export als CSS &amp; HEX ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/farbpalette-generator.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Farbpalette Generator", "url": "https://toolyfix.de/tools/farbpalette-generator", "description": "Passende Farben finden ✓ Farbschema aus 1 Basisfarbe ✓ komplementär, analog & Triade ✓ Farben sperren ✓ Export als CSS & HEX ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/farbpalette-generator.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Farbpalette Generator", "item": "https://toolyfix.de/tools/farbpalette-generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie viele Farben sollte eine Palette haben?", "acceptedAnswer": {"@type": "Answer", "text": "Meist 4 bis 6: 1 bis 2 Hauptfarben, 1 Akzentfarbe und neutrale Töne für Text und Hintergrund."}}, {"@type": "Question", "name": "Was bedeutet komplementär?", "acceptedAnswer": {"@type": "Answer", "text": "Farben, die sich im Farbkreis gegenüberliegen, etwa Blau und Orange. Sie erzeugen starken Kontrast."}}, {"@type": "Question", "name": "Kann ich einzelne Farben behalten?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Sperre die Farbe mit dem Schloss, dann wird nur der Rest neu generiert."}}, {"@type": "Question", "name": "Wie nutze ich die Palette in Canva?", "acceptedAnswer": {"@type": "Answer", "text": "HEX-Liste kopieren und die Codes im Brand Kit oder direkt im Farbfeld einfügen."}}, {"@type": "Question", "name": "Wie bekomme ich die Farben in Word?", "acceptedAnswer": {"@type": "Answer", "text": "HEX-Liste kopieren und in Word bei Schriftfarbe, Weitere Farben, Benutzerdefiniert den Code eintragen."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -25,7 +34,6 @@
   .controls-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 20px; }
   .controls-row select { padding: 10px 14px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); font-family: 'Inter', sans-serif; font-size: 0.9rem; }
   #baseColorInput { width: 60px; height: 44px; padding: 0; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
-
   .palette-strip { display: flex; flex-wrap: wrap; gap: 0; border-radius: var(--radius); overflow: hidden; margin-bottom: 16px; min-height: 160px; }
   .palette-cell {
     flex: 1; min-width: 100px; display: flex; flex-direction: column; justify-content: flex-end;
@@ -44,7 +52,6 @@
     .palette-cell { min-height: 70px; flex-direction: row; justify-content: space-between; padding: 10px 16px; }
     .lock-btn { position: static; }
   }
-
   .export-box { margin-top: 16px; }
   #exportOutput { font-family: 'Menlo', monospace; font-size: 0.85rem; min-height: 100px; }
 </style>
@@ -64,7 +71,7 @@
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Farbpalette Generator</p>
     <h1>Farbpalette Generator</h1>
-    <p>Erstelle ein Farbschema aus einer Basisfarbe, sperre einzelne Farben und generiere den Rest neu, und exportiere die Palette als CSS-Variablen oder HEX-Liste.</p>
+    <p>Du brauchst Farben für Logo, Website, Präsentation oder Hochzeitseinladung, die wirklich zusammenpassen? Basisfarbe wählen, Harmonie festlegen, Lieblingsfarben sperren und die Palette als HEX oder CSS kopieren.</p>
 
     <div class="tool-panel">
       <div class="controls-row">
@@ -98,31 +105,85 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Farbpaletten erstellen: die Grundlage jedes guten Designs</h2>
-      <p>Eine durchdachte Farbpalette ist eines der wichtigsten Werkzeuge im Webdesign, in der Markenentwicklung und bei der Gestaltung von Präsentationen oder Social-Media-Inhalten. Statt Farben zufällig auszuwählen, nutzt dieser Farbpalette Generator etablierte Farbtheorie-Prinzipien, um aus einer einzigen Basisfarbe automatisch ein stimmiges Farbschema zu erzeugen, das harmonisch wirkt und professionell aussieht.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So erstellst du eine Farbpalette:</b> Basisfarbe wählen, Harmonie-Typ einstellen (zum Beispiel komplementär), „Palette generieren“ klicken. Gefällt dir eine Farbe, sperre sie und generiere nur den Rest neu.</p>
+<h2>Warum eine feste Farbpalette?</h2>
+<p>Eine Farbpalette sorgt dafür, dass Logo, Website, Flyer und Social Media wie aus einem Guss wirken. Marken mit festen Farben werden schneller wiedererkannt. Wer jede Grafik mit neuen Farben baut, wirkt dagegen schnell unprofessionell.</p>
 
-      <h2>Die verschiedenen Harmonie-Typen erklärt</h2>
-      <p><strong>Analog</strong> wählt Farbtöne, die auf dem Farbkreis nah beieinanderliegen (zum Beispiel Blau, Blaugrün und Grün) – das erzeugt ein ruhiges, harmonisches Bild ohne starke Kontraste, ideal für Hintergründe oder dezente Markenauftritte. <strong>Komplementär</strong> nutzt die gegenüberliegende Farbe auf dem Farbkreis (zum Beispiel Blau und Orange) und erzeugt dadurch maximalen visuellen Kontrast, was sich gut für Call-to-Action-Buttons oder Akzente eignet. <strong>Triadisch</strong> verteilt drei Farbtöne gleichmäßig über den Farbkreis (im Abstand von jeweils 120°) und wirkt lebendig und ausgewogen zugleich. <strong>Monochromatisch</strong> verwendet nur einen einzigen Farbton in unterschiedlichen Helligkeits- und Sättigungsstufen – das wirkt besonders elegant und zurückhaltend, weil alle Elemente farblich zusammengehören.</p>
+<h2>Die 5 Harmonie-Typen erklärt</h2>
+<table>
+<tr><th>Typ</th><th>Prinzip</th><th>Wirkung</th><th>Passt zu</th></tr>
+<tr><td>Monochromatisch</td><td>1 Farbton in vielen Helligkeiten</td><td>Ruhig, elegant</td><td>Kanzlei, Praxis, Minimal-Design</td></tr>
+<tr><td>Analog</td><td>Benachbarte Töne im Farbkreis</td><td>Harmonisch, natürlich</td><td>Café, Wellness, Hochzeit</td></tr>
+<tr><td>Komplementär</td><td>Gegenüberliegende Farben</td><td>Kontrastreich, auffällig</td><td>Sport, Sale-Aktionen, Call-to-Action</td></tr>
+<tr><td>Triade</td><td>3 gleichmäßig verteilte Töne</td><td>Lebendig, verspielt</td><td>Kinderangebote, Events, Gaming</td></tr>
+<tr><td>Zufällig</td><td>Freie Kombination</td><td>Überraschend</td><td>Inspiration und Moodboards</td></tr>
+</table>
 
-      <h2>Wie wählt man die richtige Basisfarbe?</h2>
-      <p>Die Basisfarbe sollte im Idealfall bereits mit deiner Marke, deinem Thema oder deiner Zielgruppe zusammenpassen. Blautöne wirken vertrauenswürdig und werden häufig in der Finanz- und Tech-Branche eingesetzt, Grüntöne stehen für Natur, Gesundheit und Nachhaltigkeit, Rot- und Orangetöne wirken energiegeladen und werden oft im Einzelhandel oder in der Gastronomie verwendet. Wenn du bereits ein Logo oder eine Markenfarbe hast, gib genau diesen HEX-Code als Basisfarbe ein, damit die restliche Palette optimal dazu passt.</p>
+<h2>Die richtige Basisfarbe finden</h2>
+<p>Die Basisfarbe ist der Ausgangspunkt. Sie sollte zu deiner Branche und Zielgruppe passen.</p>
+<ul>
+<li><b>Blau:</b> Vertrauen, Seriosität. Typisch für Banken, IT und Versicherungen.</li>
+<li><b>Grün:</b> Natur, Gesundheit, Nachhaltigkeit.</li>
+<li><b>Rot:</b> Energie, Leidenschaft, Dringlichkeit. Gut für Akzente, als Hauptfarbe oft zu laut.</li>
+<li><b>Gelb und Orange:</b> Optimismus, Freundlichkeit. Achtung beim Kontrast mit weißer Schrift.</li>
+<li><b>Schwarz und Gold:</b> Luxus und Exklusivität.</li>
+</ul>
+<p>Hast du schon ein Logo, nimm die Logofarbe als Basis. Den genauen Code holst du dir mit dem <a href="/tools/farbwaehler">Farbwähler</a> aus dem Logo.</p>
 
-      <h2>Farben sperren und gezielt weiterentwickeln</h2>
-      <p>Manchmal gefallen dir bereits zwei oder drei Farben aus einer generierten Palette sehr gut, aber der Rest passt noch nicht. Mit der Sperr-Funktion (Schloss-Symbol) kannst du genau diese Farben fixieren, sodass sie bei einer erneuten Generierung erhalten bleiben, während die restlichen Farben neu berechnet werden. Das beschleunigt den Designprozess erheblich, weil du nicht bei null anfangen musst, sobald ein Teil der Palette bereits passt.</p>
+<h2>Die 60-30-10-Regel</h2>
+<p>Eine bewährte Faustregel für die Aufteilung: 60 % neutrale Hauptfarbe für Hintergründe, 30 % Sekundärfarbe für Flächen und Bereiche, 10 % Akzentfarbe für Buttons und wichtige Hinweise. So wirkt eine Seite ruhig, und das Wichtige fällt trotzdem auf.</p>
 
-      <h2>CSS-Variablen direkt in dein Projekt einbinden</h2>
-      <p>Wenn du deine Palette für eine Webseite verwenden möchtest, exportiere sie direkt als CSS-Variablen (zum Beispiel --color-1: #1D3557;). Diese kannst du in den :root-Bereich deines Stylesheets einfügen und danach überall im Projekt über var(--color-1) referenzieren, statt den HEX-Code an jeder Stelle einzeln einzutragen. Das erleichtert spätere Anpassungen erheblich, weil eine Änderung an einer zentralen Stelle die Farbe überall im Projekt aktualisiert.</p>
+<h2>Farben sperren und weiterentwickeln</h2>
+<p>Klicke bei einer Farbe auf das Schloss, dann bleibt sie bei jedem neuen Durchlauf erhalten. So arbeitest du dich Schritt für Schritt zu deiner perfekten Palette. Ich mache das meist so: Basisfarbe sperren, 5 bis 10 Mal neu generieren, dann die beste zweite Farbe sperren und weiter.</p>
 
-      <h2>Barrierefreiheit bei der Farbauswahl beachten</h2>
-      <p>Auch bei der Erstellung einer Farbpalette lohnt sich ein Blick auf die Barrierefreiheit: Wenn zwei Farben aus deiner Palette als Text- und Hintergrundfarbe kombiniert werden sollen, prüfe zusätzlich mit einem Kontrast-Tool, ob das Kontrastverhältnis den WCAG-Richtlinien entspricht (mindestens 4,5:1 für normalen Text). Eine ästhetisch ansprechende Palette nützt wenig, wenn die Kombination aus Text- und Hintergrundfarbe für einen Teil der Besucher schwer lesbar ist.</p>
+<h2>Export für Website und Design-Tools</h2>
+<h3>CSS-Variablen</h3>
+<p>Mit „Als CSS-Variablen exportieren“ erhältst du fertigen Code wie <code>--color-1: #1D3557;</code>. Den fügst du in dein Stylesheet ein und verwendest die Farbe überall mit <code>var(--color-1)</code>. Änderst du später eine Farbe, ändert sie sich auf der ganzen Website.</p>
+<h3>HEX-Liste</h3>
+<p>Die HEX-Liste passt in Canva, Figma, PowerPoint oder Word. Bei Canva legst du damit ein Brand Kit an.</p>
 
-      <h2>Anwendungsbeispiele für Farbpaletten</h2>
-      <p>Farbpaletten werden nicht nur für Webseiten gebraucht, sondern auch für Präsentationsfolien, Social-Media-Grafiken, Illustrationen, Infografiken, Verpackungsdesign und sogar für die Farbgestaltung von Innenräumen oder Veranstaltungen. Wer regelmäßig Inhalte für mehrere Kanäle erstellt, profitiert davon, eine einmal erstellte Palette konsequent überall wiederzuverwenden, um einen wiedererkennbaren, einheitlichen visuellen Auftritt zu schaffen.</p>
+<h2>Barrierefreiheit nicht vergessen</h2>
+<p>Schöne Farben bringen nichts, wenn Text darauf nicht lesbar ist. Prüfe Schrift- und Hintergrundfarbe mit dem Kontrast-Check im Farbwähler. Für normalen Text brauchst du mindestens 4,5 : 1. Verlasse dich außerdem nie nur auf Farbe, um Informationen zu zeigen, etwa Rot für Fehler. Etwa 8 % der Männer haben eine Rot-Grün-Schwäche.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Die gesamte Farbberechnung findet lokal in deinem Browser statt. Es werden keine Farbwerte oder Paletten an einen Server übertragen oder gespeichert.</p>
-    </article>
+<h2>Beispiele für Paletten nach Branche</h2>
+<table>
+<tr><th>Branche</th><th>Basisfarbe</th><th>Harmonie</th></tr>
+<tr><td>Handwerk</td><td>Dunkelblau</td><td>Komplementär mit Orange</td></tr>
+<tr><td>Bio-Hofladen</td><td>Olivgrün</td><td>Analog mit Braun und Beige</td></tr>
+<tr><td>Kosmetik</td><td>Altrosa</td><td>Monochromatisch</td></tr>
+<tr><td>Tech-Start-up</td><td>Violett</td><td>Triade</td></tr>
+</table>
+<p>Farbverläufe aus deiner Palette erstellst du mit dem <a href="/tools/css-farbverlauf-generator">CSS Farbverlauf Generator</a>.</p>
+
+<h2>Schritt für Schritt zur Markenpalette</h2>
+<ol>
+<li>Basisfarbe aus Logo oder Lieblingsfarbe festlegen und sperren.</li>
+<li>Harmonie „Komplementär“ für eine Akzentfarbe ausprobieren.</li>
+<li>2 neutrale Töne ergänzen: ein sehr helles Grau oder Beige für Hintergründe, ein fast schwarzes Blau oder Grau für Text.</li>
+<li>Kontrast von Text- und Hintergrundfarbe prüfen.</li>
+<li>Palette als HEX-Liste speichern und im Team teilen.</li>
+</ol>
+
+<h2>Farbwirkung in Deutschland</h2>
+<p>Farben wirken je nach Kultur unterschiedlich. In Deutschland verbinden viele Menschen Grün mit Bio und Umwelt, Blau mit Seriosität und Technik, Rot mit Rabatt und Warnung. Schwarz wirkt edel, aber in großen Flächen schnell schwer. Wer international auftritt, sollte die Farbbedeutung im Zielland prüfen.</p>
+
+<h2>Paletten für Hochzeit und Events</h2>
+<p>Auch für Einladungen, Tischdeko und Websites zu Hochzeit oder Geburtstag lohnt eine feste Palette. Beliebt sind analoge Paletten aus Salbeigrün, Creme und Gold oder monochromatische Abstufungen von Altrosa. Mit dem Generator findest du in Minuten ein Farbschema, das auf Papier und Bildschirm stimmig wirkt.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie viele Farben sollte eine Palette haben?</h3>
+<p>Meist 4 bis 6: 1 bis 2 Hauptfarben, 1 Akzentfarbe und neutrale Töne für Text und Hintergrund.</p>
+<h3>Was bedeutet komplementär?</h3>
+<p>Farben, die sich im Farbkreis gegenüberliegen, etwa Blau und Orange. Sie erzeugen starken Kontrast.</p>
+<h3>Kann ich einzelne Farben behalten?</h3>
+<p>Ja. Sperre die Farbe mit dem Schloss, dann wird nur der Rest neu generiert.</p>
+<h3>Wie nutze ich die Palette in Canva?</h3>
+<p>HEX-Liste kopieren und die Codes im Brand Kit oder direkt im Farbfeld einfügen.</p>
+<h3>Wie bekomme ich die Farben in Word?</h3>
+<p>HEX-Liste kopieren und in Word bei Schriftfarbe, Weitere Farben, Benutzerdefiniert den Code eintragen.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -130,10 +191,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -285,5 +348,6 @@ document.getElementById('copyExportBtn').addEventListener('click', () => {
 generatePalette();
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

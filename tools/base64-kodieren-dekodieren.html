@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Base64 Kodieren & Dekodieren – Text & Dateien | Toolyfix</title>
-<meta name="description" content="Kostenloser Base64-Encoder/Decoder: Text oder ganze Dateien in Base64 umwandeln und zurück. Direkt im Browser, ohne Upload auf einen Server.">
+<!-- tf:seo -->
+<title>Base64 Decode &amp; Encode online: Text &amp; Dateien | Toolyfix</title>
+<meta name="description" content="Base64 dekodieren oder kodieren in Sekunden ✓ Text &amp; Dateien ✓ UTF-8 &amp; Umlaute korrekt ✓ Daten verlassen deinen Browser nicht ✓ kostenlos, ohne Anmeldung.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/base64-kodieren-dekodieren">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Base64 Decode &amp; Encode online: Text &amp; Dateien | Toolyfix">
+<meta property="og:description" content="Base64 dekodieren oder kodieren in Sekunden ✓ Text &amp; Dateien ✓ UTF-8 &amp; Umlaute korrekt ✓ Daten verlassen deinen Browser nicht ✓ kostenlos, ohne Anmeldung.">
+<meta property="og:url" content="https://toolyfix.de/tools/base64-kodieren-dekodieren">
+<meta property="og:image" content="https://toolyfix.de/assets/og/base64-kodieren-dekodieren.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Base64 Decode &amp; Encode online: Text &amp; Dateien | Toolyfix">
+<meta name="twitter:description" content="Base64 dekodieren oder kodieren in Sekunden ✓ Text &amp; Dateien ✓ UTF-8 &amp; Umlaute korrekt ✓ Daten verlassen deinen Browser nicht ✓ kostenlos, ohne Anmeldung.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/base64-kodieren-dekodieren.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Base64 kodieren & dekodieren", "url": "https://toolyfix.de/tools/base64-kodieren-dekodieren", "description": "Base64 dekodieren oder kodieren in Sekunden ✓ Text & Dateien ✓ UTF-8 & Umlaute korrekt ✓ Daten verlassen deinen Browser nicht ✓ kostenlos, ohne Anmeldung.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/base64-kodieren-dekodieren.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Base64 kodieren & dekodieren", "item": "https://toolyfix.de/tools/base64-kodieren-dekodieren"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist Base64 eine Verschlüsselung?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Base64 ist nur eine Kodierung, die jeder ohne Schlüssel zurückwandeln kann."}}, {"@type": "Question", "name": "Warum werden meine Umlaute falsch dekodiert?", "acceptedAnswer": {"@type": "Answer", "text": "Der Text wurde nicht als UTF-8 kodiert. Dieses Tool nutzt UTF-8 für beide Richtungen, damit Umlaute erhalten bleiben."}}, {"@type": "Question", "name": "Wie viel größer wird eine Datei als Base64?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa ein Drittel. Aus 3 Byte werden 4 Base64-Zeichen."}}, {"@type": "Question", "name": "Was ist Base64URL?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Variante für URLs, bei der + durch - und / durch _ ersetzt wird. Sie wird zum Beispiel in JWT verwendet."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,7 +37,6 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .mode-toggle { display: flex; gap: 8px; margin-bottom: 20px; }
   .mode-btn {
     padding: 10px 16px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -37,12 +45,10 @@
   .mode-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
   .mode-panel { display: none; }
   .mode-panel.active { display: block; }
-
   .textarea-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   @media (max-width: 780px) { .textarea-pair { grid-template-columns: 1fr; } }
   .textarea-pair label { font-size: 0.85rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
   #base64Output { font-family: 'Menlo', 'Consolas', monospace; font-size: 0.85rem; }
-
   .switch { position: relative; width: 44px; height: 24px; display: inline-block; }
   .switch input { opacity: 0; width: 0; height: 0; }
   .slider-switch { position: absolute; inset: 0; background: var(--border); border-radius: 24px; cursor: pointer; transition: 0.15s; }
@@ -50,7 +56,6 @@
   input:checked + .slider-switch { background: var(--primary); }
   input:checked + .slider-switch::before { transform: translateX(20px); }
   .switch-row { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; margin: 12px 0; }
-
   .dropzone {
     border: 2px dashed var(--border); border-radius: var(--radius); padding: 28px 20px;
     text-align: center; cursor: pointer; margin-bottom: 16px;
@@ -74,10 +79,10 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Base64 Kodieren & Dekodieren</p>
-    <h1>Base64 Kodieren & Dekodieren</h1>
+    <h1>Base64 kodieren &amp; dekodieren</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/binaer-uebersetzer.html">01 Binär Übersetzer</a>
+      <a href="/tools/binaer-uebersetzer">01 Binär Übersetzer</a>
     </div>
 
     <p>Wandle Text oder ganze Dateien in Base64 um, oder dekodiere Base64 zurück in Text oder eine herunterladbare Datei.</p>
@@ -136,25 +141,69 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Was ist Base64 und wofür wird es gebraucht?</h2>
-      <p>Base64 ist ein Verfahren, um beliebige binäre Daten (zum Beispiel ein Bild oder eine PDF-Datei) in eine Zeichenkette aus reinen Text-Zeichen umzuwandeln, die sicher in Systemen übertragen oder gespeichert werden kann, die eigentlich nur reinen Text verarbeiten können – etwa in E-Mails, JSON-Dateien, URLs oder CSS-Dateien. Der Name kommt daher, dass nur 64 verschiedene Zeichen verwendet werden (Buchstaben A–Z und a–z, Ziffern 0–9, sowie zwei Sonderzeichen).</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>Base64 dekodieren:</b> String in das Feld „Base64“ einfügen und „Base64 → Text“ klicken. <b>Kodieren:</b> Text eingeben und „Text → Base64“ klicken. Dateien wandelst du im Reiter „Datei“ um.</p>
+<h2>Was ist Base64?</h2>
+<p>Base64 ist ein Verfahren, das beliebige Daten in einen Text aus 64 sicheren Zeichen übersetzt: A bis Z, a bis z, 0 bis 9 sowie + und /. So lassen sich Bilder, PDFs oder Sonderzeichen über Wege transportieren, die eigentlich nur einfachen Text vertragen, etwa E-Mails, JSON oder URLs.</p>
+<p>Wichtig: Base64 ist <b>keine Verschlüsselung</b>. Jeder kann einen Base64-Text mit 1 Klick zurückverwandeln. Passwörter oder geheime Daten werden dadurch nicht geschützt.</p>
 
-      <h2>Text in Base64 umwandeln</h2>
-      <p>Im Textmodus wird jedes Zeichen deines eingegebenen Textes zunächst in seine Byte-Darstellung übersetzt und anschließend nach dem Base64-Verfahren kodiert. Das Ergebnis sieht auf den ersten Blick wie eine zufällige Zeichenkette aus, enthält aber exakt die Information, um den ursprünglichen Text wieder herzustellen – und genau das passiert beim Klick auf "Base64 → Text".</p>
+<h2>Wo dir Base64 im Alltag begegnet</h2>
+<table>
+<tr><th>Einsatz</th><th>Beispiel</th></tr>
+<tr><td>E-Mail-Anhänge</td><td>Jeder Anhang wird intern als Base64 verschickt.</td></tr>
+<tr><td>Bilder direkt im HTML oder CSS</td><td><code>data:image/png;base64,iVBORw0K…</code></td></tr>
+<tr><td>API und HTTP</td><td>Basic-Auth-Header, Datei-Uploads in JSON</td></tr>
+<tr><td>JWT Token</td><td>Header und Inhalt sind Base64URL-kodiert.</td></tr>
+<tr><td>Konfiguration</td><td>Kubernetes Secrets, Zertifikate im PEM-Format</td></tr>
+</table>
 
-      <h2>Dateien in Base64 umwandeln – wofür ist das nützlich?</h2>
-      <p>Eine ganze Datei (zum Beispiel ein kleines Bild oder eine Schriftart) lässt sich ebenfalls in Base64 umwandeln und dann direkt in HTML, CSS oder JSON einbetten, ohne eine separate Datei referenzieren zu müssen – praktisch bei kleinen Icons, Favicons oder Inline-Bildern in E-Mail-Vorlagen, wo externe Bildverknüpfungen manchmal blockiert werden. Der Nachteil: Die Base64-Darstellung ist etwa ein Drittel größer als die Originaldatei, weshalb sich das Verfahren vor allem für kleine Dateien lohnt.</p>
+<h2>Text in Base64 umwandeln und zurück</h2>
+<p>Das Tool kodiert Text als UTF-8. Dadurch kommen Umlaute, ß und Emojis unverändert wieder heraus. Viele einfache Tools nutzen die alte JavaScript-Funktion <code>btoa</code>, die bei „ä“ einen Fehler wirft oder falsche Zeichen liefert.</p>
+<table>
+<tr><th>Text</th><th>Base64</th></tr>
+<tr><td>Hallo</td><td>SGFsbG8=</td></tr>
+<tr><td>Grüße</td><td>R3LDvMOfZQ==</td></tr>
+<tr><td>Toolyfix</td><td>VG9vbHlmaXg=</td></tr>
+</table>
+<h3>Warum endet Base64 oft mit = oder ==?</h3>
+<p>Base64 arbeitet in Blöcken zu 3 Byte. Geht die Länge nicht auf, wird mit = aufgefüllt. Ein = heißt 1 fehlendes Byte, == heißt 2.</p>
 
-      <h2>Base64 zurück in eine herunterladbare Datei umwandeln</h2>
-      <p>Hast du bereits einen Base64-String (zum Beispiel aus einer API-Antwort, einer Konfigurationsdatei oder einem Code-Snippet) und möchtest daraus wieder eine echte Datei machen, kannst du den String im unteren Bereich einfügen, einen Dateinamen mit passender Dateiendung vergeben, und die Datei direkt herunterladen. Das Tool erkennt dabei automatisch, ob der String noch ein "data:...;base64," Präfix enthält, und entfernt dieses bei Bedarf automatisch.</p>
+<h2>Dateien in Base64 umwandeln</h2>
+<p>Im Reiter „Datei“ wählst du ein Bild, PDF oder eine andere Datei. Du bekommst den Base64-String, den du zum Beispiel direkt in HTML oder eine API-Anfrage einsetzen kannst.</p>
+<p>Beachte: Base64 macht Daten etwa 33 % größer. Ein Bild mit 300 KB wird als Base64 rund 400 KB lang. Für kleine Icons ist das in Ordnung, große Fotos gehören besser als normale Datei auf den Server. Verkleinere Bilder vorher mit <a href="/tools/bild-komprimieren">Bilder komprimieren</a>.</p>
 
-      <h2>Standard-Base64 vs. URL-sichere Variante</h2>
-      <p>Die Standard-Base64-Kodierung verwendet die Zeichen + und /, die in einer URL eine spezielle Bedeutung haben und dort zu Problemen führen können. Die URL-sichere Variante ersetzt diese beiden Zeichen durch - und _, sodass der kodierte String direkt und unverändert als Teil einer URL (zum Beispiel als Parameter) verwendet werden kann, etwa bei JSON Web Tokens (JWT), die genau dieses URL-sichere Format nutzen.</p>
+<h2>Base64 zurück in eine Datei verwandeln</h2>
+<p>Hast du einen langen Base64-String, etwa aus einer API-Antwort, füge ihn ein und klicke „Als Datei herunterladen“. Beginnt der String mit <code>data:image/png;base64,</code>, wird der Teil vor dem Komma automatisch erkannt.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Alle Umwandlungen laufen lokal in deinem Browser. Weder dein Text noch eine hochgeladene Datei werden an einen Server übertragen.</p>
-    </article>
+<h2>Standard oder URL-sicher?</h2>
+<p>Im normalen Base64 kommen + und / vor. In URLs und Dateinamen machen diese Zeichen Probleme. Die URL-sichere Variante ersetzt sie durch - und _ und lässt das = oft weg.</p>
+<table>
+<tr><th>Variante</th><th>Zeichen</th><th>Einsatz</th></tr>
+<tr><td>Standard</td><td>+ / =</td><td>E-Mail, Data-URI, die meisten APIs</td></tr>
+<tr><td>URL-sicher (Base64URL)</td><td>- _</td><td>JWT, URL-Parameter, Dateinamen</td></tr>
+</table>
+
+<h2>Häufige Fehler beim Dekodieren</h2>
+<ul>
+<li><b>„Ungültiges Base64“:</b> Meist fehlt ein Teil am Ende oder es sind Leerzeichen und Zeilenumbrüche aus einer E-Mail enthalten.</li>
+<li><b>Seltsame Zeichen im Ergebnis:</b> Der Inhalt ist keine Textdatei, sondern ein Bild oder PDF. Nutze dann den Datei-Download.</li>
+<li><b>JWT lässt sich nicht lesen:</b> Ein JWT hat 3 Teile mit Punkten dazwischen. Dekodiere nur den mittleren Teil und aktiviere die URL-sichere Variante.</li>
+</ul>
+
+<h2>Datenschutz: Tokens bleiben auf deinem Gerät</h2>
+<p>Die Umwandlung passiert vollständig in deinem Browser. Das ist bei Base64 besonders wichtig, weil darin oft Tokens, Zugangsdaten oder Kundendaten stecken. Für die Weiterarbeit mit dem Inhalt hilft der <a href="/tools/json-formatter">JSON Formatter</a>.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Ist Base64 eine Verschlüsselung?</h3>
+<p>Nein. Base64 ist nur eine Kodierung, die jeder ohne Schlüssel zurückwandeln kann.</p>
+<h3>Warum werden meine Umlaute falsch dekodiert?</h3>
+<p>Der Text wurde nicht als UTF-8 kodiert. Dieses Tool nutzt UTF-8 für beide Richtungen, damit Umlaute erhalten bleiben.</p>
+<h3>Wie viel größer wird eine Datei als Base64?</h3>
+<p>Etwa ein Drittel. Aus 3 Byte werden 4 Base64-Zeichen.</p>
+<h3>Was ist Base64URL?</h3>
+<p>Eine Variante für URLs, bei der + durch - und / durch _ ersetzt wird. Sie wird zum Beispiel in JWT verwendet.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -162,10 +211,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -280,5 +331,6 @@ document.getElementById('base64ToFileBtn').addEventListener('click', () => {
 });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

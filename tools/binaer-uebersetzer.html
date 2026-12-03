@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Binär Übersetzer – Text & Zahlen in Binär Umwandeln | Toolyfix</title>
-<meta name="description" content="Kostenloser Binär Übersetzer: Text in Binärcode umwandeln und zurück, plus Dezimal-zu-Binär-Umrechner für Zahlen. Direkt im Browser.">
+<!-- tf:seo -->
+<title>Binär Übersetzer: Text in Binärcode umwandeln | Toolyfix</title>
+<meta name="description" content="Text in Binärcode übersetzen und Binär zurück in Text ✓ Dezimal ↔ Binär umrechnen ✓ mit Rechenweg für Schule &amp; Informatik ✓ kostenlos im Browser.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/binaer-uebersetzer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Binär Übersetzer: Text in Binärcode umwandeln | Toolyfix">
+<meta property="og:description" content="Text in Binärcode übersetzen und Binär zurück in Text ✓ Dezimal ↔ Binär umrechnen ✓ mit Rechenweg für Schule &amp; Informatik ✓ kostenlos im Browser.">
+<meta property="og:url" content="https://toolyfix.de/tools/binaer-uebersetzer">
+<meta property="og:image" content="https://toolyfix.de/assets/og/binaer-uebersetzer.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Binär Übersetzer: Text in Binärcode umwandeln | Toolyfix">
+<meta name="twitter:description" content="Text in Binärcode übersetzen und Binär zurück in Text ✓ Dezimal ↔ Binär umrechnen ✓ mit Rechenweg für Schule &amp; Informatik ✓ kostenlos im Browser.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/binaer-uebersetzer.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Binär Übersetzer", "url": "https://toolyfix.de/tools/binaer-uebersetzer", "description": "Text in Binärcode übersetzen und Binär zurück in Text ✓ Dezimal ↔ Binär umrechnen ✓ mit Rechenweg für Schule & Informatik ✓ kostenlos im Browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/binaer-uebersetzer.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Binär Übersetzer", "item": "https://toolyfix.de/tools/binaer-uebersetzer"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie schreibt man Hallo in Binär?", "acceptedAnswer": {"@type": "Answer", "text": "01001000 01100001 01101100 01101100 01101111."}}, {"@type": "Question", "name": "Warum hat ein Buchstabe 8 Stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Zeichen wird als 1 Byte gespeichert und 1 Byte besteht aus 8 Bit."}}, {"@type": "Question", "name": "Warum hat ä 16 Stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Umlaute werden in UTF-8 mit 2 Byte gespeichert, also mit 16 Bit."}}, {"@type": "Question", "name": "Wie rechne ich 255 in Binär um?", "acceptedAnswer": {"@type": "Answer", "text": "255 ist 11111111, also alle 8 Bit auf 1."}}, {"@type": "Question", "name": "Wie viele Zahlen passen in 8 Bit?", "acceptedAnswer": {"@type": "Answer", "text": "256 Werte, von 0 bis 255."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,7 +37,6 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .mode-toggle { display: flex; gap: 8px; margin-bottom: 20px; }
   .mode-btn {
     padding: 10px 16px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -37,12 +45,10 @@
   .mode-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
   .mode-panel { display: none; }
   .mode-panel.active { display: block; }
-
   .textarea-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   @media (max-width: 780px) { .textarea-pair { grid-template-columns: 1fr; } }
   .textarea-pair label { font-size: 0.85rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
   #binaryOutput, #textOutput { font-family: 'Menlo', 'Consolas', monospace; }
-
   .number-row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
   .number-field { flex: 1; min-width: 180px; }
   .number-field label { font-size: 0.85rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
@@ -65,7 +71,7 @@
     <h1>Binär Übersetzer</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/ascii-art-generator.html">▓▒░ ASCII Art Generator</a>
+      <a href="/tools/ascii-art-generator">▓▒░ ASCII Art Generator</a>
     </div>
 
     <p>Wandle Text in Binärcode um und zurück, oder rechne Dezimalzahlen in Binärzahlen um.</p>
@@ -114,25 +120,96 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Binärcode: die Sprache der Computer verstehen</h2>
-      <p>Binärcode ist die grundlegendste Art, wie Computer Informationen intern speichern und verarbeiten – jede Information wird letztlich auf eine Folge von Nullen und Einsen (Bits) heruntergebrochen, die den beiden physikalischen Zuständen "Strom an" und "Strom aus" in der Hardware entsprechen. Dieser Binär Übersetzer zeigt dir, wie Text und Zahlen in diese binäre Darstellung umgewandelt werden, und macht damit sichtbar, was normalerweise unsichtbar im Hintergrund passiert.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So übersetzt du Text in Binär:</b> Im Modus „Text ↔ Binär“ deinen Text eingeben. Jeder Buchstabe wird zu 8 Bit, „Hi“ ergibt 01001000 01101001. Für Zahlen nutzt du „Zahl ↔ Binär“, aus 13 wird 1101.</p>
+<h2>Was ist Binärcode?</h2>
+<p>Binärcode ist die Darstellung von Information mit nur 2 Zeichen: 0 und 1. Computer speichern alles so, weil ein Stromkreis 2 Zustände kennt, an und aus. Jede 0 oder 1 heißt Bit, 8 Bit bilden 1 Byte.</p>
 
-      <h2>Wie wird Text in Binärcode umgewandelt?</h2>
-      <p>Jedes Zeichen in einem Text hat einen zugehörigen Zahlenwert nach dem ASCII- beziehungsweise Unicode-Standard (zum Beispiel steht der Großbuchstabe "H" für die Zahl 72). Dieser Zahlenwert wird anschließend in seine binäre Darstellung umgerechnet und auf 8 Bit (ein Byte) aufgefüllt. Ein Leerzeichen zwischen den einzelnen 8-Bit-Blöcken trennt die Zeichen optisch voneinander, ist aber technisch nicht Teil des eigentlichen Binärcodes.</p>
+<h2>Text in Binär übersetzen: so funktioniert es</h2>
+<p>Jedes Zeichen bekommt eine Nummer aus einer Zeichentabelle, und diese Nummer wird ins Binärsystem umgerechnet.</p>
+<table>
+<tr><th>Zeichen</th><th>Code (Dezimal)</th><th>Binär</th></tr>
+<tr><td>H</td><td>72</td><td>01001000</td></tr>
+<tr><td>a</td><td>97</td><td>01100001</td></tr>
+<tr><td>l</td><td>108</td><td>01101100</td></tr>
+<tr><td>o</td><td>111</td><td>01101111</td></tr>
+</table>
+<p>„Hallo“ ergibt also 01001000 01100001 01101100 01101100 01101111.</p>
+<h3>Umlaute brauchen 2 Byte</h3>
+<p>Ä, Ö, Ü und ß werden in UTF-8 mit 2 Byte gespeichert, also 16 Bit. Ein „ä“ wird zu 11000011 10100100. Das ist kein Fehler, sondern so funktioniert der heutige Standard. Emojis brauchen sogar 4 Byte.</p>
 
-      <h2>Dezimalzahlen in Binärzahlen umrechnen</h2>
-      <p>Neben der Textumwandlung bietet dieses Tool auch einen klassischen Zahlensystem-Umrechner: Eine Dezimalzahl (unser gewohntes Zehnersystem) wird in ihre Binärdarstellung (Zweiersystem, nur die Ziffern 0 und 1) umgewandelt, und umgekehrt. Das Binärsystem funktioniert nach demselben Stellenwert-Prinzip wie das Dezimalsystem, nur dass jede Stelle eine Zweierpotenz statt einer Zehnerpotenz repräsentiert (1, 2, 4, 8, 16, 32 und so weiter statt 1, 10, 100, 1000).</p>
+<h2>Binärcode in Text umwandeln</h2>
+<p>Füge den Binärcode in das Feld ein, am besten in 8er-Blöcken mit Leerzeichen dazwischen. Das Tool wandelt jeden Block zurück in ein Zeichen. Fehlt ein Leerzeichen, kann der Code meist trotzdem gelesen werden, solange die Länge durch 8 teilbar ist.</p>
+<p>Typische Fehlerquellen beim Entschlüsseln:</p>
+<ul>
+<li>Ein Block hat nur 7 Stellen, weil die führende 0 fehlt.</li>
+<li>Es sind andere Zeichen als 0 und 1 enthalten, etwa ein O statt einer 0.</li>
+<li>Der Code wurde in einem anderen Zeichensatz erzeugt.</li>
+</ul>
 
-      <h2>Warum verwenden Computer das Binärsystem?</h2>
-      <p>Elektronische Schaltkreise lassen sich zuverlässig und kostengünstig in zwei klar unterscheidbaren Zuständen betreiben (Spannung vorhanden oder nicht vorhanden), was dem Binärsystem mit nur zwei möglichen Ziffern perfekt entspricht. Ein System mit mehr als zwei Zuständen (zum Beispiel das Dezimalsystem direkt in Hardware abzubilden) wäre technisch deutlich aufwendiger und fehleranfälliger umzusetzen.</p>
+<h2>Dezimalzahl in Binärzahl umrechnen (mit Rechenweg)</h2>
+<p>Teile die Zahl immer wieder durch 2 und notiere den Rest. Die Reste von unten nach oben gelesen ergeben die Binärzahl. Beispiel für 13:</p>
+<table>
+<tr><th>Rechnung</th><th>Ergebnis</th><th>Rest</th></tr>
+<tr><td>13 : 2</td><td>6</td><td>1</td></tr>
+<tr><td>6 : 2</td><td>3</td><td>0</td></tr>
+<tr><td>3 : 2</td><td>1</td><td>1</td></tr>
+<tr><td>1 : 2</td><td>0</td><td>1</td></tr>
+</table>
+<p>Von unten gelesen: 1101. Also ist 13 im Dezimalsystem gleich 1101 im Binärsystem.</p>
 
-      <h2>Praktischer Nutzen für Schule, Studium und Programmierung</h2>
-      <p>Das Verständnis von Binärcode ist ein Grundpfeiler der Informatik-Ausbildung und hilft beim Verständnis, wie Computer intern arbeiten, wie Netzwerkprotokolle Daten übertragen, oder warum bestimmte Zahlenbereiche in der Programmierung (zum Beispiel 8-Bit-, 16-Bit- oder 32-Bit-Integer) genau die Grenzen haben, die sie haben. Auch bei der Fehlersuche in Low-Level-Programmierung oder beim Arbeiten mit Bitoperationen ist ein schnelles mentales Umrechnen zwischen Dezimal- und Binärzahlen hilfreich.</p>
+<h2>Binärzahl in Dezimalzahl umrechnen</h2>
+<p>Jede Stelle hat einen Wert, von rechts beginnend mit 1, 2, 4, 8, 16, 32, 64 und 128. Du addierst die Werte aller Stellen mit einer 1.</p>
+<table>
+<tr><th>Stellenwert</th><th>128</th><th>64</th><th>32</th><th>16</th><th>8</th><th>4</th><th>2</th><th>1</th></tr>
+<tr><td>Binär 00101010</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+</table>
+<p>32 + 8 + 2 = 42. Mit 8 Bit lassen sich Zahlen von 0 bis 255 darstellen.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Alle Umwandlungen laufen lokal in deinem Browser. Es werden keine Eingaben an einen Server übertragen oder gespeichert.</p>
-    </article>
+<h2>Wofür du den Binär Übersetzer brauchst</h2>
+<ul>
+<li><b>Informatik in der Schule:</b> Hausaufgaben zum Zahlensystem prüfen.</li>
+<li><b>Ausbildung zum Fachinformatiker:</b> Subnetting und IP-Adressen verstehen.</li>
+<li><b>Rätsel und Geocaching:</b> Versteckte Botschaften in Nullen und Einsen.</li>
+<li><b>Geschenke und Tattoos:</b> Namen oder Daten als Binärcode, etwa auf Armbändern.</li>
+</ul>
+
+<h2>Binär, Hexadezimal und ASCII</h2>
+<p>Programmierer schreiben Binärzahlen oft kürzer in Hexadezimal, 4 Bit entsprechen 1 Hex-Stelle. 01001000 wird so zu 48. Mehr dazu und eine ASCII-Tabelle findest du im <a href="/tools/ascii-art-generator">ASCII Art Generator</a> mit Code Decoder. Für Morsezeichen nimmst du den <a href="/tools/morsecode-uebersetzer">Morsecode Übersetzer</a>.</p>
+
+<h2>Datenschutz</h2>
+<p>Alle Umrechnungen passieren lokal in deinem Browser. Nichts wird gesendet oder gespeichert.</p>
+
+<h2>Zahlen von 0 bis 15 in Binär</h2>
+<table>
+<tr><th>Dezimal</th><th>Binär</th><th>Dezimal</th><th>Binär</th></tr>
+<tr><td>0</td><td>0000</td><td>8</td><td>1000</td></tr>
+<tr><td>1</td><td>0001</td><td>9</td><td>1001</td></tr>
+<tr><td>2</td><td>0010</td><td>10</td><td>1010</td></tr>
+<tr><td>3</td><td>0011</td><td>11</td><td>1011</td></tr>
+<tr><td>4</td><td>0100</td><td>12</td><td>1100</td></tr>
+<tr><td>5</td><td>0101</td><td>13</td><td>1101</td></tr>
+<tr><td>6</td><td>0110</td><td>14</td><td>1110</td></tr>
+<tr><td>7</td><td>0111</td><td>15</td><td>1111</td></tr>
+</table>
+<p>Mit 4 Bit lassen sich genau 16 Werte darstellen, das entspricht einer Hexadezimalstelle von 0 bis F.</p>
+
+<h2>Binärcode als Geschenkidee</h2>
+<p>Ein Name oder Datum in Nullen und Einsen ist ein beliebtes Motiv für Armbänder mit 2 Perlenfarben, Gravuren oder Strickmuster. „Anna“ wird zu 01000001 01101110 01101110 01100001. Für Perlen nimmst du zum Beispiel weiß für 0 und schwarz für 1.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie schreibt man Hallo in Binär?</h3>
+<p>01001000 01100001 01101100 01101100 01101111.</p>
+<h3>Warum hat ein Buchstabe 8 Stellen?</h3>
+<p>Ein Zeichen wird als 1 Byte gespeichert und 1 Byte besteht aus 8 Bit.</p>
+<h3>Warum hat ä 16 Stellen?</h3>
+<p>Umlaute werden in UTF-8 mit 2 Byte gespeichert, also mit 16 Bit.</p>
+<h3>Wie rechne ich 255 in Binär um?</h3>
+<p>255 ist 11111111, also alle 8 Bit auf 1.</p>
+<h3>Wie viele Zahlen passen in 8 Bit?</h3>
+<p>256 Werte, von 0 bis 255.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -140,10 +217,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -168,23 +247,38 @@ const textStatus = document.getElementById('textStatus');
 document.getElementById('toBinaryBtn').addEventListener('click', () => {
   const text = textInput.value;
   if (!text) { textStatus.textContent = 'Bitte zuerst Text eingeben.'; return; }
-  const bin = Array.from(text).map(ch => ch.codePointAt(0).toString(2).padStart(8, '0')).join(' ');
+  // UTF-8: Umlaute, ß und Emojis werden korrekt als mehrere Bytes kodiert
+  const bytes = new TextEncoder().encode(text);
+  const bin = Array.from(bytes).map(b => b.toString(2).padStart(8, '0')).join(' ');
   binaryOutput.value = bin;
-  textStatus.textContent = `${text.length} Zeichen umgewandelt.`;
+  textStatus.textContent = `${Array.from(text).length} Zeichen in ${bytes.length} Byte umgewandelt (UTF-8).`;
 });
 
 document.getElementById('toTextBtn').addEventListener('click', () => {
   const raw = binaryOutput.value.trim();
   if (!raw) { textStatus.textContent = 'Bitte zuerst Binärcode eingeben.'; return; }
-  const parts = raw.split(/\s+/).filter(Boolean);
+  let parts = raw.split(/\s+/).filter(Boolean);
+  // Ohne Leerzeichen eingefügt? Dann in 8er-Blöcke teilen
+  if (parts.length === 1 && parts[0].length > 8 && parts[0].length % 8 === 0) parts = parts[0].match(/.{8}/g);
   try {
-    const chars = parts.map(p => {
+    const vals = parts.map(p => {
       if (!/^[01]+$/.test(p)) throw new Error('invalid');
-      return String.fromCodePoint(parseInt(p, 2));
+      return parseInt(p, 2);
     });
-    textInput.value = chars.join('');
+    let out;
+    if (vals.every(v => v < 256)) {
+      out = new TextDecoder('utf-8', { fatal: true }).decode(new Uint8Array(vals));
+    } else {
+      out = vals.map(v => String.fromCodePoint(v)).join('');
+    }
+    textInput.value = out;
     textStatus.textContent = `${parts.length} Blöcke decodiert.`;
   } catch (e) {
+    if (e instanceof TypeError || (e && e.name === 'TypeError')) {
+      textInput.value = parts.map(p => String.fromCharCode(parseInt(p, 2))).join('');
+      textStatus.textContent = `${parts.length} Blöcke decodiert (kein gültiges UTF-8, als Einzelzeichen gelesen).`;
+      return;
+    }
     textStatus.textContent = 'Ungültiger Binärcode. Nur 0 und 1, durch Leerzeichen getrennt.';
   }
 });
@@ -212,5 +306,6 @@ document.getElementById('binToDecBtn').addEventListener('click', () => {
 });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

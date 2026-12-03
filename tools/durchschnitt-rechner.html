@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Durchschnitt Rechner – Mittelwert, Median & Modus | Toolyfix</title>
-<meta name="description" content="Kostenloser Durchschnittsrechner: Arithmetisches Mittel, Median, Modus, Standardabweichung und mehr berechnen. Auch als gewichteter Durchschnitt.">
+<!-- tf:seo -->
+<title>Durchschnitt berechnen: Notendurchschnitt Rechner | Toolyfix</title>
+<meta name="description" content="Durchschnitt &amp; Notendurchschnitt berechnen ✓ gewichteter Mittelwert ✓ Median, Modus &amp; Standardabweichung ✓ deutsche Kommazahlen ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/durchschnitt-rechner">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Durchschnitt berechnen: Notendurchschnitt Rechner | Toolyfix">
+<meta property="og:description" content="Durchschnitt &amp; Notendurchschnitt berechnen ✓ gewichteter Mittelwert ✓ Median, Modus &amp; Standardabweichung ✓ deutsche Kommazahlen ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/durchschnitt-rechner">
+<meta property="og:image" content="https://toolyfix.de/assets/og/durchschnitt-rechner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Durchschnitt berechnen: Notendurchschnitt Rechner | Toolyfix">
+<meta name="twitter:description" content="Durchschnitt &amp; Notendurchschnitt berechnen ✓ gewichteter Mittelwert ✓ Median, Modus &amp; Standardabweichung ✓ deutsche Kommazahlen ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/durchschnitt-rechner.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Durchschnitt berechnen", "url": "https://toolyfix.de/tools/durchschnitt-rechner", "description": "Durchschnitt & Notendurchschnitt berechnen ✓ gewichteter Mittelwert ✓ Median, Modus & Standardabweichung ✓ deutsche Kommazahlen ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/durchschnitt-rechner.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Durchschnitt berechnen", "item": "https://toolyfix.de/tools/durchschnitt-rechner"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie berechne ich den Durchschnitt?", "acceptedAnswer": {"@type": "Answer", "text": "Alle Werte addieren und durch die Anzahl der Werte teilen."}}, {"@type": "Question", "name": "Wie gebe ich Kommazahlen ein?", "acceptedAnswer": {"@type": "Answer", "text": "Ganz normal mit Komma, etwa 2,3. Trenne die Werte mit Semikolon, Leerzeichen oder Zeilenumbruch."}}, {"@type": "Question", "name": "Was ist ein gewichteter Durchschnitt?", "acceptedAnswer": {"@type": "Answer", "text": "Jeder Wert wird mit seinem Gewicht multipliziert, die Summe wird durch die Summe der Gewichte geteilt. So zählen wichtige Noten mehr."}}, {"@type": "Question", "name": "Wann ist der Median besser als der Durchschnitt?", "acceptedAnswer": {"@type": "Answer", "text": "Wenn es Ausreißer gibt, zum Beispiel bei Gehältern oder Mieten."}}, {"@type": "Question", "name": "Wie rechne ich Punkte in eine Note um?", "acceptedAnswer": {"@type": "Answer", "text": "In der Oberstufe gilt grob: 15 bis 13 Punkte sind eine 1, 12 bis 10 eine 2, 9 bis 7 eine 3, 6 bis 4 eine 4."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,7 +37,6 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .mode-toggle { display: flex; gap: 8px; margin-bottom: 20px; }
   .mode-btn {
     padding: 10px 16px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -37,11 +45,9 @@
   .mode-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
   .mode-panel { display: none; }
   .mode-panel.active { display: block; }
-
   .weighted-row { display: flex; gap: 8px; margin-bottom: 8px; }
   .weighted-row input { flex: 1; }
   .remove-row-btn { background: none; border: none; cursor: pointer; color: var(--ink-soft); font-size: 1.1rem; padding: 4px 8px; }
-
   .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; }
   @media (max-width: 640px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
   .stat-box { background: var(--bg); border-radius: var(--radius); padding: 16px; text-align: center; }
@@ -63,11 +69,11 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Durchschnitt Rechner</p>
-    <h1>Durchschnitt Rechner</h1>
+    <h1>Durchschnitt berechnen</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/gleichungen-loesen.html">√x Gleichungen Lösen</a>
-      <a href="/tools/balkendiagramm-erstellen.html">📊 Balkendiagramm Erstellen</a>
+      <a href="/tools/gleichungen-loesen">√x Gleichungen Lösen</a>
+      <a href="/tools/balkendiagramm-erstellen">📊 Balkendiagramm Erstellen</a>
     </div>
 
     <p>Berechne den Durchschnitt einer Zahlenliste inklusive Median, Modus und Standardabweichung – oder einen gewichteten Durchschnitt, wenn nicht alle Werte gleich zählen.</p>
@@ -79,7 +85,7 @@
       </div>
 
       <div class="mode-panel active" id="simplePanel">
-        <textarea id="numbersInput" rows="6" placeholder="Zahlen eingeben, getrennt durch Komma, Leerzeichen oder Zeilenumbruch&#10;z. B. 4, 8, 15, 16, 23, 42"></textarea>
+        <textarea id="numbersInput" rows="6" placeholder="Zahlen eingeben: eine pro Zeile oder getrennt durch Semikolon bzw. Leerzeichenplaceholder="Zahlen eingeben, getrennt durch Komma, Leerzeichen oder Zeilenumbruch&#10;z. B. 4, 8, 15, 16, 23, 42"#10;Kommazahlen wie 2,3 werden erkannt. Beispiel: 2,3; 1,7; 2,0; 3,3"></textarea>
       </div>
 
       <div class="mode-panel" id="weightedPanel">
@@ -94,25 +100,81 @@
       <div class="stats-grid" id="statsGrid" style="display:none;"></div>
     </div>
 
-    <article class="explainer">
-      <h2>Durchschnitt berechnen: mehr als nur das arithmetische Mittel</h2>
-      <p>Der Begriff "Durchschnitt" wird im Alltag meist synonym mit dem arithmetischen Mittel verwendet – der Summe aller Werte geteilt durch ihre Anzahl. Dieser Rechner geht einen Schritt weiter und berechnet gleichzeitig weitere wichtige statistische Kennzahlen: Median, Modus, Minimum, Maximum, Summe und Standardabweichung, die zusammen ein deutlich vollständigeres Bild einer Zahlenreihe liefern als der Durchschnitt allein.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So berechnest du den Durchschnitt:</b> Alle Werte addieren und durch ihre Anzahl teilen. Bei den Noten 2,3; 1,7; 3,0 ist das 7,0 : 3 = 2,33. Gib die Zahlen oben ein, eine pro Zeile oder mit Semikolon getrennt.</p>
+<h2>Durchschnitt einfach erklärt</h2>
+<p>Der Durchschnitt, genauer das arithmetische Mittel, ist die Summe aller Werte geteilt durch ihre Anzahl. Er zeigt, welcher Wert „typisch“ ist, wenn alle gleich verteilt wären.</p>
+<p><b>Formel:</b> Durchschnitt = (Wert 1 + Wert 2 + … + Wert n) : n</p>
 
-      <h2>Arithmetisches Mittel, Median und Modus im Vergleich</h2>
-      <p>Das <strong>arithmetische Mittel</strong> (der klassische Durchschnitt) kann durch einzelne extreme Ausreißerwerte stark verzerrt werden – zum Beispiel zieht ein einzelnes sehr hohes Gehalt in einer Liste von Gehältern den Durchschnitt deutlich nach oben. Der <strong>Median</strong> (der mittlere Wert einer sortierten Liste) ist gegen solche Ausreißer robuster und wird deshalb oft für Einkommensverteilungen oder Immobilienpreise verwendet. Der <strong>Modus</strong> ist der am häufigsten vorkommende Wert in der Liste und zeigt, welcher Wert am typischsten ist, unabhängig von Größe oder Reihenfolge.</p>
+<h2>Kommazahlen richtig eingeben</h2>
+<p>In Deutschland schreiben wir 2,5 mit Komma. Der Rechner versteht das. Trenne die Werte deshalb mit Semikolon, Leerzeichen oder Zeilenumbruch, nicht mit Komma.</p>
+<table>
+<tr><th>Eingabe</th><th>wird gelesen als</th></tr>
+<tr><td>2,3; 1,7; 3,0</td><td>3 Werte: 2,3 und 1,7 und 3,0</td></tr>
+<tr><td>2,3 1,7 3,0</td><td>3 Werte</td></tr>
+<tr><td>1, 2, 3</td><td>3 Werte (Komma mit Leerzeichen trennt)</td></tr>
+<tr><td>1.500 2.000</td><td>2 Werte: 1500 und 2000</td></tr>
+</table>
 
-      <h2>Was zeigt die Standardabweichung?</h2>
-      <p>Die Standardabweichung beschreibt, wie stark die einzelnen Werte im Durchschnitt vom Mittelwert abweichen. Eine niedrige Standardabweichung bedeutet, dass die Werte eng um den Durchschnitt gruppiert sind, während eine hohe Standardabweichung auf eine breite Streuung hinweist – zwei Zahlenreihen können denselben Durchschnitt haben, sich in ihrer Standardabweichung aber deutlich unterscheiden.</p>
+<h2>Notendurchschnitt berechnen</h2>
+<p>Für Zeugnis, Abitur oder Studium brauchst du oft den Schnitt. Beispiel Schulnoten: 2, 3, 1, 2, 4. Summe 12, Anzahl 5, Durchschnitt 2,4.</p>
+<h3>Gewichteter Notendurchschnitt</h3>
+<p>Zählen Noten unterschiedlich viel, etwa Klassenarbeiten doppelt oder Module nach ECTS-Punkten, nutzt du den gewichteten Durchschnitt. Jeder Wert wird mit seinem Gewicht multipliziert, alles addiert und durch die Summe der Gewichte geteilt.</p>
+<table>
+<tr><th>Modul</th><th>Note</th><th>ECTS (Gewicht)</th><th>Note × Gewicht</th></tr>
+<tr><td>Mathe</td><td>2,0</td><td>10</td><td>20</td></tr>
+<tr><td>Statistik</td><td>1,7</td><td>5</td><td>8,5</td></tr>
+<tr><td>Seminar</td><td>1,3</td><td>5</td><td>6,5</td></tr>
+<tr><td><b>Summe</b></td><td></td><td><b>20</b></td><td><b>35</b></td></tr>
+</table>
+<p>Gewichteter Schnitt: 35 : 20 = 1,75. Ohne Gewichtung wären es 1,67. Der Unterschied kann über eine Note vor oder nach dem Komma entscheiden.</p>
+<p><b>Achtung:</b> Viele Hochschulen schneiden nach der 1. Nachkommastelle ab, statt zu runden. Aus 1,75 wird dann 1,7. Prüfe deine Prüfungsordnung.</p>
 
-      <h2>Gewichteter Durchschnitt: wenn nicht jeder Wert gleich zählt</h2>
-      <p>Ein gewichteter Durchschnitt wird gebraucht, wenn einzelne Werte unterschiedlich stark in die Berechnung einfließen sollen – zum Beispiel bei einer Semesternote, bei der eine Klausur doppelt so stark zählt wie ein Referat, oder bei einer Bewertung, bei der neuere Daten stärker gewichtet werden als ältere. Trage dazu für jeden Wert zusätzlich sein Gewicht ein; das Tool berechnet dann die Summe aus (Wert × Gewicht) geteilt durch die Summe aller Gewichte.</p>
+<h2>Mittelwert, Median und Modus im Vergleich</h2>
+<table>
+<tr><th>Kennzahl</th><th>Bedeutung</th><th>Gut bei</th></tr>
+<tr><td>Mittelwert</td><td>Summe : Anzahl</td><td>Gleichmäßig verteilte Werte</td></tr>
+<tr><td>Median</td><td>Der mittlere Wert der sortierten Liste</td><td>Ausreißern, etwa Gehälter oder Mieten</td></tr>
+<tr><td>Modus</td><td>Der häufigste Wert</td><td>Umfragen, Schuhgrößen, Noten</td></tr>
+</table>
+<p>Beispiel Gehälter in einem kleinen Team: 3.000, 3.200, 3.400 und 12.000 €. Der Mittelwert liegt bei 5.400 €, obwohl 3 von 4 Personen deutlich weniger verdienen. Der Median von 3.300 € beschreibt die typische Situation viel besser.</p>
 
-      <h2>Typische Anwendungsfälle</h2>
-      <p>Ein Durchschnittsrechner wird häufig für Notendurchschnitte in der Schule oder im Studium verwendet, für die Auswertung von Umfrageergebnissen, für sportliche Statistiken (durchschnittliche Punktzahl, Zeit oder Distanz), oder im geschäftlichen Kontext für durchschnittliche Verkaufszahlen, Bewertungen oder Kennzahlen über einen Zeitraum.</p>
+<h2>Was zeigt die Standardabweichung?</h2>
+<p>Die Standardabweichung sagt, wie stark die Werte um den Mittelwert streuen. Klein heißt: Die Werte liegen eng beieinander. Groß heißt: starke Schwankungen. 2 Klassen können beide einen Schnitt von 2,5 haben, aber in der einen liegen alle zwischen 2 und 3, in der anderen reichen die Noten von 1 bis 5.</p>
+<p>Der Rechner zeigt die Standardabweichung der Grundgesamtheit, also geteilt durch n. In der Statistik wird bei Stichproben oft durch n − 1 geteilt, das Ergebnis ist dann etwas größer.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Alle Berechnungen laufen lokal in deinem Browser. Es werden keine Zahlen an einen Server übertragen oder gespeichert.</p>
-    </article>
+<h2>Typische Anwendungen</h2>
+<ul>
+<li>Notendurchschnitt für Zeugnis, Abi oder Bewerbung</li>
+<li>Durchschnittlicher Verbrauch von Auto, Strom oder Heizung</li>
+<li>Mittlere Temperatur oder Messwerte im Labor</li>
+<li>Durchschnittlicher Umsatz pro Tag oder Monat</li>
+<li>Trainingswerte wie Laufzeiten, dazu passt der <a href="/tools/pace-rechner">Pace Rechner</a></li>
+</ul>
+<p>Prozentuale Veränderungen zum Vorjahr berechnest du mit dem <a href="/tools/prozentrechner">Prozentrechner</a>. Alle Werte bleiben dabei in deinem Browser.</p>
+
+<h2>Abiturdurchschnitt grob überschlagen</h2>
+<p>Die offizielle Abinote wird nicht als einfacher Schnitt aller Noten berechnet, sondern über Punkte aus Halbjahren und Prüfungen, und die Regeln unterscheiden sich zwischen den Bundesländern. Für eine grobe Orientierung kannst du deine Punkte (0 bis 15) als Werte eingeben. Die genaue Note ermittelt deine Schule nach der Abiturverordnung deines Landes.</p>
+
+<h2>Durchschnitt beim Verbrauch</h2>
+<p>Für den Spritverbrauch funktioniert der einfache Durchschnitt der einzelnen Werte nur, wenn jede Tankfüllung gleich weit reicht. Genauer ist: getankte Liter insgesamt geteilt durch gefahrene Kilometer insgesamt, mal 100. Das ist eine Form des gewichteten Durchschnitts.</p>
+
+<h2>Gleitender Durchschnitt</h2>
+<p>Bei schwankenden Werten wie Tagesumsätzen oder Temperaturen hilft der gleitende Durchschnitt, Trends zu erkennen. Du nimmst zum Beispiel immer die letzten 7 Tage und rechnest den Schnitt. Am nächsten Tag fällt der älteste Wert raus und der neue kommt dazu.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Wie berechne ich den Durchschnitt?</h3>
+<p>Alle Werte addieren und durch die Anzahl der Werte teilen.</p>
+<h3>Wie gebe ich Kommazahlen ein?</h3>
+<p>Ganz normal mit Komma, etwa 2,3. Trenne die Werte mit Semikolon, Leerzeichen oder Zeilenumbruch.</p>
+<h3>Was ist ein gewichteter Durchschnitt?</h3>
+<p>Jeder Wert wird mit seinem Gewicht multipliziert, die Summe wird durch die Summe der Gewichte geteilt. So zählen wichtige Noten mehr.</p>
+<h3>Wann ist der Median besser als der Durchschnitt?</h3>
+<p>Wenn es Ausreißer gibt, zum Beispiel bei Gehältern oder Mieten.</p>
+<h3>Wie rechne ich Punkte in eine Note um?</h3>
+<p>In der Oberstufe gilt grob: 15 bis 13 Punkte sind eine 1, 12 bis 10 eine 2, 9 bis 7 eine 3, 6 bis 4 eine 4.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -120,10 +182,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -184,10 +248,26 @@ function showStats(entries) {
   statsGrid.style.display = 'grid';
 }
 
-function fmt(n) { return Number.isFinite(n) ? (Math.round(n * 1000) / 1000).toString() : '–'; }
+function fmt(n) { return Number.isFinite(n) ? n.toLocaleString('de-DE', { maximumFractionDigits: 3 }) : '–'; }
+
+// Deutsche Eingabe: 2,5 ist eine Kommazahl. Trennen per Leerzeichen, Zeilenumbruch oder Semikolon.
+// Kommas trennen nur, wenn kein Leer-/Semikolontrenner vorkommt und die Kommas Listen bilden (z. B. 1,2,3).
+function parseNums(raw) {
+  let t = raw.trim();
+  if (!t) return [];
+  const hasSep = /[;\n\t]|\s/.test(t.replace(/,\s+/g, ';'));
+  t = t.replace(/,\s+/g, ';');
+  let tokens = t.split(/[;\s]+/).filter(Boolean);
+  if (!hasSep && tokens.length === 1 && (tokens[0].match(/,/g) || []).length > 1) tokens = tokens[0].split(',');
+  return tokens.map(x => {
+    x = x.replace(/[^\d,.\-+eE]/g, '');
+    if (/^[-+]?\d{1,3}(\.\d{3})+(,\d+)?$/.test(x)) x = x.replace(/\./g, '');
+    return parseFloat(x.replace(',', '.'));
+  }).filter(n => !isNaN(n));
+}
 
 function calcSimple() {
-  const nums = numbersInput.value.split(/[\s,;]+/).map(s => parseFloat(s)).filter(n => !isNaN(n));
+  const nums = parseNums(numbersInput.value);
   if (nums.length === 0) { statsGrid.style.display = 'none'; return; }
 
   const sum = nums.reduce((a, b) => a + b, 0);
@@ -200,7 +280,7 @@ function calcSimple() {
   nums.forEach(n => freq[n] = (freq[n] || 0) + 1);
   const maxFreq = Math.max(...Object.values(freq));
   const modes = Object.keys(freq).filter(k => freq[k] === maxFreq);
-  const modeStr = maxFreq === 1 ? 'kein Modus' : modes.join(', ');
+  const modeStr = maxFreq === 1 ? 'kein Modus' : modes.map(m => fmt(parseFloat(m))).join('; ');
 
   const variance = nums.reduce((a, b) => a + Math.pow(b - mean, 2), 0) / nums.length;
   const stdDev = Math.sqrt(variance);
@@ -220,7 +300,7 @@ function calcSimple() {
 
 function calcWeighted() {
   const pairs = wRows
-    .map(r => ({ v: parseFloat(r.v), w: parseFloat(r.w) }))
+    .map(r => ({ v: parseFloat(String(r.v).replace(',', '.')), w: parseFloat(String(r.w).replace(',', '.')) }))
     .filter(p => !isNaN(p.v) && !isNaN(p.w));
   if (pairs.length === 0) { statsGrid.style.display = 'none'; return; }
 
@@ -240,5 +320,6 @@ document.getElementById('calcBtn').addEventListener('click', () => {
 });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

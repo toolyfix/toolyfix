@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Barcode Scanner Online – Per Kamera Oder Foto | Toolyfix</title>
-<meta name="description" content="Barcode und QR-Code kostenlos scannen, per Webcam oder Foto-Upload. Direkt im Browser, ohne App, mit Scan-Verlauf.">
+<!-- tf:seo -->
+<title>Barcode Scanner online: per Kamera oder Foto | Toolyfix</title>
+<meta name="description" content="Barcode &amp; QR-Code scannen ohne App ✓ per Handykamera, Webcam oder Foto ✓ EAN, Code128 &amp; mehr ✓ Erkennung direkt im Browser ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/barcode-scanner">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Barcode Scanner online: per Kamera oder Foto | Toolyfix">
+<meta property="og:description" content="Barcode &amp; QR-Code scannen ohne App ✓ per Handykamera, Webcam oder Foto ✓ EAN, Code128 &amp; mehr ✓ Erkennung direkt im Browser ✓ kostenlos.">
+<meta property="og:url" content="https://toolyfix.de/tools/barcode-scanner">
+<meta property="og:image" content="https://toolyfix.de/assets/og/barcode-scanner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Barcode Scanner online: per Kamera oder Foto | Toolyfix">
+<meta name="twitter:description" content="Barcode &amp; QR-Code scannen ohne App ✓ per Handykamera, Webcam oder Foto ✓ EAN, Code128 &amp; mehr ✓ Erkennung direkt im Browser ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/barcode-scanner.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Barcode Scanner online", "url": "https://toolyfix.de/tools/barcode-scanner", "description": "Barcode & QR-Code scannen ohne App ✓ per Handykamera, Webcam oder Foto ✓ EAN, Code128 & mehr ✓ Erkennung direkt im Browser ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/barcode-scanner.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Barcode Scanner online", "item": "https://toolyfix.de/tools/barcode-scanner"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann ich ohne App einen Barcode scannen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Dieser Scanner läuft im Browser auf Handy und Computer."}}, {"@type": "Question", "name": "Liest der Scanner auch QR-Codes?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, QR-Codes und gängige Barcodes wie EAN, UPC und Code128."}}, {"@type": "Question", "name": "Warum funktioniert die Kamera nicht?", "acceptedAnswer": {"@type": "Answer", "text": "Meist wurde der Kamera-Zugriff abgelehnt. Erlaube ihn in den Browsereinstellungen für diese Seite."}}, {"@type": "Question", "name": "Wird das Kamerabild gespeichert?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Erkennung läuft lokal, Bilder werden nicht hochgeladen."}}, {"@type": "Question", "name": "Kann ich mehrere Codes nacheinander scannen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Die Ergebnisse landen im Verlauf, den du anschließend kopieren kannst."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,7 +37,6 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .mode-toggle { display: flex; gap: 8px; margin-bottom: 20px; }
   .mode-btn {
     padding: 10px 16px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -37,22 +45,18 @@
   .mode-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
   .mode-panel { display: none; }
   .mode-panel.active { display: block; }
-
   .media-wrap { max-width: 480px; margin: 0 auto 16px; }
   #video { width: 100%; border-radius: var(--radius); background: #000; display: block; }
   #uploadImg { max-width: 100%; border-radius: var(--radius); display: none; margin: 0 auto; }
-
   .dropzone {
     border: 2px dashed var(--border); border-radius: var(--radius); padding: 28px 20px;
     text-align: center; cursor: pointer; margin-bottom: 16px; max-width: 480px; margin-left: auto; margin-right: auto;
   }
   .dropzone.dragover { border-color: var(--primary); background: var(--accent-soft); }
   #fileInput { display: none; }
-
   .result-card { background: var(--bg); border-radius: var(--radius); padding: 16px 20px; margin-top: 16px; }
   .result-card .r-format { font-size: 0.78rem; color: var(--ink-soft); text-transform: uppercase; font-weight: 700; }
   .result-card .r-text { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; word-break: break-word; margin-top: 4px; }
-
   .history-list { max-height: 200px; overflow-y: auto; margin-top: 12px; }
   .history-item { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; word-break: break-word; }
 </style>
@@ -71,10 +75,10 @@
 <main class="tool-page">
   <div class="container">
     <p class="breadcrumb"><a href="/">Toolyfix</a> / Barcode Scanner</p>
-    <h1>Barcode Scanner</h1>
+    <h1>Barcode Scanner online</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/barcode-generator.html">▮▯ Barcode Generator</a>
+      <a href="/tools/barcode-generator">▮▯ Barcode Generator</a>
     </div>
 
     <p>Scanne einen Barcode oder QR-Code per Webcam, oder lade ein Foto davon hoch. Die Erkennung läuft direkt im Browser.</p>
@@ -116,28 +120,92 @@
       <div class="history-list" id="historyList"></div>
     </div>
 
-    <article class="explainer">
-      <h2>Barcode und QR-Code online scannen – ohne App</h2>
-      <p>Dieser Scanner erkennt gängige Barcode- und QR-Code-Formate direkt über die Kamera deines Geräts oder aus einem hochgeladenen Foto, ganz ohne separate App installieren zu müssen. Das ist praktisch, wenn du schnell einen Code auf einer Verpackung, einem Dokument oder einem Bildschirm auslesen möchtest, während du gerade an deinem Computer oder Smartphone-Browser arbeitest.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So scannst du einen Barcode:</b> „Scanner starten“ tippen, Kamerazugriff erlauben und den Code ins Bild halten. Alternativ „Foto hochladen“ und ein Bild des Codes wählen. Das Ergebnis lässt sich kopieren.</p>
+<h2>Welche Codes erkennt der Scanner?</h2>
+<p>Der Scanner liest die gängigen 1D-Barcodes und 2D-Codes:</p>
+<table>
+<tr><th>Code</th><th>Wo du ihn findest</th></tr>
+<tr><td>EAN-13 / EAN-8</td><td>Fast jedes Produkt im Supermarkt</td></tr>
+<tr><td>UPC</td><td>Produkte aus den USA</td></tr>
+<tr><td>Code128 / Code39</td><td>Versandetiketten, Lager, Bibliotheken</td></tr>
+<tr><td>QR-Code</td><td>Speisekarten, Plakate, Tickets, WLAN-Zugang</td></tr>
+<tr><td>Data Matrix</td><td>Arzneimittel, Elektronik, Bahntickets</td></tr>
+</table>
 
-      <h2>Unterstützte Formate</h2>
-      <p>Der Scanner erkennt sowohl zweidimensionale QR-Codes als auch klassische eindimensionale Barcodes wie Code128, EAN-13, EAN-8, UPC und Code39 – also praktisch alle Formate, die im Alltag auf Produktverpackungen, Tickets, Visitenkarten oder Versandetiketten vorkommen.</p>
+<h2>Scannen per Kamera: so klappt es sofort</h2>
+<ol>
+<li>„Scanner starten“ tippen und die Kamera-Freigabe im Browser erlauben.</li>
+<li>Den Code mittig ins Bild halten, etwa 10 bis 20 cm Abstand.</li>
+<li>Ruhig halten, bis das Ergebnis erscheint.</li>
+</ol>
+<p>Auf dem Handy wird automatisch die Rückkamera genutzt. Am Laptop nimmst du die Webcam.</p>
+<h3>Der Scanner erkennt nichts? Diese Tipps helfen</h3>
+<ul>
+<li>Mehr Licht, aber keine Spiegelung auf glänzender Folie.</li>
+<li>Abstand ändern, bis das Bild scharf ist. Zu nah ist der häufigste Fehler.</li>
+<li>Code waagerecht halten.</li>
+<li>Bei zerknitterten Etiketten das Etikett glatt drücken.</li>
+<li>Alternativ ein scharfes Foto machen und über „Foto hochladen“ einlesen.</li>
+</ul>
 
-      <h2>Scannen per Webcam</h2>
-      <p>Im Webcam-Modus greift das Tool nach deiner Erlaubnis auf die Kamera deines Geräts zu und sucht laufend nach einem erkennbaren Code im Bild. Sobald ein Code erkannt wird, zeigt das Tool automatisch den decodierten Inhalt sowie das erkannte Format an. Halte den Code dazu möglichst ruhig, gut beleuchtet und formatfüllend vor die Kamera.</p>
+<h2>Kamera-Zugriff wird nicht erlaubt?</h2>
+<p>Hast du den Zugriff einmal abgelehnt, merkt sich der Browser das. So schaltest du ihn wieder frei:</p>
+<ul>
+<li><b>Chrome:</b> Auf das Schloss-Symbol links in der Adresszeile tippen und Kamera auf „Zulassen“ stellen.</li>
+<li><b>Safari auf iPhone:</b> Einstellungen, Safari, Kamera auf „Fragen“ oder „Erlauben“.</li>
+<li><b>Firefox:</b> Auf das Kamera-Symbol in der Adresszeile klicken.</li>
+</ul>
 
-      <h2>Scannen aus einem hochgeladenen Foto</h2>
-      <p>Wenn eine Live-Kamera nicht verfügbar oder nicht praktikabel ist (zum Beispiel am Desktop-PC ohne Webcam, oder wenn du bereits ein Foto des Codes hast), kannst du stattdessen ein Bild hochladen. Das Tool analysiert das Bild direkt nach dem Hochladen und zeigt das Ergebnis auf dieselbe Weise an.</p>
+<h2>Barcode aus einem Foto oder Screenshot lesen</h2>
+<p>Du hast den Code als Bild, etwa in einer E-Mail oder als Screenshot? Wähle „Foto hochladen“. Das klappt auch mit QR-Codes von Tickets oder Rechnungen auf dem eigenen Bildschirm, die du nicht mit der eigenen Kamera scannen kannst.</p>
 
-      <h2>Erkannter Inhalt: Text, Link oder mehr</h2>
-      <p>Ein QR-Code kann sehr unterschiedliche Inhalte codieren – reinen Text, eine Webadresse, WLAN-Zugangsdaten, eine Visitenkarte (vCard) oder eine Zahlungsinformation. Erkennt das Tool, dass der decodierte Inhalt wie eine Webadresse aussieht, erscheint zusätzlich ein direkter "Link öffnen"-Button.</p>
+<h2>Was steckt hinter dem Ergebnis?</h2>
+<ul>
+<li><b>13-stellige Zahl:</b> EAN eines Produkts. Die ersten Ziffern zeigen das Land, in dem die Nummer vergeben wurde, 400 bis 440 steht für Deutschland. Das sagt nichts über das Herstellungsland.</li>
+<li><b>Link:</b> Bei QR-Codes oft eine Webadresse. Prüfe sie, bevor du sie öffnest.</li>
+<li><b>WLAN-Daten:</b> Beginnen mit „WIFI:“ und enthalten Netzname und Passwort.</li>
+<li><b>Kontakt:</b> Beginnt mit „BEGIN:VCARD“.</li>
+</ul>
 
-      <h2>Verlauf der letzten Scans</h2>
-      <p>Jeder erfolgreiche Scan wird in einem Verlauf unterhalb des Scanners gespeichert, sodass du mehrere Codes hintereinander scannen kannst, ohne das Ergebnis jedes Mal separat kopieren zu müssen, bevor du zum nächsten Code wechselst. Der Verlauf wird nur lokal in deinem Browser gespeichert.</p>
+<h2>Sicherheit: Vorsicht vor gefälschten QR-Codes</h2>
+<p>Betrüger kleben gefälschte QR-Codes auf Parkautomaten, Ladesäulen oder Briefe. Diese führen auf nachgemachte Bezahlseiten. Darum zeigt das Tool dir zuerst den Inhalt an und öffnet Links nicht automatisch. Prüfe die Adresse genau. Die Verbraucherzentrale warnt regelmäßig vor dieser Masche, dem sogenannten Quishing.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Die gesamte Bilderkennung läuft lokal in deinem Browser. Weder das Kamerabild noch ein hochgeladenes Foto werden an einen Server übertragen oder gespeichert.</p>
-    </article>
+<h2>Verlauf der letzten Scans</h2>
+<p>Die letzten Ergebnisse erscheinen in einer Liste, damit du mehrere Codes nacheinander scannen und dann kopieren kannst. Der Verlauf bleibt nur in deinem Browser.</p>
+
+<h2>Datenschutz</h2>
+<p>Das Kamerabild wird lokal ausgewertet und nicht übertragen. Eigene Barcodes erstellst du mit dem <a href="/tools/barcode-generator">Barcode Generator</a>.</p>
+
+<h2>Produktinfos nach dem Scannen finden</h2>
+<p>Die 13-stellige EAN allein verrät noch nicht, welches Produkt es ist. Kopiere die Nummer und füge sie in eine Suchmaschine ein. Oft findest du so Hersteller, Preisvergleich oder Inhaltsstoffe. Für Lebensmittel gibt es freie Datenbanken wie Open Food Facts, die Nährwerte und Zutaten zu vielen EAN-Codes sammeln.</p>
+
+<h2>Einsatz im Alltag und Beruf</h2>
+<table>
+<tr><th>Situation</th><th>Nutzen</th></tr>
+<tr><td>Inventur im kleinen Laden</td><td>Codes scannen, Ergebnis kopieren und in die Excel-Liste einfügen</td></tr>
+<tr><td>Paketverfolgung</td><td>Sendungsnummer vom Etikett lesen statt abtippen</td></tr>
+<tr><td>Bibliothek oder Verein</td><td>Ausweise und Medien ohne Spezialgerät erfassen</td></tr>
+<tr><td>QR-Code auf Rechnung</td><td>Zahlungsdaten prüfen, bevor du sie in die Banking-App übernimmst</td></tr>
+<tr><td>Eigene Etiketten testen</td><td>Prüfen, ob ein selbst erstellter Code lesbar ist</td></tr>
+</table>
+
+<h2>Handy oder Hand-Scanner?</h2>
+<p>Für gelegentliches Scannen reicht das Handy völlig. Wer täglich hunderte Codes erfasst, etwa im Lager, ist mit einem USB- oder Bluetooth-Handscanner schneller. Diese Geräte tippen den Code wie eine Tastatur direkt in das gerade aktive Feld.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Kann ich ohne App einen Barcode scannen?</h3>
+<p>Ja. Dieser Scanner läuft im Browser auf Handy und Computer.</p>
+<h3>Liest der Scanner auch QR-Codes?</h3>
+<p>Ja, QR-Codes und gängige Barcodes wie EAN, UPC und Code128.</p>
+<h3>Warum funktioniert die Kamera nicht?</h3>
+<p>Meist wurde der Kamera-Zugriff abgelehnt. Erlaube ihn in den Browsereinstellungen für diese Seite.</p>
+<h3>Wird das Kamerabild gespeichert?</h3>
+<p>Nein. Die Erkennung läuft lokal, Bilder werden nicht hochgeladen.</p>
+<h3>Kann ich mehrere Codes nacheinander scannen?</h3>
+<p>Ja. Die Ergebnisse landen im Verlauf, den du anschließend kopieren kannst.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -145,10 +213,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -301,5 +371,6 @@ document.getElementById('copyResultBtn').addEventListener('click', () => {
 });
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

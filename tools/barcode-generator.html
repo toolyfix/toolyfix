@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-F9VY193ZMP');
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Barcode Generator – Code128, EAN-13 & Mehr | Toolyfix</title>
-<meta name="description" content="Kostenloser Barcode Generator: Code128, EAN-13, EAN-8, UPC und Code39 erstellen. Anpassbare Größe und Farbe, Download als PNG oder SVG.">
+<!-- tf:seo -->
+<title>Barcode Generator: EAN-13 &amp; Code128 erstellen | Toolyfix</title>
+<meta name="description" content="Barcode online erstellen ✓ EAN-13, EAN-8, UPC, Code128 &amp; Code39 ✓ Prüfziffer automatisch ✓ Download als PNG oder SVG ✓ kostenlos, ohne Anmeldung.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/tools/barcode-generator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Barcode Generator: EAN-13 &amp; Code128 erstellen | Toolyfix">
+<meta property="og:description" content="Barcode online erstellen ✓ EAN-13, EAN-8, UPC, Code128 &amp; Code39 ✓ Prüfziffer automatisch ✓ Download als PNG oder SVG ✓ kostenlos, ohne Anmeldung.">
+<meta property="og:url" content="https://toolyfix.de/tools/barcode-generator">
+<meta property="og:image" content="https://toolyfix.de/assets/og/barcode-generator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Barcode Generator: EAN-13 &amp; Code128 erstellen | Toolyfix">
+<meta name="twitter:description" content="Barcode online erstellen ✓ EAN-13, EAN-8, UPC, Code128 &amp; Code39 ✓ Prüfziffer automatisch ✓ Download als PNG oder SVG ✓ kostenlos, ohne Anmeldung.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/barcode-generator.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Barcode Generator", "url": "https://toolyfix.de/tools/barcode-generator", "description": "Barcode online erstellen ✓ EAN-13, EAN-8, UPC, Code128 & Code39 ✓ Prüfziffer automatisch ✓ Download als PNG oder SVG ✓ kostenlos, ohne Anmeldung.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/barcode-generator.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Barcode Generator", "item": "https://toolyfix.de/tools/barcode-generator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welches Barcode-Format soll ich nehmen?", "acceptedAnswer": {"@type": "Answer", "text": "Für interne Zwecke Code128. Für Produkte im Handel EAN-13 mit offizieller GS1-Nummer."}}, {"@type": "Question", "name": "Darf ich eigene EAN-Nummern erfinden?", "acceptedAnswer": {"@type": "Answer", "text": "Für den Verkauf im Handel nein. Offizielle EAN-Nummern vergibt GS1 Germany."}}, {"@type": "Question", "name": "Wird die EAN-Prüfziffer automatisch berechnet?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Gib 12 Ziffern ein, die 13. Ziffer wird ergänzt."}}, {"@type": "Question", "name": "Warum liest mein Scanner den Barcode nicht?", "acceptedAnswer": {"@type": "Answer", "text": "Häufige Gründe sind zu dünne Linien, fehlender weißer Rand, zu wenig Kontrast oder rote Farbe."}}, {"@type": "Question", "name": "Kann ich Buchstaben in einen Barcode schreiben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, mit Code128 oder Code39. EAN und UPC erlauben nur Ziffern."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,11 +37,9 @@
     background: var(--surface); text-decoration: none; color: var(--ink); font-size: 0.85rem; font-weight: 600;
   }
   .related-tools-top a:hover { border-color: var(--primary); color: var(--primary); }
-
   .options-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 16px 0; }
   @media (max-width: 720px) { .options-grid { grid-template-columns: repeat(2, 1fr); } }
   .options-grid label { font-size: 0.82rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
-
   .switch { position: relative; width: 44px; height: 24px; display: inline-block; }
   .switch input { opacity: 0; width: 0; height: 0; }
   .slider-switch { position: absolute; inset: 0; background: var(--border); border-radius: 24px; cursor: pointer; transition: 0.15s; }
@@ -40,7 +47,6 @@
   input:checked + .slider-switch { background: var(--primary); }
   input:checked + .slider-switch::before { transform: translateX(20px); }
   .switch-row { display: flex; align-items: center; gap: 10px; height: 38px; }
-
   #barcodeWrap { background: #fff; border-radius: var(--radius); padding: 20px; margin-top: 16px; overflow-x: auto; text-align: center; }
   .error-note { color: #B23A3A; font-size: 0.88rem; margin-top: 8px; }
 </style>
@@ -62,7 +68,7 @@
     <h1>Barcode Generator</h1>
 
     <div class="related-tools-top">
-      <a href="/tools/hintergrund-entfernen.html">✂️ Hintergrund Entfernen</a>
+      <a href="/tools/hintergrund-entfernen">✂️ Hintergrund Entfernen</a>
     </div>
 
     <p>Erstelle einen Barcode in verschiedenen gängigen Formaten – Code128, EAN-13, EAN-8, UPC oder Code39 – mit anpassbarer Größe und Download als PNG oder SVG.</p>
@@ -109,28 +115,82 @@
       </div>
     </div>
 
-    <article class="explainer">
-      <h2>Barcode online erstellen – für Produkte, Inventar und mehr</h2>
-      <p>Dieser Barcode Generator erstellt gängige eindimensionale (1D) Barcodes direkt im Browser. Barcodes werden verwendet, um Informationen wie Produktnummern, Seriennummern oder Inventarcodes maschinenlesbar darzustellen, sodass sie mit einem Scanner oder einer Smartphone-Kamera schnell und fehlerfrei erfasst werden können, statt sie manuell einzutippen.</p>
+    <article class="explainer seo-article">
+<p class="tf-answer"><b>So erstellst du einen Barcode:</b> Format wählen (für eigene Zwecke meist Code128), Inhalt eingeben, Größe anpassen und „Als PNG herunterladen“ oder „Als SVG herunterladen“ klicken.</p>
+<h2>Welches Barcode-Format brauchst du?</h2>
+<p>Das richtige Format hängt davon ab, was du codieren willst und wer den Code scannt.</p>
+<table>
+<tr><th>Format</th><th>Inhalt</th><th>Typischer Einsatz</th></tr>
+<tr><td>Code128</td><td>Buchstaben, Zahlen, Sonderzeichen</td><td>Lager, Versand, Inventar, interne Etiketten</td></tr>
+<tr><td>EAN-13</td><td>12 bis 13 Ziffern</td><td>Produkte im Handel in Europa</td></tr>
+<tr><td>EAN-8</td><td>7 bis 8 Ziffern</td><td>Sehr kleine Verpackungen</td></tr>
+<tr><td>UPC-A</td><td>11 bis 12 Ziffern</td><td>Produkte in den USA und Kanada</td></tr>
+<tr><td>Code39</td><td>Großbuchstaben, Zahlen, wenige Zeichen</td><td>Industrie, Behörden, ältere Systeme</td></tr>
+</table>
+<p>Faustregel: Für alles, was nur in deinem eigenen Betrieb gescannt wird, nimm Code128. Er ist kompakt, flexibel und wird von jedem Scanner gelesen.</p>
 
-      <h2>Welches Format solltest du wählen?</h2>
-      <p><strong>Code128</strong> ist das flexibelste Format und kann nahezu beliebigen Text und Zahlen codieren – die richtige Wahl, wenn du keinen speziellen Standard einhalten musst, etwa für interne Inventarnummern oder Lagerverwaltung. <strong>EAN-13</strong> ist der internationale Standard für Handelsprodukte im Einzelhandel (die Barcodes, die du auf praktisch jeder Supermarktware findest) und erfordert eine 12- oder 13-stellige Nummer. <strong>EAN-8</strong> ist eine verkürzte Variante für kleine Verpackungen. <strong>UPC-A</strong> ist der in Nordamerika verbreitete Handelsstandard, ähnlich zu EAN-13. <strong>Code39</strong> ist ein älteres, aber weit verbreitetes Format, das Großbuchstaben, Zahlen und einige Sonderzeichen unterstützt und häufig in Industrie und Logistik verwendet wird.</p>
+<h2>Prüfziffer bei EAN automatisch berechnen</h2>
+<p>Die letzte Ziffer eines EAN-Codes ist eine Prüfziffer, die Lesefehler erkennt. Gib bei EAN-13 einfach 12 Ziffern ein, das Tool berechnet die 13. selbst. Gibst du 13 Ziffern ein, wird geprüft, ob die Prüfziffer stimmt.</p>
+<h3>So wird die EAN-Prüfziffer berechnet</h3>
+<ol>
+<li>Ziffern an ungerader Stelle mit 1 multiplizieren, an gerader Stelle mit 3.</li>
+<li>Alle Ergebnisse addieren.</li>
+<li>Die Differenz zum nächsten Vielfachen von 10 ist die Prüfziffer.</li>
+</ol>
 
-      <h2>Prüfziffer wird automatisch berechnet</h2>
-      <p>Bei Formaten wie EAN-13, EAN-8 und UPC-A enthält die letzte Ziffer eine automatisch berechnete Prüfziffer, die Scannfehler erkennbar macht. Du musst diese Prüfziffer nicht selbst berechnen – trägst du eine Nummer ohne oder mit falscher Prüfziffer ein, ergänzt oder korrigiert das Tool sie automatisch beim Erstellen des Barcodes.</p>
+<h2>Eigene Barcodes oder offizielle EAN-Nummer?</h2>
+<p>Das ist der wichtigste Punkt, den viele übersehen. Du kannst mit dem Tool jede Nummer als Barcode darstellen. Eine offizielle EAN für den Verkauf im Handel oder bei Amazon bekommst du aber nur von <b>GS1 Germany</b> gegen Gebühr. Ausgedachte EAN-Nummern können mit echten Produkten kollidieren und werden von Händlern abgelehnt.</p>
+<table>
+<tr><th>Zweck</th><th>Darf ich selbst eine Nummer vergeben?</th></tr>
+<tr><td>Inventar, Lager, Werkzeugausgabe</td><td>Ja, am besten mit Code128</td></tr>
+<tr><td>Bibliothek, Vereinsausweise, Eintrittskarten</td><td>Ja</td></tr>
+<tr><td>Verkauf im Supermarkt, Drogerie, Amazon</td><td>Nein, offizielle GS1-Nummer nötig</td></tr>
+<tr><td>Eigener Onlineshop ohne Marktplatz</td><td>Möglich, aber GS1 wird empfohlen</td></tr>
+</table>
 
-      <h2>Eigene Barcodes vs. offizielle Produktnummern</h2>
-      <p>Wichtig zu wissen: Eine selbst erstellte EAN-13-Nummer ist nur dann eine echte, weltweit eindeutige Produktkennung, wenn sie über eine offizielle Stelle (in Deutschland die GS1 Germany) registriert wurde. Erstellst du hier einfach eine beliebige 13-stellige Zahl, funktioniert der Barcode zwar technisch korrekt und lässt sich scannen, ist aber nicht offiziell als eindeutige Produktkennung registriert. Für interne Zwecke (eigenes Lager, private Inventarisierung) spielt das keine Rolle, für den Verkauf über große Handelsketten oder Online-Marktplätze mit EAN-Pflicht ist eine offiziell registrierte Nummer erforderlich.</p>
+<h2>Größe und Lesbarkeit</h2>
+<ul>
+<li><b>Linienbreite:</b> Je breiter, desto sicherer liest der Scanner. Für Etiketten ist Stufe 2 ein guter Start.</li>
+<li><b>Höhe:</b> Nicht zu flach, mindestens etwa 1,5 cm im Druck.</li>
+<li><b>Ruhezone:</b> Links und rechts muss ein freier weißer Rand bleiben.</li>
+<li><b>Kontrast:</b> Dunkle Striche auf hellem Grund. Rot wird von vielen Laserscannern nicht erkannt.</li>
+<li><b>Druck:</b> Laserdrucker oder Thermodrucker liefern schärfere Kanten als Tintenstrahl auf Normalpapier.</li>
+</ul>
 
-      <h2>Barcode-Größe und Lesbarkeit</h2>
-      <p>Ein zu klein gedruckter oder zu dünn dargestellter Barcode kann von manchen Scannern schwerer erfasst werden. Als Faustregel gilt: je größer der Abstand zwischen Scanner und Barcode sein soll, desto größer und mit desto dickeren Linien sollte der Barcode gedruckt werden. Für die meisten Nahbereichs-Anwendungen (Handscanner, Smartphone) reicht die Standardgröße dieses Generators aus.</p>
+<h2>PNG oder SVG herunterladen?</h2>
+<p>PNG ist ideal für Word, Excel und Etikettenprogramme. SVG ist eine Vektorgrafik und bleibt beim Vergrößern gestochen scharf. Für den professionellen Druck auf Verpackungen nimmst du immer SVG.</p>
 
-      <h2>PNG oder SVG – welches Format zum Herunterladen?</h2>
-      <p>Ein <strong>PNG</strong> eignet sich zum direkten Einfügen in Dokumente, Etiketten-Vorlagen oder zum schnellen Ausdrucken. Ein <strong>SVG</strong> ist eine Vektordatei und bleibt beim Skalieren auf jede Größe gestochen scharf – die bessere Wahl, wenn der Barcode später noch in ein Grafik- oder Layoutprogramm eingebunden und dort in der Größe angepasst wird.</p>
+<h2>Barcode testen, bevor du druckst</h2>
+<p>Drucke 1 Testetikett und scanne es mit deinem Gerät. Ohne Scanner geht das auch mit dem Handy: Öffne den <a href="/tools/barcode-scanner">Barcode Scanner</a> und halte die Kamera auf den Code. Wird der Inhalt richtig angezeigt, kannst du in Serie drucken.</p>
 
-      <h2>Datenschutz</h2>
-      <p>Der Barcode wird vollständig lokal in deinem Browser erzeugt. Es findet keine Übertragung der eingegebenen Nummer oder des Textes an einen Server statt.</p>
-    </article>
+<h2>Barcode oder QR-Code?</h2>
+<p>Ein Barcode speichert nur eine kurze Nummer oder ein paar Zeichen in 1 Richtung. Ein QR-Code speichert ganze Links und Texte und lässt sich mit jedem Handy scannen. Für Kassen und Lager bleibt der klassische Barcode Standard, für Werbung und Links ist der QR-Code besser.</p>
+
+<h2>Datenschutz</h2>
+<p>Die Barcodes werden im Browser erzeugt. Artikelnummern und interne Daten verlassen dein Gerät nicht.</p>
+
+<h2>Barcodes in Serie für Etiketten</h2>
+<p>Für viele Etiketten mit fortlaufenden Nummern erstellst du die Codes einzeln und fügst sie in eine Etikettenvorlage ein. In Word geht das über Sendungen, Etiketten. Achte auf die gleiche Breite bei allen Codes, damit die Etiketten einheitlich aussehen.</p>
+
+<h2>Code128 in Excel nutzen</h2>
+<p>Excel kann Barcodes nur mit speziellen Schriftarten darstellen, und die brauchen oft Start- und Stoppzeichen sowie eine Prüfsumme. Einfacher ist es, die Grafik hier als PNG zu erzeugen und in die Tabelle einzufügen. Für wenige Artikel ist das der schnellste Weg.</p>
+
+<h2>Welche Nummer für interne Artikel?</h2>
+<p>Bewährt hat sich ein festes Schema, etwa Kürzel plus fortlaufende Nummer: „LAG-00125“ für Lagerartikel oder „WZ-0042“ für Werkzeug. Mit Code128 werden Buchstaben und Bindestriche problemlos gelesen. Die Nummer steht automatisch lesbar unter dem Code, falls der Scanner einmal ausfällt.</p>
+<section class="tf-faq">
+<h2>Häufige Fragen</h2>
+<h3>Welches Barcode-Format soll ich nehmen?</h3>
+<p>Für interne Zwecke Code128. Für Produkte im Handel EAN-13 mit offizieller GS1-Nummer.</p>
+<h3>Darf ich eigene EAN-Nummern erfinden?</h3>
+<p>Für den Verkauf im Handel nein. Offizielle EAN-Nummern vergibt GS1 Germany.</p>
+<h3>Wird die EAN-Prüfziffer automatisch berechnet?</h3>
+<p>Ja. Gib 12 Ziffern ein, die 13. Ziffer wird ergänzt.</p>
+<h3>Warum liest mein Scanner den Barcode nicht?</h3>
+<p>Häufige Gründe sind zu dünne Linien, fehlender weißer Rand, zu wenig Kontrast oder rote Farbe.</p>
+<h3>Kann ich Buchstaben in einen Barcode schreiben?</h3>
+<p>Ja, mit Code128 oder Code39. EAN und UPC erlauben nur Ziffern.</p>
+</section>
+</article>
   </div>
 </main>
 
@@ -138,10 +198,12 @@
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -233,5 +295,6 @@ formatSelect.value = 'EAN13';
 render();
 </script>
 
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

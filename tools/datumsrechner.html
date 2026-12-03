@@ -3,13 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datumsrechner – Tage addieren, Tage zwischen zwei Daten, Werktage | Toolyfix</title>
-<meta name="description" content="Datumsrechner: Tage, Wochen, Monate, Jahre oder Werktage addieren und subtrahieren, Tage zwischen zwei Daten berechnen, mit Feiertagen je Bundesland. Plus Datumsinfo mit KW. Kostenlos.">
+<!-- tf:seo -->
+<title>Datumsrechner: Tage zwischen zwei Daten berechnen | Toolyfix</title>
+<meta name="description" content="Wie viele Tage zwischen zwei Daten? ✓ Tage addieren &amp; abziehen ✓ Werktage mit Feiertagen je Bundesland ✓ Fristen sicher berechnen ✓ kostenlos.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://toolyfix.de/tools/datumsrechner">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Datumsrechner – Tage addieren, Tage zwischen zwei Daten, Werktage | Toolyfix">
-<meta property="og:description" content="Datumsrechner: Tage, Wochen, Monate, Jahre oder Werktage addieren und subtrahieren, Tage zwischen zwei Daten berechnen, mit Feiertagen je Bundesland. Plus Datumsinfo mit KW. Kostenlos.">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Datumsrechner: Tage zwischen zwei Daten berechnen | Toolyfix">
+<meta property="og:description" content="Wie viele Tage zwischen zwei Daten? ✓ Tage addieren &amp; abziehen ✓ Werktage mit Feiertagen je Bundesland ✓ Fristen sicher berechnen ✓ kostenlos.">
 <meta property="og:url" content="https://toolyfix.de/tools/datumsrechner">
+<meta property="og:image" content="https://toolyfix.de/assets/og/datumsrechner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Datumsrechner: Tage zwischen zwei Daten berechnen | Toolyfix">
+<meta name="twitter:description" content="Wie viele Tage zwischen zwei Daten? ✓ Tage addieren &amp; abziehen ✓ Werktage mit Feiertagen je Bundesland ✓ Fristen sicher berechnen ✓ kostenlos.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/og/datumsrechner.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Datumsrechner", "url": "https://toolyfix.de/tools/datumsrechner", "description": "Wie viele Tage zwischen zwei Daten? ✓ Tage addieren & abziehen ✓ Werktage mit Feiertagen je Bundesland ✓ Fristen sicher berechnen ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/datumsrechner.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Datumsrechner", "item": "https://toolyfix.de/tools/datumsrechner"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist der Datumsrechner kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, ohne Anmeldung und ohne Einschränkung."}}, {"@type": "Question", "name": "Wie berechne ich die Tage zwischen zwei Daten?", "acceptedAnswer": {"@type": "Answer", "text": "Wechsle zum Reiter „Tage zwischen zwei Daten“, trage beide Daten ein, und das Tool zeigt die Differenz in Tagen, Wochen, Monaten, Jahren, Werktagen und Stunden."}}, {"@type": "Question", "name": "Wie viele Tage hat ein Jahr?", "acceptedAnswer": {"@type": "Answer", "text": "Ein gewöhnliches Jahr hat 365 Tage, ein Schaltjahr 366. Schaltjahre sind durch vier teilbar, mit der Ausnahme von Jahrhundertjahren, die nur dann Schaltjahre sind, wenn sie durch 400 teilbar sind."}}, {"@type": "Question", "name": "Kann ich Daten in der Vergangenheit berechnen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, sowohl in die Vergangenheit als auch in die Zukunft. Mit „Subtrahieren“ gehst du zurück."}}, {"@type": "Question", "name": "Berücksichtigt das Tool die Zeitumstellung?", "acceptedAnswer": {"@type": "Answer", "text": "Das Tool rechnet mit reinen Kalendertagen. Die Zeitumstellung beeinflusst die Tagesanzahl nicht."}}]}]}</script>
+<!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -56,7 +69,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.site-header,.site-footer,.tf-related,.tf-intro,.tf-wrap>h1,.tf-article,.tf-noprint,.toast{display:none!important}body{background:#fff}.tf-wrap{padding:0;max-width:none}}
-
 .mt{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
 .mt button.on{background:var(--blue);color:#fff}
 .hid{display:none}
@@ -72,8 +84,6 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 .mini{padding:9px 12px;white-space:nowrap}
 .warn{background:#fff6dd;border:1px solid #f0d58a;border-radius:8px;padding:9px 12px;font-size:.88rem;margin-top:10px}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9VY193ZMP"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F9VY193ZMP');</script>
 </head>
 <body>
 <header class="site-header">
@@ -84,8 +94,9 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 </header>
 <main>
 <div class="tf-wrap">
+<p class="tf-crumb"><a href="/">Toolyfix</a> / Datumsrechner</p>
 <h1>Datumsrechner</h1>
-<p class="tf-intro">Rechne mit Datumsangaben: Tage, Wochen, Monate, Jahre oder Werktage addieren und abziehen, die Tage zwischen zwei Daten bestimmen und Infos zu einem Datum abrufen.</p>
+<p class="tf-intro">Wie viele Tage liegen zwischen zwei Daten, wann endet eine Frist oder wie viele Werktage hat der Monat? Der Datumsrechner beantwortet es mit Feiertagen je Bundesland.</p>
 <nav class="tf-related" aria-label="Passende Tools"><b>Passende Tools:</b><a href="/tools/altersrechner">Altersrechner</a><a href="/tools/geburtstags-countdown">Geburtstags Countdown</a><a href="/tools/kalender-generator">Kalender Generator</a><a href="/tools/timer-stoppuhr">Timer &amp; Stoppuhr</a><a href="/tools/digitaluhr">Digitaluhr</a></nav>
 
 <div class="mt tf-noprint">
@@ -201,10 +212,12 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
   <div class="container">
     <img src="/assets/images/logo-full.png" alt="Toolyfix">
     <nav class="footer-links">
-      <a href="/ueber-uns.html">Über uns</a>
-      <a href="/datenschutz.html">Datenschutz</a>
-      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="/kontakt.html">Kontakt</a>
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
     </nav>
     <p class="footer-note">© 2026 Toolyfix – Alle Tools laufen lokal in deinem Browser.</p>
   </div>
@@ -308,5 +321,6 @@ function mode(k){['A','B','C'].forEach(function(x,i){$('s'+x).classList.toggle('
 [1,2,3].forEach(function(k){$('m'+k).onclick=function(){mode(k)}});
 
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>
