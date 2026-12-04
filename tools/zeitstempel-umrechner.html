@@ -89,7 +89,7 @@ table.t button{border:1px solid var(--line);background:#fff;border-radius:6px;pa
 <header class="site-header">
   <div class="container">
     <a href="/" class="logo-link"><img src="/assets/images/logo-full.png" alt="Toolyfix"></a>
-    <span class="header-tagline">Kostenlose Tools, direkt im Browser</span>
+    <form class="tf-search" role="search" action="/" autocomplete="off"><label for="tfq" class="visually-hidden">Tools durchsuchen</label><input id="tfq" type="search" name="q" placeholder="Tool suchen, z. B. Rechner, Bild, Wörter …" enterkeyhint="go"></form>
   </div>
 </header>
 <main>
@@ -299,6 +299,7 @@ $('cs1').onclick=function(){copyText(String(Math.floor(Date.now()/1000)))};$('cs
 $('us1').onclick=function(){$('ts').value=Math.floor(Date.now()/1000);$('un').value='s';src='ts';render()};
 
 </script>
+<script src="/assets/search.js" defer></script>
 <script src="/assets/consent.js" defer></script>
 </body>
 </html>
