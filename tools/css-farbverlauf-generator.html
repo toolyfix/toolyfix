@@ -94,7 +94,7 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 <header class="site-header">
   <div class="container">
     <a href="/" class="logo-link"><img src="/assets/images/logo-full.png" alt="Toolyfix"></a>
-    <span class="header-tagline">Kostenlose Tools, direkt im Browser</span>
+    <form class="tf-search" role="search" action="/" autocomplete="off"><label for="tfq" class="visually-hidden">Tools durchsuchen</label><input id="tfq" type="search" name="q" placeholder="Tool suchen, z. B. Rechner, Bild, Wörter …" enterkeyhint="go"></form>
   </div>
 </header>
 <main>
@@ -330,6 +330,7 @@ $('png').onclick=function(){
 vis();list();paint();
 
 </script>
+<script src="/assets/search.js" defer></script>
 <script src="/assets/consent.js" defer></script>
 </body>
 </html>

@@ -50,7 +50,7 @@
     <a href="/" class="logo-link">
       <img src="/assets/images/logo-full.png" alt="Toolyfix">
     </a>
-    <span class="header-tagline">Kostenlose Tools, direkt im Browser</span>
+    <form class="tf-search" role="search" action="/" autocomplete="off"><label for="tfq" class="visually-hidden">Tools durchsuchen</label><input id="tfq" type="search" name="q" placeholder="Tool suchen, z. B. Rechner, Bild, Wörter …" enterkeyhint="go"></form>
   </div>
 </header>
 
@@ -59,6 +59,7 @@
     <div class="container">
       <h1>Kostenlose Online-Tools: schnell, sicher, ohne Anmeldung</h1>
       <p>69 praktische Werkzeuge für Text, Rechnen, Bilder, Zeit und Büro. Alles läuft direkt in deinem Browser: kein Konto, keine Installation und deine Daten bleiben auf deinem Gerät.</p>
+      <form class="tf-search big" role="search" action="/" autocomplete="off"><label for="tfqh" class="visually-hidden">Tools durchsuchen</label><input id="tfqh" type="search" name="q" placeholder="Was möchtest du erledigen? z. B. Prozent berechnen, Bild verkleinern" enterkeyhint="go"></form>
       <nav class="home-cats" aria-label="Kategorien"><a href="#text">Text &amp; Schreiben</a><a href="#rechner">Rechner für Alltag, Schule &amp; Job</a><a href="#zeit">Zeit &amp; Datum</a><a href="#bild">Bilder, Audio &amp; Dateien</a><a href="#dokumente">Dokumente &amp; Business</a><a href="#web">Code, Web &amp; SEO</a><a href="#spiele">Spiele &amp; Zufall</a></nav>
     </div>
   </section>
@@ -502,6 +503,7 @@
   </div>
 </footer>
 
+<script src="/assets/search.js" defer></script>
 <script src="/assets/consent.js" defer></script>
 </body>
 </html>
