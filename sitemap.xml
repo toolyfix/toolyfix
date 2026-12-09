@@ -8,9 +8,15 @@
   </url>
   <url>
     <loc>https://toolyfix.de/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toolyfix.de/blog/quadratmeter-berechnen</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://toolyfix.de/blog/din-a4-groesse-papierformate</loc>
@@ -308,7 +314,7 @@
   </url>
   <url>
     <loc>https://toolyfix.de/tools/flaechenrechner</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
