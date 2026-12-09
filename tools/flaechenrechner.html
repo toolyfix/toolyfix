@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="Fläche berechnen: Quadratmeter Rechner für alle Formen | Toolyfix">
 <meta name="twitter:description" content="Quadratmeter berechnen für Raum, Garten oder Wand ✓ Rechteck, Kreis, Dreieck, Trapez &amp; mehr ✓ mit Formel &amp; Umfang ✓ kostenlos &amp; sofort.">
 <meta name="twitter:image" content="https://toolyfix.de/assets/og/flaechenrechner.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Fläche berechnen: Quadratmeter Rechner", "url": "https://toolyfix.de/tools/flaechenrechner", "description": "Quadratmeter berechnen für Raum, Garten oder Wand ✓ Rechteck, Kreis, Dreieck, Trapez & mehr ✓ mit Formel & Umfang ✓ kostenlos & sofort.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/flaechenrechner.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Fläche berechnen: Quadratmeter Rechner", "item": "https://toolyfix.de/tools/flaechenrechner"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie berechne ich Quadratmeter?", "acceptedAnswer": {"@type": "Answer", "text": "Länge mal Breite. Ein Raum mit 4 m × 3 m hat 12 m²."}}, {"@type": "Question", "name": "Wie berechne ich die Fläche eines Kreises?", "acceptedAnswer": {"@type": "Answer", "text": "π mal Radius zum Quadrat. Der Radius ist der halbe Durchmesser."}}, {"@type": "Question", "name": "Wie viel Verschnitt muss ich beim Laminat einplanen?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa 5 bis 10 %, bei vielen Ecken und Nischen eher 10 %."}}, {"@type": "Question", "name": "Wie viele m² sind 1 Hektar?", "acceptedAnswer": {"@type": "Answer", "text": "10.000 m², also ein Quadrat mit 100 m Seitenlänge."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Fläche berechnen: Quadratmeter Rechner", "url": "https://toolyfix.de/tools/flaechenrechner", "description": "Quadratmeter berechnen für Raum, Garten oder Wand ✓ Rechteck, Kreis, Dreieck, Trapez & mehr ✓ mit Formel & Umfang ✓ kostenlos & sofort.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/flaechenrechner.jpg", "dateModified": "2026-12-09", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Fläche berechnen: Quadratmeter Rechner", "item": "https://toolyfix.de/tools/flaechenrechner"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie berechne ich Quadratmeter?", "acceptedAnswer": {"@type": "Answer", "text": "Länge mal Breite. Ein Raum mit 4 m × 3 m hat 12 m²."}}, {"@type": "Question", "name": "Wie berechne ich die Fläche eines Kreises?", "acceptedAnswer": {"@type": "Answer", "text": "π mal Radius zum Quadrat. Der Radius ist der halbe Durchmesser."}}, {"@type": "Question", "name": "Wie viel Verschnitt muss ich beim Laminat einplanen?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa 5 bis 10 %, bei vielen Ecken und Nischen eher 10 %."}}, {"@type": "Question", "name": "Wie viele m² sind 1 Hektar?", "acceptedAnswer": {"@type": "Answer", "text": "10.000 m², also ein Quadrat mit 100 m Seitenlänge."}}]}]}</script>
 <!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -52,6 +52,15 @@
   .result-card { flex: 1; min-width: 200px; background: var(--bg); border-radius: var(--radius); padding: 16px; text-align: center; }
   .result-card .r-label { font-size: 0.82rem; color: var(--ink-soft); }
   .result-card .r-value { font-family: 'Space Grotesk', sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--primary); }
+  .sum-card { margin-top: 18px; border-top: 1px solid var(--line, #e4e2db); padding-top: 16px; }
+  .sum-card h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .sum-add { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; margin: 10px 0; }
+  .sum-add label { display: flex; flex-direction: column; gap: 4px; font-size: 0.82rem; color: var(--ink-soft); }
+  .sum-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin-top: 8px; }
+  .sum-table td, .sum-table th { padding: 6px 8px; border-bottom: 1px solid var(--line, #e4e2db); text-align: left; }
+  .sum-table td.n, .sum-table th.n { text-align: right; white-space: nowrap; }
+  .sum-table button { border: 0; background: none; cursor: pointer; color: var(--ink-soft); font-size: 1rem; }
+  .sum-total { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
 </style>
 </head>
 <body>
@@ -105,6 +114,28 @@
           <div class="r-value" id="perimeterResult"></div>
         </div>
       </div>
+
+      <div class="sum-card" id="sumCard">
+        <h3>Mehrere Flächen addieren</h3>
+        <p class="formula-note" style="margin:0">Für L-förmige Räume, ganze Wohnungen oder Dachschrägen: Fläche berechnen, Anrechnung wählen, zur Liste hinzufügen.</p>
+        <div class="sum-add">
+          <label>Bezeichnung<input type="text" id="sumName" placeholder="z. B. Wohnzimmer" style="min-width:150px"></label>
+          <label>Anrechnung
+            <select id="sumFactor">
+              <option value="1">100 % (voll)</option>
+              <option value="0.5">50 % (Höhe 1 bis 2 m, unbeheizter Wintergarten)</option>
+              <option value="0.25">25 % (Balkon, Terrasse, Loggia)</option>
+              <option value="0">0 % (Höhe unter 1 m)</option>
+              <option value="-1">abziehen (z. B. Säule, Schornstein)</option>
+            </select></label>
+          <button class="btn btn-primary" id="sumAddBtn" type="button">+ Zur Liste</button>
+        </div>
+        <table class="sum-table" id="sumTable" style="display:none"><thead><tr><th>Fläche</th><th class="n">Gemessen</th><th class="n">Anrechnung</th><th class="n">Zählt</th><th></th></tr></thead><tbody id="sumBody"></tbody></table>
+        <div class="sum-total" id="sumTotal" style="display:none">
+          <div class="result-card"><div class="r-label">Summe</div><div class="r-value" id="sumResult"></div></div>
+          <div class="result-card"><div class="r-label">Mit Verschnitt <input type="number" id="sumWaste" value="10" min="0" max="50" step="1" style="width:70px;padding:2px 4px"> %</div><div class="r-value" id="sumWasteResult"></div></div>
+        </div>
+      </div>
     </div>
 
     <article class="explainer seo-article">
@@ -125,6 +156,7 @@
 
 <h2>Wohnfläche und Raumgröße berechnen</h2>
 <p>Die meisten Räume sind Rechtecke. Miss Länge und Breite am Boden, am besten mit Laser-Entfernungsmesser oder Zollstock.</p>
+<p>Für verwinkelte Räume nutzt du die Liste unter dem Ergebnis: Jede Teilfläche einzeln berechnen und mit „+ Zur Liste“ sammeln. Flächen unter Dachschrägen mit 1 bis 2 m Höhe zählst du dort mit 50 %, Balkone meist mit 25 %. Die Summe zeigt das Tool auf Wunsch gleich mit Verschnitt an.</p>
 <h3>Räume mit Ecken und Nischen</h3>
 <p>Teile den Raum in Rechtecke auf, berechne jedes einzeln und addiere. Beispiel L-förmiges Wohnzimmer: Teil 1 mit 5 m × 4 m = 20 m², Teil 2 mit 2 m × 1,5 m = 3 m². Gesamt 23 m².</p>
 <h3>Wohnfläche nach Wohnflächenverordnung</h3>
@@ -228,6 +260,7 @@ function renderInputs() {
   });
   formulaNote.textContent = config.formula;
   resultRow.style.display = 'none';
+  lastArea = null;
 }
 
 document.querySelectorAll('.shape-btn').forEach(btn => {
@@ -248,19 +281,20 @@ function getValInMeters(id) {
   return val * unitToMeters[unit];
 }
 
+const de = (v, d) => v.toLocaleString('de-DE', { minimumFractionDigits: d, maximumFractionDigits: d });
 function bestUnitFormat(valueM2) {
   // choose a sensible display unit for area
-  if (valueM2 < 0.0001) return (valueM2 * 1e6).toFixed(2) + ' mm²';
-  if (valueM2 < 1) return (valueM2 * 1e4).toFixed(2) + ' cm²';
-  if (valueM2 < 1e6) return valueM2.toFixed(2) + ' m²';
-  return (valueM2 / 1e6).toFixed(4) + ' km²';
+  if (valueM2 < 0.0001) return de(valueM2 * 1e6, 2) + ' mm²';
+  if (valueM2 < 1) return de(valueM2 * 1e4, 2) + ' cm²';
+  if (valueM2 < 1e6) return de(valueM2, 2) + ' m²';
+  return de(valueM2 / 1e6, 4) + ' km²';
 }
 
 function bestUnitLength(valueM) {
-  if (valueM < 0.01) return (valueM * 1000).toFixed(2) + ' mm';
-  if (valueM < 1) return (valueM * 100).toFixed(2) + ' cm';
-  if (valueM < 1000) return valueM.toFixed(2) + ' m';
-  return (valueM / 1000).toFixed(4) + ' km';
+  if (valueM < 0.01) return de(valueM * 1000, 2) + ' mm';
+  if (valueM < 1) return de(valueM * 100, 2) + ' cm';
+  if (valueM < 1000) return de(valueM, 2) + ' m';
+  return de(valueM / 1000, 4) + ' km';
 }
 
 function calculate() {
@@ -268,7 +302,7 @@ function calculate() {
   const vals = {};
   for (const f of config.fields) {
     const v = getValInMeters(f.id);
-    if (v === null || v < 0) { areaResult.textContent = 'Bitte alle Felder ausfüllen.'; resultRow.style.display = 'flex'; perimeterCard.style.display = 'none'; return; }
+    if (v === null || v < 0) { lastArea = null; areaResult.textContent = 'Bitte alle Felder ausfüllen.'; resultRow.style.display = 'flex'; perimeterCard.style.display = 'none'; return; }
     vals[f.id] = v;
   }
 
@@ -284,6 +318,7 @@ function calculate() {
     case 'hexagon': area = (3 * Math.sqrt(3) / 2) * vals.side ** 2; perimeter = 6 * vals.side; break;
   }
 
+  lastArea = area;
   areaResult.textContent = bestUnitFormat(area);
   perimeterCard.style.display = config.hasPerimeter ? 'block' : 'none';
   if (config.hasPerimeter) perimeterResult.textContent = bestUnitLength(perimeter);
@@ -291,6 +326,46 @@ function calculate() {
 }
 
 document.getElementById('calcBtn').addEventListener('click', calculate);
+let lastArea = null;
+const sumItems = [];
+const shapeNames = { square: 'Quadrat', rectangle: 'Rechteck', circle: 'Kreis', triangle: 'Dreieck', trapezoid: 'Trapez', parallelogram: 'Parallelogramm', ellipse: 'Ellipse', hexagon: 'Sechseck' };
+function renderSum() {
+  const body = document.getElementById('sumBody');
+  body.innerHTML = '';
+  let total = 0;
+  sumItems.forEach((it, i) => {
+    const counted = it.area * it.factor;
+    total += counted;
+    const tr = document.createElement('tr');
+    const fl = it.factor < 0 ? 'abziehen' : de(it.factor * 100, 0) + ' %';
+    tr.innerHTML = '<td></td><td class="n">' + de(it.area, 2) + ' m²</td><td class="n">' + fl + '</td><td class="n">' + de(counted, 2) + ' m²</td><td><button type="button" aria-label="Entfernen" data-i="' + i + '">✕</button></td>';
+    tr.firstChild.textContent = it.name;
+    body.appendChild(tr);
+  });
+  const has = sumItems.length > 0;
+  document.getElementById('sumTable').style.display = has ? 'table' : 'none';
+  document.getElementById('sumTotal').style.display = has ? 'flex' : 'none';
+  const w = Math.max(0, parseFloat(document.getElementById('sumWaste').value) || 0);
+  document.getElementById('sumResult').textContent = de(total, 2) + ' m²';
+  document.getElementById('sumWasteResult').textContent = de(total * (1 + w / 100), 2) + ' m²';
+}
+document.getElementById('sumAddBtn').addEventListener('click', () => {
+  if (lastArea === null) calculate();
+  if (lastArea === null) return;
+  const nameIn = document.getElementById('sumName');
+  const name = nameIn.value.trim() || (shapeNames[currentShape] + ' ' + (sumItems.length + 1));
+  sumItems.push({ name, area: lastArea, factor: parseFloat(document.getElementById('sumFactor').value) });
+  nameIn.value = '';
+  renderSum();
+});
+document.getElementById('sumBody').addEventListener('click', e => {
+  const b = e.target.closest('button[data-i]');
+  if (!b) return;
+  sumItems.splice(+b.dataset.i, 1);
+  renderSum();
+});
+document.getElementById('sumWaste').addEventListener('input', renderSum);
+
 renderInputs();
 </script>
 
