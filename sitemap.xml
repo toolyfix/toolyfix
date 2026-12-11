@@ -8,9 +8,15 @@
   </url>
   <url>
     <loc>https://toolyfix.de/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toolyfix.de/blog/zahlen-in-worten-schreiben</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://toolyfix.de/blog/beton-berechnen</loc>
@@ -482,7 +488,7 @@
   </url>
   <url>
     <loc>https://toolyfix.de/tools/zahlen-schreiben</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
