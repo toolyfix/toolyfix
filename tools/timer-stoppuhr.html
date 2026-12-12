@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="Stoppuhr &amp; Timer online: mit Alarm &amp; Runden | Toolyfix">
 <meta name="twitter:description" content="Stoppuhr online mit Rundenzeiten &amp; Timer mit Alarmton ✓ 1, 5, 10 Minuten mit 1 Klick ✓ Vollbild für Sport, Küche &amp; Unterricht ✓ kostenlos.">
 <meta name="twitter:image" content="https://toolyfix.de/assets/og/timer-stoppuhr.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Stoppuhr & Timer online", "url": "https://toolyfix.de/tools/timer-stoppuhr", "description": "Stoppuhr online mit Rundenzeiten & Timer mit Alarmton ✓ 1, 5, 10 Minuten mit 1 Klick ✓ Vollbild für Sport, Küche & Unterricht ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/timer-stoppuhr.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Stoppuhr & Timer online", "item": "https://toolyfix.de/tools/timer-stoppuhr"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Läuft die Stoppuhr weiter, wenn ich den Tab wechsle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Sie rechnet mit der Systemzeit und zeigt beim Zurückkehren die korrekte Zeit."}}, {"@type": "Question", "name": "Warum klingelt der Timer nicht?", "acceptedAnswer": {"@type": "Answer", "text": "Prüfe Lautstärke und Stummschalter. Der Tab muss geöffnet bleiben und das Handy darf nicht gesperrt sein."}}, {"@type": "Question", "name": "Kann ich Rundenzeiten speichern?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Klicke während der Messung auf „Runde“. Die Zeiten erscheinen in einer Liste."}}, {"@type": "Question", "name": "Gibt es einen Vollbildmodus?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, für Timer und Stoppuhr. Ideal für Beamer, Sporthalle und Küche."}}, {"@type": "Question", "name": "Kann ich den Timer pausieren?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Mit „Pause“ hältst du ihn an und setzt ihn später an derselben Stelle fort."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Stoppuhr & Timer online", "url": "https://toolyfix.de/tools/timer-stoppuhr", "description": "Stoppuhr online mit Rundenzeiten & Timer mit Alarmton ✓ 1, 5, 10 Minuten mit 1 Klick ✓ Vollbild für Sport, Küche & Unterricht ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/timer-stoppuhr.jpg", "dateModified": "2026-12-12", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Stoppuhr & Timer online", "item": "https://toolyfix.de/tools/timer-stoppuhr"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Läuft die Stoppuhr weiter, wenn ich den Tab wechsle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Sie rechnet mit der Systemzeit und zeigt beim Zurückkehren die korrekte Zeit."}}, {"@type": "Question", "name": "Warum klingelt der Timer nicht?", "acceptedAnswer": {"@type": "Answer", "text": "Prüfe Lautstärke und Stummschalter. Der Tab muss geöffnet bleiben und das Handy darf nicht gesperrt sein."}}, {"@type": "Question", "name": "Kann ich Rundenzeiten speichern?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Klicke während der Messung auf „Runde“. Die Zeiten erscheinen in einer Liste."}}, {"@type": "Question", "name": "Gibt es einen Vollbildmodus?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, für Timer und Stoppuhr. Ideal für Beamer, Sporthalle und Küche."}}, {"@type": "Question", "name": "Kann ich den Timer pausieren?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Mit „Pause“ hältst du ihn an und setzt ihn später an derselben Stelle fort."}}]}]}</script>
 <!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -126,9 +126,11 @@
 
         <div class="preset-row">
           <button class="preset-btn" data-secs="60">1 Min</button>
+          <button class="preset-btn" data-secs="120">2 Min</button>
           <button class="preset-btn" data-secs="300">5 Min</button>
           <button class="preset-btn" data-secs="600">10 Min</button>
           <button class="preset-btn" data-secs="900">15 Min</button>
+          <button class="preset-btn" data-secs="1500">25 Min</button>
           <button class="preset-btn" data-secs="1800">30 Min</button>
         </div>
 
@@ -182,12 +184,12 @@
 <ol>
 <li><b>Einmal auf die Seite klicken:</b> Browser spielen Töne erst nach einer Interaktion ab. Der Klick auf „Start“ reicht.</li>
 <li><b>Lautstärke und Stummschalter prüfen</b>, auch am Handy-Seitenschalter.</li>
-<li><b>Tab nicht schließen.</b> Ein Tab im Hintergrund funktioniert, ein geschlossener nicht.</li>
+<li><b>Tab nicht schließen.</b> Ein Tab im Hintergrund zählt weiter und zeigt die Restzeit im Tab-Titel. Chrome weckt versteckte Tabs aber teils nur einmal pro Minute, der Alarm kann dann bis zu 1 Minute später kommen. Für sekundengenaue Alarme lass den Tab sichtbar, zum Beispiel in einem eigenen Fenster.</li>
 <li><b>Energiesparen:</b> Gesperrte Handys pausieren Webseiten. Lass den Bildschirm an.</li>
 </ol>
 
 <h2>Wie genau ist die Zeitmessung?</h2>
-<p>Die Stoppuhr rechnet mit der Systemzeit und nicht mit einfachem Hochzählen. Dadurch bleibt sie auch genau, wenn der Tab kurz im Hintergrund war. Die Anzeige wird etwa 30 Mal pro Sekunde aktualisiert. Für offizielle Wettkämpfe gilt aber: Handmessungen haben immer eine Reaktionszeit von etwa 0,1 bis 0,2 Sekunden beim Drücken.</p>
+<p>Stoppuhr und Timer rechnen mit der Systemzeit und nicht mit einfachem Hoch- oder Runterzählen. Dadurch bleibt sie auch genau, wenn der Tab kurz im Hintergrund war. Die Anzeige wird etwa 30 Mal pro Sekunde aktualisiert. Für offizielle Wettkämpfe gilt aber: Handmessungen haben immer eine Reaktionszeit von etwa 0,1 bis 0,2 Sekunden beim Drücken.</p>
 
 <h2>Timer für Lernen und Konzentration</h2>
 <h3>Pomodoro-Technik</h3>
@@ -345,40 +347,71 @@ document.querySelectorAll('.preset-btn').forEach(btn => {
   });
 });
 
+const baseTitle = document.title;
+let timerEnd = 0;
+let alarmLoop = null;
+
+function tickTimer() {
+  // Restzeit aus der Systemzeit berechnen: bleibt korrekt, auch wenn der Browser den Tab drosselt
+  timerRemaining = Math.max(0, Math.ceil((timerEnd - Date.now()) / 1000));
+  updateTimerDisplay();
+  document.title = '⏱ ' + formatHMS(timerRemaining) + ' | Timer';
+  if (timerRemaining <= 0) finishTimer();
+}
+
+function finishTimer() {
+  clearInterval(timerInterval);
+  timerRunning = false;
+  timerStartBtn.style.display = 'inline-flex';
+  timerPauseBtn.style.display = 'none';
+  timerSetRow.style.opacity = '1';
+  document.title = '⏰ Zeit abgelaufen! | Timer';
+  if (navigator.vibrate) { try { navigator.vibrate([400, 200, 400, 200, 400]); } catch (e) {} }
+  let beepCount = 0;
+  clearInterval(alarmLoop);
+  alarmLoop = setInterval(() => {
+    beep();
+    beepCount++;
+    if (beepCount >= 10) clearInterval(alarmLoop);
+  }, 500);
+}
+
+function stopAlarm() {
+  clearInterval(alarmLoop);
+  document.title = baseTitle;
+}
+
 function startTimer() {
+  stopAlarm();
   if (timerRemaining <= 0) timerRemaining = readTimerInputs();
   if (timerRemaining <= 0) return;
+  // Ton schon beim Start freischalten, damit der Alarm später sicher klingelt
+  try { audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); } catch (e) {}
   timerRunning = true;
+  timerEnd = Date.now() + timerRemaining * 1000;
   timerSetRow.style.opacity = '0.5';
   timerStartBtn.style.display = 'none';
   timerPauseBtn.style.display = 'inline-flex';
-  timerInterval = setInterval(() => {
-    timerRemaining--;
-    updateTimerDisplay();
-    if (timerRemaining <= 0) {
-      clearInterval(timerInterval);
-      timerRunning = false;
-      timerStartBtn.style.display = 'inline-flex';
-      timerPauseBtn.style.display = 'none';
-      let beepCount = 0;
-      const alarmLoop = setInterval(() => {
-        beep();
-        beepCount++;
-        if (beepCount >= 5) clearInterval(alarmLoop);
-      }, 500);
-    }
-  }, 1000);
+  clearInterval(timerInterval);
+  timerInterval = setInterval(tickTimer, 250);
+  tickTimer();
 }
 
+document.addEventListener('visibilitychange', () => { if (timerRunning && !document.hidden) tickTimer(); });
+
 function pauseTimer() {
+  if (timerRunning) timerRemaining = Math.max(0, Math.ceil((timerEnd - Date.now()) / 1000));
   clearInterval(timerInterval);
   timerRunning = false;
+  updateTimerDisplay();
+  document.title = baseTitle;
   timerStartBtn.style.display = 'inline-flex';
   timerPauseBtn.style.display = 'none';
 }
 
 function resetTimer() {
   clearInterval(timerInterval);
+  stopAlarm();
   timerRunning = false;
   timerSetRow.style.opacity = '1';
   timerRemaining = readTimerInputs();
