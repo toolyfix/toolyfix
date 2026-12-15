@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="Glücksrad online: Entscheidungsrad drehen | Toolyfix">
 <meta name="twitter:description" content="Kannst dich nicht entscheiden? ✓ Glücksrad mit eigenen Namen oder Optionen ✓ fair für Auslosung, Unterricht &amp; Gewinnspiel ✓ kostenlos drehen.">
 <meta name="twitter:image" content="https://toolyfix.de/assets/og/entscheidungsrad.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Entscheidungsrad", "url": "https://toolyfix.de/tools/entscheidungsrad", "description": "Kannst dich nicht entscheiden? ✓ Glücksrad mit eigenen Namen oder Optionen ✓ fair für Auslosung, Unterricht & Gewinnspiel ✓ kostenlos drehen.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/entscheidungsrad.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Entscheidungsrad", "item": "https://toolyfix.de/tools/entscheidungsrad"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist das Entscheidungsrad kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, vollständig und ohne Anmeldung."}}, {"@type": "Question", "name": "Wie viele Optionen sind möglich?", "acceptedAnswer": {"@type": "Answer", "text": "Bis zu 100. Für eine gute Lesbarkeit sind deutlich weniger sinnvoll."}}, {"@type": "Question", "name": "Wie funktioniert die Gewichtung?", "acceptedAnswer": {"@type": "Answer", "text": "Schreibe hinter eine Option ein Sternchen und eine Zahl, zum Beispiel „Pizza*2“. Das Segment wird entsprechend größer, und die Gewinnchance steigt im gleichen Verhältnis."}}, {"@type": "Question", "name": "Kann ich mit dem Rad Namen auslosen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Trage die Namen untereinander ein und aktiviere bei Bedarf „Gewinner entfernen“, damit jeder Name nur einmal gezogen wird."}}, {"@type": "Question", "name": "Wie unterscheidet sich das Rad vom Münzwurf?", "acceptedAnswer": {"@type": "Answer", "text": "Der Münzwurf kennt zwei Ausgänge, das Rad beliebig viele, dazu Gewichtung und Eliminierung."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Entscheidungsrad", "url": "https://toolyfix.de/tools/entscheidungsrad", "description": "Kannst dich nicht entscheiden? ✓ Glücksrad mit eigenen Namen oder Optionen ✓ fair für Auslosung, Unterricht & Gewinnspiel ✓ kostenlos drehen.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/entscheidungsrad.jpg", "dateModified": "2026-12-15", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Entscheidungsrad", "item": "https://toolyfix.de/tools/entscheidungsrad"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist das Entscheidungsrad kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, vollständig und ohne Anmeldung."}}, {"@type": "Question", "name": "Wie viele Optionen sind möglich?", "acceptedAnswer": {"@type": "Answer", "text": "Bis zu 100. Für eine gute Lesbarkeit sind deutlich weniger sinnvoll."}}, {"@type": "Question", "name": "Wie funktioniert die Gewichtung?", "acceptedAnswer": {"@type": "Answer", "text": "Schreibe hinter eine Option ein Sternchen und eine Zahl, zum Beispiel „Pizza*2“. Das Segment wird entsprechend größer, und die Gewinnchance steigt im gleichen Verhältnis."}}, {"@type": "Question", "name": "Kann ich mit dem Rad Namen auslosen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Trage die Namen untereinander ein und aktiviere bei Bedarf „Gewinner entfernen“, damit jeder Name nur einmal gezogen wird."}}, {"@type": "Question", "name": "Wie unterscheidet sich das Rad vom Münzwurf?", "acceptedAnswer": {"@type": "Answer", "text": "Der Münzwurf kennt zwei Ausgänge, das Rad beliebig viele, dazu Gewichtung und Eliminierung."}}]}]}</script>
 <!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -111,6 +111,7 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 <label for="opt">Eine Option pro Zeile</label>
 <textarea class="opt" id="opt" placeholder="Option eintragen. Mit „*3“ am Ende erhöhst du die Gewinnchance."></textarea>
 <p class="cnt" id="cnt"></p>
+<p class="cnt" id="chn"></p>
 <div class="pre" id="pre"></div>
 <div class="tf-btns"><button class="btn" id="shuf" type="button">Mischen</button><button class="btn" id="clr" type="button">Leeren</button></div>
 </section>
@@ -147,6 +148,8 @@ body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,
 <li><b>Ton:</b> Optional klickt das Rad beim Drehen und spielt am Ende eine kurze Melodie.</li>
 <li><b>Mischen und Vorlagen:</b> Mit einem Klick mischst du die Reihenfolge der Optionen oder lädst Vorlagen wie „Ja / Nein“, „Was essen?“ oder „Wochentage“.</li>
 <li><b>Verlauf:</b> Alle Ergebnisse der Sitzung stehen mit Uhrzeit in einer Liste.</li>
+<li><b>Gewinnchancen sichtbar:</b> Sobald du eine Gewichtung nutzt, zeigt das Tool die echte Chance jeder Option in Prozent.</li>
+<li><b>Liste bleibt gespeichert:</b> Deine Optionen bleiben nur in deinem Browser gespeichert, etwa die Namensliste deiner Klasse. Nichts wird hochgeladen.</li>
 </ul>
 
 <h2>So benutzt du das Entscheidungsrad</h2>
@@ -250,6 +253,7 @@ function opts(){
   return{t:t,w:Math.max(.1,Math.min(100,w)),raw:s};
  });
 }
+function esc(t){return String(t).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
 function lum(h){var r=parseInt(h.slice(1,3),16)/255,g=parseInt(h.slice(3,5),16)/255,b=parseInt(h.slice(5,7),16)/255;return .2126*r+.7152*g+.0722*b}
 function size(){var w=Math.max(220,Math.min(cv.parentNode.clientWidth||320,460)),d=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=w+'px';cv.width=Math.round(w*d);cv.height=Math.round(w*d)}
 function draw(){
@@ -292,31 +296,36 @@ function spin(){
  var dur=+$('spd').value*1000,turns=4+Math.floor(dur/1000);
  var cur=((rot%TAU)+TAU)%TAU,tgt=(((1.5*Math.PI-center)%TAU)+TAU)%TAU,delta=((tgt-cur)+TAU)%TAU+turns*TAU;
  var from=rot,to=rot+delta,t0=performance.now(),last=-1;
- busy=true;$('spin').disabled=true;$('win').innerHTML='<b>…</b><span>Das Rad dreht sich</span>';
+ busy=true;$('spin').disabled=true;lock(true);$('win').innerHTML='<b>…</b><span>Das Rad dreht sich</span>';
  function frame(now){
   var p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3.2);
   rot=from+(to-from)*e;draw();
   var k=idxAt(o,tot);if(k!==last){if(last!==-1)tone(900,.02,.04);last=k}
   if(p<1)requestAnimationFrame(frame);
-  else{rot=((to%TAU)+TAU)%TAU;draw();busy=false;$('spin').disabled=false;done(o[wi])}
+  else{rot=((to%TAU)+TAU)%TAU;draw();busy=false;$('spin').disabled=false;lock(false);done(o[wi])}
  }
  requestAnimationFrame(frame);
 }
 function done(x){
  tone(660,.18,.08);setTimeout(function(){tone(880,.25,.08)},170);
- $('win').innerHTML='<b>'+x.t.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})+'</b><span>Das Rad hat entschieden</span>';
+ $('win').innerHTML='<b>'+esc(x.t)+'</b><span>Das Rad hat entschieden</span>';
  HIST.unshift({t:x.t,time:new Date()});HIST=HIST.slice(0,50);hist();
  if($('elim').checked){setTimeout(function(){
   var lines=$('opt').value.split('\n'),i=lines.findIndex(function(l){return l.trim()===x.raw});
-  if(i>-1){lines.splice(i,1);$('opt').value=lines.join('\n');upd()}
+  if(i>-1){lines.splice(i,1);$('opt').value=lines.join('\n');upd();var rest=opts();if(rest.length===1){$('win').innerHTML='<b>'+esc(rest[0].t)+'</b><span>Als Letzte übrig, die Auslosung ist komplett</span>';HIST.unshift({t:rest[0].t+' (letzte)',time:new Date()});hist()}}
  },1300)}
 }
+function lock(on){$('opt').readOnly=on;['shuf','clr'].forEach(function(i){$(i).disabled=on});[].forEach.call($('pre').querySelectorAll('button'),function(b){b.disabled=on})}
 function hist(){
  var ul=$('hl');ul.innerHTML='';
  HIST.forEach(function(h){var li=document.createElement('li'),a=document.createElement('b'),b=document.createElement('span');a.textContent=h.t;b.textContent=h.time.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',second:'2-digit'});li.appendChild(a);li.appendChild(b);ul.appendChild(li)});
  $('hn').textContent=HIST.length?HIST.length+' Ergebnis'+(HIST.length===1?'':'se')+' in dieser Sitzung.':'Noch keine Ergebnisse.';
 }
-function upd(){var o=opts();$('cnt').textContent=o.length+' Option'+(o.length===1?'':'en')+(o.length>=100?' (Maximum erreicht)':'');draw()}
+function upd(){var o=opts();$('cnt').textContent=o.length+' Option'+(o.length===1?'':'en')+(o.length>=100?' (Maximum erreicht)':'');
+ var tot=o.reduce(function(a,x){return a+x.w},0),wt=o.some(function(x){return x.w!==1});
+ $('chn').textContent=(wt&&o.length>1)?'Gewinnchancen: '+o.slice(0,8).map(function(x){return x.t+' '+(x.w/tot*100).toLocaleString('de-DE',{maximumFractionDigits:1})+' %'}).join(', ')+(o.length>8?' …':''):'';
+ try{localStorage.setItem('tf_rad',$('opt').value)}catch(e){}
+ draw()}
 $('opt').addEventListener('input',upd);
 $('pal').addEventListener('change',draw);
 $('spin').onclick=spin;cv.addEventListener('click',spin);
@@ -326,6 +335,8 @@ $('hc').onclick=function(){HIST=[];hist()};
 [['Ja / Nein','Ja\nNein'],['Was essen?','Pizza\nPasta\nBurger\nSushi\nSalat\nDöner'],['Wochentage','Montag\nDienstag\nMittwoch\nDonnerstag\nFreitag\nSamstag\nSonntag'],['Zahlen 1 bis 10','1\n2\n3\n4\n5\n6\n7\n8\n9\n10'],['Wahrheit / Pflicht','Wahrheit\nPflicht']].forEach(function(p){
  var b=document.createElement('button');b.type='button';b.textContent=p[0];b.onclick=function(){$('opt').value=p[1];upd()};$('pre').appendChild(b)});
 window.addEventListener('resize',function(){if(!busy){size();draw()}});
+var sv=null;try{sv=localStorage.getItem('tf_rad')}catch(e){}
+$('opt').value=(sv!==null&&sv.trim())?sv:'Pizza\nPasta\nBurger\nSushi\nSalat\nDöner';
 size();upd();hist();
 
 </script>
