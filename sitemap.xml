@@ -8,9 +8,15 @@
   </url>
   <url>
     <loc>https://toolyfix.de/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toolyfix.de/blog/buchstabiertafel-din-5009</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://toolyfix.de/blog/gluecksrad-online-drehen</loc>
@@ -218,7 +224,7 @@
   </url>
   <url>
     <loc>https://toolyfix.de/tools/buchstabiertafel</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
