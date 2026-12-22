@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="Wecker online stellen: Alarm im Browser | Toolyfix">
 <meta name="twitter:description" content="Wecker online stellen in Sekunden ✓ mehrere Alarme ✓ Wiederholung an Wochentagen ✓ Schlummerfunktion ✓ ohne App, ohne Anmeldung ✓ kostenlos.">
 <meta name="twitter:image" content="https://toolyfix.de/assets/og/wecker-online.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Wecker online stellen", "url": "https://toolyfix.de/tools/wecker-online", "description": "Wecker online stellen in Sekunden ✓ mehrere Alarme ✓ Wiederholung an Wochentagen ✓ Schlummerfunktion ✓ ohne App, ohne Anmeldung ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/wecker-online.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Wecker online stellen", "item": "https://toolyfix.de/tools/wecker-online"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Klingelt der Wecker, wenn der Tab geschlossen ist?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der Tab muss geöffnet bleiben und das Gerät darf nicht in den Ruhemodus gehen."}}, {"@type": "Question", "name": "Funktioniert der Online-Wecker auf dem Handy?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, solange der Browser im Vordergrund bleibt und das Display an ist. Zum Wecken am Morgen ist die Wecker-App sicherer."}}, {"@type": "Question", "name": "Kann ich mehrere Wecker stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, beliebig viele, auch mit Wiederholung an bestimmten Wochentagen."}}, {"@type": "Question", "name": "Warum höre ich keinen Ton?", "acceptedAnswer": {"@type": "Answer", "text": "Prüfe Lautstärke, Stummschalter und „Nicht stören“. Browser spielen Töne erst nach einem Klick auf der Seite ab."}}, {"@type": "Question", "name": "Werden meine Wecker gespeichert?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, lokal in deinem Browser. Beim nächsten Besuch sind sie wieder da, solange du den Browserspeicher nicht löschst."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Wecker online stellen", "url": "https://toolyfix.de/tools/wecker-online", "description": "Wecker online stellen in Sekunden ✓ mehrere Alarme ✓ Wiederholung an Wochentagen ✓ Schlummerfunktion ✓ ohne App, ohne Anmeldung ✓ kostenlos.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/wecker-online.jpg", "dateModified": "2026-12-22", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Wecker online stellen", "item": "https://toolyfix.de/tools/wecker-online"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Klingelt der Wecker, wenn der Tab geschlossen ist?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der Tab muss geöffnet bleiben und das Gerät darf nicht in den Ruhemodus gehen."}}, {"@type": "Question", "name": "Funktioniert der Online-Wecker auf dem Handy?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, solange der Browser im Vordergrund bleibt und das Display an ist. Zum Wecken am Morgen ist die Wecker-App sicherer."}}, {"@type": "Question", "name": "Kann ich mehrere Wecker stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, beliebig viele, auch mit Wiederholung an bestimmten Wochentagen."}}, {"@type": "Question", "name": "Warum höre ich keinen Ton?", "acceptedAnswer": {"@type": "Answer", "text": "Prüfe Lautstärke, Stummschalter und „Nicht stören“. Browser spielen Töne erst nach einem Klick auf der Seite ab."}}, {"@type": "Question", "name": "Werden meine Wecker gespeichert?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, lokal in deinem Browser. Beim nächsten Besuch sind sie wieder da, solange du den Browserspeicher nicht löschst."}}]}]}</script>
 <!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -97,6 +97,10 @@
     <div class="tool-panel">
       <div class="current-time-display">
         <div id="liveClock">--:--:--</div>
+        <div id="nextAlarm" style="font-size:.95rem;color:var(--ink-soft);margin-top:6px">Kein Wecker aktiv</div>
+      </div>
+      <div id="soundHint" style="display:none;background:#fff6dd;border:1px solid #E9A93B;border-radius:12px;padding:12px 14px;margin-bottom:14px;font-size:.92rem">
+        <b>Ton noch gesperrt:</b> Browser spielen erst Ton ab, wenn du einmal auf die Seite tippst. <button class="btn btn-ghost" id="soundTestBtn" type="button" style="margin-left:6px">Ton freischalten und testen</button>
       </div>
 
       <div class="add-alarm-row">
@@ -124,7 +128,9 @@
       <div class="field-row">
         <button class="btn btn-primary" id="addAlarmBtn">Wecker hinzufügen</button>
         <button class="btn btn-ghost" id="notifyBtn">Benachrichtigungen erlauben</button>
+        <button class="btn btn-ghost" id="testBtn" type="button">Ton testen</button>
       </div>
+      <label style="display:flex;gap:8px;align-items:center;font-size:.9rem;margin:6px 0 10px"><input type="checkbox" id="wakeChk"> <span id="wakeLabel">Bildschirm wach halten, solange die Seite offen ist (empfohlen für Wecker)</span></label>
 
       <div class="volume-row">
         <span style="font-size:0.85rem; color:var(--ink-soft);">Lautstärke</span>
@@ -251,194 +257,171 @@
 </div>
 
 <script>
-const liveClock = document.getElementById('liveClock');
-const alarmList = document.getElementById('alarmList');
-const alarmTimeInput = document.getElementById('alarmTimeInput');
-const alarmLabelInput = document.getElementById('alarmLabelInput');
-const volumeSlider = document.getElementById('volumeSlider');
-const ringingOverlay = document.getElementById('ringingOverlay');
-const ringingTime = document.getElementById('ringingTime');
-const ringingLabel = document.getElementById('ringingLabel');
-
+const $ = id => document.getElementById(id);
+const liveClock = $('liveClock'), alarmList = $('alarmList'), alarmTimeInput = $('alarmTimeInput'), alarmLabelInput = $('alarmLabelInput');
+const volumeSlider = $('volumeSlider'), ringingOverlay = $('ringingOverlay'), ringingTime = $('ringingTime'), ringingLabel = $('ringingLabel');
 const dayNames = { 0: 'So', 1: 'Mo', 2: 'Di', 3: 'Mi', 4: 'Do', 5: 'Fr', 6: 'Sa' };
-let selectedDays = [];
-let alarms = [];
-let ringingAlarmId = null;
-let lastCheckedMinute = '';
-let audioCtx = null;
-let beepInterval = null;
+const BASE_TITLE = document.title;
+let selectedDays = [], alarms = [], ringingAlarmId = null, audioCtx = null, beepInterval = null, titleTimer = null, wakeLock = null;
+// Letzter geprüfter Zeitpunkt: so werden Minuten nachgeholt, die im Hintergrund oder im Ruhemodus übersprungen wurden
+let lastCheck = Date.now();
 
-try {
-  const stored = localStorage.getItem('toolyfix_alarms');
-  if (stored) alarms = JSON.parse(stored);
-} catch (e) {}
+try { const stored = localStorage.getItem('toolyfix_alarms'); if (stored) alarms = JSON.parse(stored) || []; } catch (e) { alarms = []; }
+function saveAlarms() { try { localStorage.setItem('toolyfix_alarms', JSON.stringify(alarms)); } catch (e) {} }
 
-function saveAlarms() {
-  try { localStorage.setItem('toolyfix_alarms', JSON.stringify(alarms)); } catch (e) {}
+// Ton freischalten: Browser erlauben Audio erst nach einer Nutzeraktion
+function unlockAudio() {
+  try {
+    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+  } catch (e) {}
+  updateSoundHint();
 }
+function audioReady() { return audioCtx && audioCtx.state === 'running'; }
+function updateSoundHint() {
+  const need = alarms.some(a => a.enabled) && !audioReady();
+  $('soundHint').style.display = need ? 'block' : 'none';
+}
+['pointerdown', 'keydown', 'touchstart'].forEach(ev => document.addEventListener(ev, unlockAudio, { passive: true }));
 
+function beepOnce(len) {
+  if (!audioCtx) return;
+  const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+  osc.frequency.value = 880;
+  gain.gain.value = volumeSlider.value / 100 * 0.3;
+  osc.connect(gain); gain.connect(audioCtx.destination);
+  osc.start(); osc.stop(audioCtx.currentTime + (len || 0.35));
+}
+function startBeeping() {
+  try { unlockAudio(); beepOnce(); beepInterval = setInterval(beepOnce, 700); } catch (e) {}
+  try { if (navigator.vibrate) navigator.vibrate([400, 200, 400, 200, 400]); } catch (e) {}
+  let on = false;
+  titleTimer = setInterval(() => { on = !on; document.title = on ? '⏰ WECKER! ' + ringingTime.textContent : BASE_TITLE; }, 800);
+}
+function stopBeeping() {
+  if (beepInterval) clearInterval(beepInterval); beepInterval = null;
+  if (titleTimer) clearInterval(titleTimer); titleTimer = null;
+  document.title = BASE_TITLE;
+}
+function pad(n) { return String(n).padStart(2, '0'); }
+function hhmmOf(d) { return pad(d.getHours()) + ':' + pad(d.getMinutes()); }
+
+function dueAlarm(d) {
+  const hm = hhmmOf(d), wd = d.getDay();
+  return alarms.find(a => a.enabled && a.time === hm && (a.days.length === 0 || a.days.includes(wd)));
+}
 function tickClock() {
   const now = new Date();
   liveClock.textContent = now.toLocaleTimeString('de-DE');
-
-  const hhmm = now.toTimeString().slice(0, 5);
-  const minuteKey = now.toISOString().slice(0, 16);
-  if (minuteKey !== lastCheckedMinute) {
-    lastCheckedMinute = minuteKey;
-    checkAlarms(hhmm, now.getDay());
+  // alle Minuten seit der letzten Prüfung durchgehen (maximal 3 Stunden zurück)
+  const startMin = Math.floor(lastCheck / 60000) + 1, endMin = Math.floor(now.getTime() / 60000);
+  if (endMin >= startMin && !ringingAlarmId) {
+    for (let m = Math.max(startMin, endMin - 180); m <= endMin; m++) {
+      const a = dueAlarm(new Date(m * 60000));
+      if (a) { triggerAlarm(a, endMin - m); break; }
+    }
   }
+  lastCheck = now.getTime();
+  updateNext(now);
 }
-
-function checkAlarms(hhmm, weekday) {
-  if (ringingAlarmId) return;
-  alarms.forEach(alarm => {
-    if (!alarm.enabled) return;
-    if (alarm.time !== hhmm) return;
-    if (alarm.days.length > 0 && !alarm.days.includes(weekday)) return;
-    triggerAlarm(alarm);
-  });
-}
-
-function triggerAlarm(alarm) {
+function triggerAlarm(alarm, lateMin) {
   ringingAlarmId = alarm.id;
   ringingTime.textContent = alarm.time;
-  ringingLabel.textContent = alarm.label || 'Wecker';
+  ringingLabel.textContent = (alarm.label || 'Wecker') + (lateMin > 0 ? ' (' + lateMin + ' Min. verspätet, das Gerät war im Ruhemodus oder der Tab im Hintergrund)' : '');
   ringingOverlay.classList.add('active');
   startBeeping();
-
-  if (alarm.days.length === 0) {
-    alarm.enabled = false;
-    saveAlarms();
-    renderAlarms();
-  }
-
-  if (Notification && Notification.permission === 'granted') {
-    new Notification('⏰ ' + (alarm.label || 'Wecker'), { body: 'Es ist ' + alarm.time + ' Uhr.' });
-  }
-}
-
-function startBeeping() {
+  if (alarm.days.length === 0) { alarm.enabled = false; saveAlarms(); renderAlarms(); }
   try {
-    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
-    const beep = () => {
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.frequency.value = 880;
-      gain.gain.value = volumeSlider.value / 100 * 0.3;
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start();
-      osc.stop(audioCtx.currentTime + 0.35);
-    };
-    beep();
-    beepInterval = setInterval(beep, 700);
+    if ('Notification' in window && Notification.permission === 'granted') {
+      new Notification('⏰ ' + (alarm.label || 'Wecker'), { body: 'Es ist ' + alarm.time + ' Uhr.', requireInteraction: true });
+    }
   } catch (e) {}
 }
-
-function stopBeeping() {
-  if (beepInterval) clearInterval(beepInterval);
-  beepInterval = null;
-}
-
-function stopAlarm() {
-  stopBeeping();
-  ringingOverlay.classList.remove('active');
-  ringingAlarmId = null;
-}
-
-document.getElementById('stopBtn').addEventListener('click', stopAlarm);
-document.getElementById('snoozeBtn').addEventListener('click', () => {
+function stopAlarm() { stopBeeping(); ringingOverlay.classList.remove('active'); ringingAlarmId = null; }
+$('stopBtn').addEventListener('click', stopAlarm);
+$('snoozeBtn').addEventListener('click', () => {
   const alarm = alarms.find(a => a.id === ringingAlarmId);
   stopAlarm();
   if (!alarm) return;
-  const snoozeTime = new Date(Date.now() + 5 * 60 * 1000);
-  const hhmm = snoozeTime.toTimeString().slice(0, 5);
-  alarms.push({
-    id: Date.now(), time: hhmm, label: (alarm.label || 'Wecker') + ' (Schlummern)',
-    days: [], enabled: true
-  });
-  saveAlarms();
-  renderAlarms();
+  const base = (alarm.label || 'Wecker').replace(/ \(Schlummern\)$/, '');
+  alarms.push({ id: Date.now(), time: hhmmOf(new Date(Date.now() + 5 * 60000)), label: base + ' (Schlummern)', days: [], enabled: true });
+  saveAlarms(); renderAlarms();
 });
-
+// nächster Wecker und Restzeit anzeigen
+function nextOccurrence(a, now) {
+  const [h, m] = a.time.split(':').map(Number);
+  for (let add = 0; add <= 7; add++) {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + add, h, m, 0, 0);
+    if (d <= now) continue;
+    if (a.days.length === 0 || a.days.includes(d.getDay())) return d;
+  }
+  return null;
+}
+function updateNext(now) {
+  let best = null;
+  alarms.filter(a => a.enabled).forEach(a => { const d = nextOccurrence(a, now); if (d && (!best || d < best)) best = d; });
+  if (!best) { $('nextAlarm').textContent = 'Kein Wecker aktiv'; return; }
+  const mins = Math.ceil((best - now) / 60000), h = Math.floor(mins / 60), m = mins % 60;
+  $('nextAlarm').textContent = 'Nächster Wecker: ' + dayNames[best.getDay()] + ' ' + hhmmOf(best) + ' Uhr, in ' + (h ? h + ' Std. ' : '') + m + ' Min.';
+}
 document.querySelectorAll('.day-toggle').forEach(btn => {
   btn.addEventListener('click', () => {
     const day = parseInt(btn.dataset.day, 10);
     btn.classList.toggle('active');
-    if (selectedDays.includes(day)) {
-      selectedDays = selectedDays.filter(d => d !== day);
-    } else {
-      selectedDays.push(day);
-    }
+    selectedDays = selectedDays.includes(day) ? selectedDays.filter(d => d !== day) : selectedDays.concat(day);
   });
 });
-
-document.getElementById('addAlarmBtn').addEventListener('click', () => {
+$('addAlarmBtn').addEventListener('click', () => {
   const time = alarmTimeInput.value;
   if (!time) return;
-  alarms.push({
-    id: Date.now(),
-    time,
-    label: alarmLabelInput.value.trim(),
-    days: [...selectedDays],
-    enabled: true
-  });
-  saveAlarms();
-  renderAlarms();
+  alarms.push({ id: Date.now(), time, label: alarmLabelInput.value.trim().slice(0, 60), days: [...selectedDays], enabled: true });
+  saveAlarms(); renderAlarms();
   alarmLabelInput.value = '';
-
-  // unlock audio context on user interaction
-  try { audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {}
+  unlockAudio();
 });
-
-document.getElementById('notifyBtn').addEventListener('click', () => {
-  if ('Notification' in window) Notification.requestPermission();
-});
+$('notifyBtn').addEventListener('click', () => { if ('Notification' in window) Notification.requestPermission(); });
+$('testBtn').addEventListener('click', () => { unlockAudio(); beepOnce(0.5); });
+$('soundTestBtn').addEventListener('click', () => { unlockAudio(); beepOnce(0.5); });
+// Bildschirm wach halten (Screen Wake Lock API)
+async function setWake(on) {
+  try {
+    if (on) { wakeLock = await navigator.wakeLock.request('screen'); wakeLock.addEventListener('release', () => { wakeLock = null; }); }
+    else if (wakeLock) { await wakeLock.release(); wakeLock = null; }
+  } catch (e) { $('wakeChk').checked = false; }
+}
+if (!('wakeLock' in navigator)) { $('wakeChk').disabled = true; $('wakeLabel').textContent = 'Bildschirm wach halten: in diesem Browser nicht verfügbar. Stell den Ruhezustand in den Geräteeinstellungen ab.'; }
+$('wakeChk').addEventListener('change', e => setWake(e.target.checked));
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { if ($('wakeChk').checked && !wakeLock) setWake(true); tickClock(); } });
 
 function renderAlarms() {
+  alarmList.textContent = '';
   if (alarms.length === 0) {
-    alarmList.innerHTML = '<p style="font-size:0.9rem; color:var(--ink-soft);">Noch keine Wecker eingestellt.</p>';
-    return;
+    const p = document.createElement('p'); p.style.cssText = 'font-size:0.9rem;color:var(--ink-soft)'; p.textContent = 'Noch keine Wecker eingestellt.';
+    alarmList.appendChild(p); updateSoundHint(); updateNext(new Date()); return;
   }
   alarms.sort((a, b) => a.time.localeCompare(b.time));
-  alarmList.innerHTML = '';
   alarms.forEach(alarm => {
     const card = document.createElement('div');
     card.className = 'alarm-card' + (alarm.enabled ? '' : ' disabled');
-    const daysText = alarm.days.length > 0
-      ? alarm.days.slice().sort().map(d => dayNames[d]).join(', ')
-      : 'Einmalig';
-    card.innerHTML = `
-      <div class="alarm-main">
-        <span class="alarm-time">${alarm.time}</span>
-        <span class="alarm-meta">${alarm.label ? alarm.label + ' — ' : ''}${daysText}</span>
-      </div>
-      <div class="alarm-actions">
-        <label class="toggle-switch">
-          <input type="checkbox" ${alarm.enabled ? 'checked' : ''} data-id="${alarm.id}" class="alarm-toggle">
-          <span class="toggle-slider"></span>
-        </label>
-        <button class="delete-btn" data-id="${alarm.id}">✕</button>
-      </div>
-    `;
+    const daysText = alarm.days.length > 0 ? alarm.days.slice().sort((x, y) => ((x + 6) % 7) - ((y + 6) % 7)).map(d => dayNames[d]).join(', ') : 'Einmalig';
+    const main = document.createElement('div'); main.className = 'alarm-main';
+    const t = document.createElement('span'); t.className = 'alarm-time'; t.textContent = alarm.time;
+    const meta = document.createElement('span'); meta.className = 'alarm-meta'; meta.textContent = (alarm.label ? alarm.label + ', ' : '') + daysText;
+    main.append(t, meta);
+    const actions = document.createElement('div'); actions.className = 'alarm-actions';
+    const lab = document.createElement('label'); lab.className = 'toggle-switch';
+    const chk = document.createElement('input'); chk.type = 'checkbox'; chk.className = 'alarm-toggle'; chk.checked = !!alarm.enabled; chk.setAttribute('aria-label', 'Wecker ' + alarm.time + ' an oder aus');
+    chk.addEventListener('change', () => { alarm.enabled = chk.checked; saveAlarms(); renderAlarms(); });
+    const sl = document.createElement('span'); sl.className = 'toggle-slider';
+    lab.append(chk, sl);
+    const del = document.createElement('button'); del.className = 'delete-btn'; del.type = 'button'; del.textContent = '✕'; del.setAttribute('aria-label', 'Wecker ' + alarm.time + ' löschen');
+    del.addEventListener('click', () => { alarms = alarms.filter(a => a.id !== alarm.id); saveAlarms(); renderAlarms(); });
+    actions.append(lab, del);
+    card.append(main, actions);
     alarmList.appendChild(card);
   });
-
-  document.querySelectorAll('.alarm-toggle').forEach(el => {
-    el.addEventListener('change', () => {
-      const alarm = alarms.find(a => a.id == el.dataset.id);
-      if (alarm) { alarm.enabled = el.checked; saveAlarms(); renderAlarms(); }
-    });
-  });
-  document.querySelectorAll('.delete-btn').forEach(el => {
-    el.addEventListener('click', () => {
-      alarms = alarms.filter(a => a.id != el.dataset.id);
-      saveAlarms();
-      renderAlarms();
-    });
-  });
+  updateSoundHint(); updateNext(new Date());
 }
-
 setInterval(tickClock, 1000);
 tickClock();
 renderAlarms();
