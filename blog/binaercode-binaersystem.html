@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- tf:seo -->
+<title>Binärcode lesen in 5 Minuten: Binärsystem, Tabelle, Alphabet</title>
+<meta name="description" content="Nur 0 und 1 und trotzdem keinen Plan? Mit 1 Stellenwert-Tabelle liest du jeden Binärcode, rechnest Dezimal in Binär um und übersetzt ganze Wörter.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://toolyfix.de/blog/binaercode-binaersystem">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Toolyfix">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Binärcode lesen in 5 Minuten: Binärsystem, Tabelle, Alphabet">
+<meta property="og:description" content="Nur 0 und 1 und trotzdem keinen Plan? Mit 1 Stellenwert-Tabelle liest du jeden Binärcode, rechnest Dezimal in Binär um und übersetzt ganze Wörter.">
+<meta property="og:url" content="https://toolyfix.de/blog/binaercode-binaersystem">
+<meta property="og:image" content="https://toolyfix.de/assets/blog/binaercode-hero.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Binärcode lesen in 5 Minuten: Binärsystem, Tabelle, Alphabet">
+<meta name="twitter:description" content="Nur 0 und 1 und trotzdem keinen Plan? Mit 1 Stellenwert-Tabelle liest du jeden Binärcode, rechnest Dezimal in Binär um und übersetzt ganze Wörter.">
+<meta name="twitter:image" content="https://toolyfix.de/assets/blog/binaercode-hero.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Binärcode verstehen: Binärsystem einfach erklärt, mit Tabelle und Rechenweg", "description": "Nur 0 und 1 und trotzdem keinen Plan? Mit 1 Stellenwert-Tabelle liest du jeden Binärcode, rechnest Dezimal in Binär um und übersetzt ganze Wörter.", "inLanguage": "de", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "image": "https://toolyfix.de/assets/blog/binaercode-hero.webp", "author": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/ueber-uns"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": {"@type": "ImageObject", "url": "https://toolyfix.de/icon-512.png"}}, "mainEntityOfPage": "https://toolyfix.de/blog/binaercode-binaersystem", "about": {"@type": "Thing", "name": "Binärcode"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://toolyfix.de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Binärcode", "item": "https://toolyfix.de/blog/binaercode-binaersystem"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was heißt „Ich liebe dich“ in Binärcode?", "acceptedAnswer": {"@type": "Answer", "text": "„Ich liebe dich“ lautet in Binärcode: 01001001 01100011 01101000 00100000 01101100 01101001 01100101 01100010 01100101 00100000 01100100 01101001 01100011 01101000 . Das sind 14 Zeichen inklusive Leerzeichen, also 14 Byte. Beliebt ist der Code für Armbänder, Gravuren und Karten."}}, {"@type": "Question", "name": "Wer hat das Binärsystem erfunden?", "acceptedAnswer": {"@type": "Answer", "text": "Als Erfinder gilt meist Gottfried Wilhelm Leibniz, der es ab 1679 ausarbeitete und 1703 veröffentlichte. Ähnliche Ideen gab es aber schon früher, etwa bei Thomas Harriot. Einen guten Überblick liefert Wikipedia zum Dualsystem ."}}, {"@type": "Question", "name": "Wie zählt man mit den Fingern binär?", "acceptedAnswer": {"@type": "Answer", "text": "Jeder Finger steht für eine Stelle: Daumen 1, Zeigefinger 2, Mittelfinger 4, Ringfinger 8, kleiner Finger 16. Ausgestreckt heißt 1, eingeklappt heißt 0. Mit 1 Hand kommst du so bis 31, mit 2 Händen sogar bis 1.023."}}, {"@type": "Question", "name": "Wie schreibt man negative Zahlen binär?", "acceptedAnswer": {"@type": "Answer", "text": "Computer nutzen dafür meist das Zweierkomplement mit fester Bitbreite. Du schreibst die positive Zahl, drehst alle Bits um und addierst 1. Aus 5 ( 00000101 ) wird so −5 als 11111011 in 8 Bit."}}, {"@type": "Question", "name": "Warum ergibt 0,1 plus 0,2 im Computer nicht genau 0,3?", "acceptedAnswer": {"@type": "Answer", "text": "Weil sich 0,1 im Binärsystem nicht exakt darstellen lässt, ähnlich wie 1/3 im Dezimalsystem. Der Computer rundet, und in vielen Programmiersprachen erscheint 0,30000000000000004. Für Geldbeträge rechnen Programme deshalb oft in Cent statt in Euro."}}]}]}</script>
+<!-- /tf:seo -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+:root{--bg:#F7F7F4;--ink:#1A1A1A;--blue:#1D3557;--amber:#E9A93B;--line:#dcdcd2;--mut:#5b6470}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.7}
+.tf-wrap{max-width:820px;margin:0 auto;padding:22px 16px 56px}
+.crumbs{font-size:.85rem;color:var(--mut);margin:0 0 10px}
+.crumbs a,.meta a{color:var(--blue)}
+.tf-wrap h1{font-size:clamp(1.6rem,4.6vw,2.4rem);line-height:1.15;margin:.2em 0 .4em;color:var(--blue)}
+.meta{font-size:.88rem;color:var(--mut);margin:0 0 16px}
+.lead{font-size:1.1rem;max-width:70ch}
+.tf-related{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 22px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:.92rem}
+.tf-related b{color:var(--blue);margin-right:4px}
+.tf-related a{color:var(--blue);background:#eef1f6;border-radius:999px;padding:4px 12px;text-decoration:none;font-weight:500}
+.tf-related a:hover,.tf-related a:focus-visible{background:var(--blue);color:#fff;outline:none}
+article h2{color:var(--blue);font-size:1.45rem;line-height:1.25;margin:2em 0 .5em}
+article h3{font-size:1.12rem;margin:1.5em 0 .3em}
+article p,article li{max-width:72ch}
+article a{color:var(--blue)}
+figure{margin:18px 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+figcaption{font-size:.84rem;color:var(--mut);margin-top:6px}
+blockquote{margin:18px 0;padding:10px 16px;border-left:4px solid var(--amber);background:#fff;border-radius:0 8px 8px 0}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#eef1f6}
+code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:.9em;word-break:break-word}
+.hint{background:#fff6dd;border:1px solid #f0d58a;border-radius:8px;padding:10px 14px;font-size:.92rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+.tf-key{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:14px 18px;margin:18px 0}
+.tf-key b{color:var(--blue)}
+.tf-key ul{margin:8px 0 0;padding-left:20px}
+.tf-more-line{margin-top:22px;font-size:.95rem}
+blockquote small{color:var(--mut)}
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="logo-link"><img src="/assets/images/logo-full.png" alt="Toolyfix"></a>
+    <form class="tf-search" role="search" action="/" autocomplete="off"><label for="tfq" class="visually-hidden">Tools durchsuchen</label><input id="tfq" type="search" name="q" placeholder="Tool suchen, z. B. Rechner, Bild, Wörter …" enterkeyhint="go"></form>
+  </div>
+</header>
+<main>
+<div class="tf-wrap">
+<nav class="crumbs" aria-label="Brotkrumen"><a href="/">Start</a> / <a href="/blog/">Blog</a> / Binärcode</nav>
+<h1>Binärcode verstehen: Binärsystem einfach erklärt, mit Tabelle und Rechenweg</h1>
+<p class="meta">Von Toolyfix, <a href="/ueber-uns">über uns</a>. Veröffentlicht am 28.12.2026. Lesezeit: 11 Minuten.</p>
+<p class="lead">Binärcode ist ein Zahlensystem mit nur 2 Ziffern, nämlich 0 und 1. Jede Stelle ist doppelt so viel wert wie die rechts daneben: 1, 2, 4, 8, 16 und so weiter. Deshalb bedeutet <code>1010</code> einfach 8 plus 2, also 10. Ein Buchstabe besteht aus 8 solcher Stellen, das A ist zum Beispiel <code>01000001</code>.</p>
+<p>Vielleicht sitzt du gerade an einer Informatik-Hausaufgabe und der Lehrer will den Rechenweg sehen. Oder dir ist eine lange Reihe aus Nullen und Einsen begegnet. Vielleicht im Escape Room, auf einem T-Shirt oder in einem Rätsel. In beiden Fällen brauchst du dasselbe: 1 Trick, mit dem du jede Binärzahl in Sekunden liest.</p>
+<p>Ich habe für diesen Ratgeber den Binär Übersetzer von Toolyfix mit Texten, Umlauten, Emojis und riesigen Zahlen getestet. Dabei fiel mir auf, dass der versprochene Rechenweg fehlte. Jetzt zeigt das Tool jeden Schritt an, dazu Hexadezimal und Oktal.</p>
+<figure><img src="/assets/blog/binaercode-hero.webp" width="1200" height="630" alt="Binärcode verstehen: Stellenwerttabelle mit 128 bis 1, Binärzahl 01000001 für den Buchstaben A und Umrechnung in Dezimal, mit Toolyfix Logo"></figure>
+<div class="tf-key"><b>Das Wichtigste in 30 Sekunden</b>
+<ul>
+<li>Basis 2: Jede Stelle verdoppelt ihren Wert von rechts nach links.</li>
+<li>Binär in Dezimal: Addiere die Werte aller Stellen, an denen eine 1 steht.</li>
+<li>Dezimal in Binär: Teile immer wieder durch 2 und lies die Reste von unten nach oben.</li>
+<li>8 Bit sind 1 Byte und ergeben 256 mögliche Werte, von 0 bis 255.</li>
+<li>Großbuchstaben beginnen im Binärcode mit <code>010</code>, Kleinbuchstaben mit <code>011</code>.</li>
+</ul></div>
+<nav class="tf-related" aria-label="Passende Tools"><b>Passende Tools:</b><a href="/tools/binaer-uebersetzer">Binär Übersetzer</a><a href="/tools/farbwaehler">Farbwähler mit HEX</a><a href="/tools/base64-kodieren-dekodieren">Base64 Kodieren</a></nav>
+
+<article>
+<h2>Binärsystem einfach erklärt: So funktionieren 0 und 1</h2>
+<p>Das Binärsystem funktioniert wie unser Dezimalsystem, nur mit der Basis 2 statt 10. Bei Dezimalzahlen steht jede Stelle für Einer, Zehner und Hunderter. Im Binärsystem stehen die Stellen für 1, 2, 4, 8, 16, 32, 64 und 128.</p>
+<p>Eine 1 heißt „diese Stelle zählt“, eine 0 heißt „zählt nicht“. Mehr Regeln gibt es nicht. Schreib dir die Stellenwerte einmal auf, dann liest du jede Binärzahl ab:</p>
+<div class="tw"><table>
+<tr><th>Stellenwert</th><th>128</th><th>64</th><th>32</th><th>16</th><th>8</th><th>4</th><th>2</th><th>1</th></tr>
+<tr><td><b>Binär 13</b></td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td><b>Binär 42</b></td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td><b>Binär 255</b></td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+</table></div>
+<p>Bei der 13 stehen Einsen unter 8, 4 und 1. Zusammen ergibt das 13. Genau so erklärt es auch <a href="https://studyflix.de/mathematik-schueler/binaersystem-5007" target="_blank" rel="noopener">Studyflix</a> mit einer rechtsbündigen Stellenwerttabelle.</p>
+<figure><img src="/assets/blog/binaersystem-stellenwerttabelle.webp" width="1200" height="675" alt="Binärsystem Stellenwerttabelle von 128 bis 1 mit den Beispielen 13, 42 und 255 als Binärzahl, mit Toolyfix Logo" loading="lazy"><figcaption>Die Stellenwerttabelle ist der wichtigste Trick im ganzen Binärsystem.</figcaption></figure>
+<p>Warum rechnen Computer überhaupt so? Ein Transistor kennt nur 2 sichere Zustände: Strom fließt oder fließt nicht. Diese 2 Zustände lassen sich kaum verwechseln, auch nicht bei Milliarden Schaltvorgängen pro Sekunde.</p>
+<p>Zum Üben hilft eine kleine Tabelle der ersten Zahlen. Achte auf das Muster: Ganz rechts wechseln 0 und 1 ständig, weiter links immer langsamer.</p>
+<div class="tw"><table>
+<tr><th>Dezimal</th><th>Binär</th><th>Dezimal</th><th>Binär</th><th>Dezimal</th><th>Binär</th></tr>
+<tr><td>0</td><td><code>0</code></td><td>6</td><td><code>110</code></td><td>12</td><td><code>1100</code></td></tr>
+<tr><td>1</td><td><code>1</code></td><td>7</td><td><code>111</code></td><td>13</td><td><code>1101</code></td></tr>
+<tr><td>2</td><td><code>10</code></td><td>8</td><td><code>1000</code></td><td>14</td><td><code>1110</code></td></tr>
+<tr><td>3</td><td><code>11</code></td><td>9</td><td><code>1001</code></td><td>15</td><td><code>1111</code></td></tr>
+<tr><td>4</td><td><code>100</code></td><td>10</td><td><code>1010</code></td><td>16</td><td><code>10000</code></td></tr>
+<tr><td>5</td><td><code>101</code></td><td>11</td><td><code>1011</code></td><td>32</td><td><code>100000</code></td></tr>
+</table></div>
+<figure><img src="/assets/blog/binaerzahlen-tabelle-0-bis-16.webp" width="1200" height="675" alt="Binärzahlen Tabelle von 0 bis 16 mit Dezimalzahl und passender Binärzahl zum Lernen und Ausdrucken, mit Toolyfix Logo" loading="lazy"><figcaption>Binärzahlen von 0 bis 16 auf einen Blick.</figcaption></figure>
+
+<h3>Bit, Byte und Kilobyte: Was steckt dahinter?</h3>
+<p>Ein Bit ist eine einzelne Stelle, also 0 oder 1. Fasst man 8 Bit zusammen, entsteht 1 Byte. Ein Byte speichert 256 verschiedene Werte, von <code>00000000</code> bis <code>11111111</code>.</p>
+<p>Mit jedem zusätzlichen Bit verdoppeln sich die Möglichkeiten. 16 Bit schaffen schon 65.536 Werte, 32 Bit über 4 Milliarden. Deshalb gibt es bei IPv4 auch nur rund 4,3 Milliarden Adressen.</p>
+<div class="tw"><table>
+<tr><th>Einheit</th><th>Größe</th><th>Typisches Beispiel</th></tr>
+<tr><td>1 Bit</td><td>0 oder 1</td><td>Licht an oder aus</td></tr>
+<tr><td>1 Byte</td><td>8 Bit</td><td>1 Buchstabe wie A</td></tr>
+<tr><td>1 Kilobyte (kB)</td><td>1.000 Byte</td><td>Eine kurze Textdatei</td></tr>
+<tr><td>1 Kibibyte (KiB)</td><td>1.024 Byte</td><td>Windows zeigt oft diese Rechnung</td></tr>
+<tr><td>1 Megabyte (MB)</td><td>1.000.000 Byte</td><td>Ein Foto vom Handy, grob 2 bis 5 MB</td></tr>
+</table></div>
+<p>Darum wirkt eine neue Festplatte am PC kleiner als auf der Packung. Der Hersteller rechnet mit 1.000, Windows mit 1.024. Beides stimmt, die Einheiten sind nur verschieden.</p>
+<figure><img src="/assets/blog/bit-byte-kilobyte-erklaert.webp" width="1200" height="675" alt="Bit und Byte erklärt: 1 Bit ist 0 oder 1, 8 Bit sind 1 Byte mit 256 Werten, Kilobyte gegen Kibibyte im Vergleich, mit Toolyfix Logo" loading="lazy"><figcaption>Aus 8 Bit wird 1 Byte, und 1 Byte reicht für 1 Buchstaben.</figcaption></figure>
+
+<h2>Dezimal in Binär umrechnen: 2 Methoden mit Rechenweg</h2>
+<p>Am sichersten rechnest du eine Dezimalzahl mit der Division durch 2 in Binär um. Du teilst immer wieder durch 2 und schreibst den Rest auf. Am Ende liest du die Reste von unten nach oben. Hier der Rechenweg für 42:</p>
+<div class="tw"><table>
+<tr><th>Rechnung</th><th>Ergebnis</th><th>Rest</th></tr>
+<tr><td>42 : 2</td><td>21</td><td><b>0</b></td></tr>
+<tr><td>21 : 2</td><td>10</td><td><b>1</b></td></tr>
+<tr><td>10 : 2</td><td>5</td><td><b>0</b></td></tr>
+<tr><td>5 : 2</td><td>2</td><td><b>1</b></td></tr>
+<tr><td>2 : 2</td><td>1</td><td><b>0</b></td></tr>
+<tr><td>1 : 2</td><td>0</td><td><b>1</b></td></tr>
+</table></div>
+<p>Von unten nach oben gelesen ergibt das <code>101010</code>. Fertig ist die Binärzahl für 42. Diese Methode heißt Divisionsverfahren oder Division mit Rest.</p>
+<figure><img src="/assets/blog/dezimal-in-binaer-division-mit-rest.webp" width="1200" height="675" alt="Dezimal in Binär umrechnen mit Division mit Rest: 42 wird Schritt für Schritt durch 2 geteilt, Reste von unten nach oben ergeben 101010, mit Toolyfix Logo" loading="lazy"><figcaption>Reste von unten nach oben lesen, nicht von oben nach unten.</figcaption></figure>
+<p>Die 2. Methode geht über die Stellenwerte und klappt super im Kopf. Du suchst die größte Zweierpotenz, die noch in deine Zahl passt, und ziehst sie ab. Bei 42 passt die 32, es bleiben 10. Darin passt die 8, es bleiben 2. Die 2 passt genau.</p>
+<ol>
+<li>Größte passende Zweierpotenz suchen und eine 1 an diese Stelle schreiben.</li>
+<li>Den Wert abziehen und mit dem Rest weitermachen.</li>
+<li>Alle Stellen, die du nicht gebraucht hast, bekommen eine 0.</li>
+<li>Bei 42 ergibt das 32, 8 und 2, also wieder <code>101010</code>.</li>
+</ol>
+<p>Ich nutze die Stellenwert-Methode für kleine Zahlen bis 255. Für alles darüber nehme ich die Division, weil man sich dabei seltener verzählt. Wer sichergehen will, prüft das Ergebnis im <a href="/tools/binaer-uebersetzer">Binär Übersetzer</a>. Der zeigt dir jetzt den kompletten Rechenweg an.</p>
+<figure><img src="/assets/blog/binaer-uebersetzer-rechenweg.webp" width="1200" height="675" alt="Screenshot Binär Übersetzer: Dezimalzahl 42 wird in Binär umgerechnet, mit Rechenweg Division durch 2, Ergebnis 101010, Hexadezimal 2A und Oktal 52, mit Toolyfix Logo" loading="lazy"><figcaption>Der Rechner zeigt jeden Schritt, praktisch zum Kontrollieren der Hausaufgabe.</figcaption></figure>
+
+<h3>Binär in Dezimal umrechnen: Potenzen addieren</h3>
+<p>Für die Rückrichtung addierst du die Stellenwerte aller Einsen. Fang dabei rechts mit der 1 an und verdopple nach links. Bei <code>101010</code> stehen Einsen auf 32, 8 und 2. Das ergibt 42.</p>
+<ul>
+<li>Aus <code>1101</code> wird 8 + 4 + 1 = 13.</li>
+<li>Bei <code>11111111</code> zählen alle 8 Stellen, zusammen 255.</li>
+<li>Eine einzelne 1 ganz vorne, also <code>10000000</code>, bedeutet 128.</li>
+<li>Unser Jahr 2026 lautet <code>11111101010</code>.</li>
+</ul>
+<p>Ein schneller Check für Zahlen aus lauter Einsen: Nimm den nächsten Stellenwert und zieh 1 ab. 8 Einsen sind also 256 minus 1, das macht 255. Damit sparst du dir in der Klassenarbeit wertvolle Zeit.</p>
+<p>Zum Üben habe ich dir 5 Aufgaben zusammengestellt. Deck die Lösung ab und rechne zuerst selbst.</p>
+<div class="tw"><table>
+<tr><th>Aufgabe</th><th>Lösung</th></tr>
+<tr><td>19 in Binär</td><td><code>10011</code>, also 16 + 2 + 1</td></tr>
+<tr><td>100 in Binär</td><td><code>1100100</code>, also 64 + 32 + 4</td></tr>
+<tr><td><code>10110</code> in Dezimal</td><td>22, also 16 + 4 + 2</td></tr>
+<tr><td><code>111000</code> in Dezimal</td><td>56, also 32 + 16 + 8</td></tr>
+<tr><td>Wie viele Bit braucht die Zahl 1.000?</td><td>10 Bit, denn 2 hoch 10 ergibt 1.024</td></tr>
+</table></div>
+<p>Typische Fehler in der Klassenarbeit sind fast immer dieselben. Viele lesen die Reste von oben nach unten und erhalten die Zahl rückwärts. Andere vergessen Nullen in der Mitte, etwa bei <code>1001</code>. Hilfreich ist eine kurze Probe: Rechne dein Ergebnis zurück in Dezimal. Stimmt die Zahl wieder, passt alles.</p>
+<figure><img src="/assets/blog/binaer-in-dezimal-umrechnen.webp" width="1200" height="675" alt="Binär in Dezimal umrechnen: Binärzahl 101010 mit Zweierpotenzen 32, 8 und 2 addiert ergibt 42, mit Toolyfix Logo" loading="lazy"><figcaption>Nur die Stellen mit einer 1 zählen.</figcaption></figure>
+
+<h2>Binärcode übersetzen: Text, Buchstaben und Alphabet</h2>
+<p>Beim Übersetzen bekommt jeder Buchstabe eine feste Nummer, und diese Nummer schreibst du binär. Das A hat die Nummer 65, also <code>01000001</code>. Beim kleinen a ist es die 97, also <code>01100001</code>. Diese Zuordnung heißt ASCII und stammt aus dem Jahr 1963.</p>
+<p>Mein liebster Merktrick: Groß- und Kleinbuchstaben unterscheiden sich nur in 1 einzigen Bit. Großbuchstaben starten mit <code>010</code>, Kleinbuchstaben mit <code>011</code>. Die letzten 5 Stellen verraten die Position im Alphabet. <code>00001</code> ist A, <code>00010</code> ist B, <code>11010</code> ist Z.</p>
+<div class="tw"><table>
+<tr><th>Buchstabe</th><th>Binär</th><th>Buchstabe</th><th>Binär</th><th>Buchstabe</th><th>Binär</th></tr>
+<tr><td><b>A</b></td><td><code>01000001</code></td><td><b>J</b></td><td><code>01001010</code></td><td><b>S</b></td><td><code>01010011</code></td></tr>
+<tr><td><b>B</b></td><td><code>01000010</code></td><td><b>K</b></td><td><code>01001011</code></td><td><b>T</b></td><td><code>01010100</code></td></tr>
+<tr><td><b>C</b></td><td><code>01000011</code></td><td><b>L</b></td><td><code>01001100</code></td><td><b>U</b></td><td><code>01010101</code></td></tr>
+<tr><td><b>D</b></td><td><code>01000100</code></td><td><b>M</b></td><td><code>01001101</code></td><td><b>V</b></td><td><code>01010110</code></td></tr>
+<tr><td><b>E</b></td><td><code>01000101</code></td><td><b>N</b></td><td><code>01001110</code></td><td><b>W</b></td><td><code>01010111</code></td></tr>
+<tr><td><b>F</b></td><td><code>01000110</code></td><td><b>O</b></td><td><code>01001111</code></td><td><b>X</b></td><td><code>01011000</code></td></tr>
+<tr><td><b>G</b></td><td><code>01000111</code></td><td><b>P</b></td><td><code>01010000</code></td><td><b>Y</b></td><td><code>01011001</code></td></tr>
+<tr><td><b>H</b></td><td><code>01001000</code></td><td><b>Q</b></td><td><code>01010001</code></td><td><b>Z</b></td><td><code>01011010</code></td></tr>
+<tr><td><b>I</b></td><td><code>01001001</code></td><td><b>R</b></td><td><code>01010010</code></td><td><b>Leerzeichen</b></td><td><code>00100000</code></td></tr>
+</table></div>
+<figure><img src="/assets/blog/binaercode-alphabet-tabelle.webp" width="1200" height="675" alt="Binärcode Alphabet Tabelle: Buchstaben A bis Z als 8 Bit Binärcode nach ASCII mit Merktrick für Groß- und Kleinbuchstaben, mit Toolyfix Logo" loading="lazy"><figcaption>Das komplette Alphabet in Binärcode, ideal zum Ausdrucken.</figcaption></figure>
+<p>Ziffern folgen übrigens demselben Prinzip. Die Ziffer 0 als Zeichen ist <code>00110000</code>, die 9 ist <code>00111001</code>. An den letzten 4 Bit erkennst du also direkt die Ziffer. Achtung: Die Zahl 9 und das Zeichen „9“ sind im Computer 2 verschiedene Dinge.</p>
+
+<h3>Warum hat ein Umlaut 16 Stellen?</h3>
+<p>Weil Umlaute in UTF-8 aus 2 Byte bestehen, also aus 16 Bit. Das ä wird zu <code>11000011 10100100</code>, das ß zu <code>11000011 10011111</code>. ASCII kannte nur 128 Zeichen, deutsche Sonderzeichen waren schlicht nicht dabei.</p>
+<div class="tw"><table>
+<tr><th>Zeichen</th><th>Byte in UTF-8</th><th>Binärcode</th></tr>
+<tr><td>A</td><td>1</td><td><code>01000001</code></td></tr>
+<tr><td>ä</td><td>2</td><td><code>11000011 10100100</code></td></tr>
+<tr><td>€</td><td>3</td><td><code>11100010 10000010 10101100</code></td></tr>
+<tr><td>😀</td><td>4</td><td><code>11110000 10011111 10011000 10000000</code></td></tr>
+</table></div>
+<p>UTF-8 hat sich weltweit durchgesetzt, weil es alte ASCII-Texte unverändert lässt. Wenn du im Übersetzer also „Größe“ eintippst, bekommst du 7 statt 5 Byte. Das ist kein Fehler, sondern genau so gewollt.</p>
+<figure><img src="/assets/blog/binaercode-umlaute-utf8.webp" width="1200" height="675" alt="Binärcode Umlaute in UTF-8: A braucht 1 Byte, ä 2 Byte, Euro-Zeichen 3 Byte und ein Emoji 4 Byte, mit Toolyfix Logo" loading="lazy"><figcaption>Je exotischer das Zeichen, desto mehr Byte braucht es.</figcaption></figure>
+<p>Zum Übersetzen ganzer Sätze tippst du den Text einfach in den Binär Übersetzer und klickst auf „Text → Binär“. Für die Rückrichtung fügst du den Binärcode ein. Leerzeichen zwischen den Blöcken sind optional, das Tool teilt lange Ketten selbst in 8er-Gruppen.</p>
+<figure><img src="/assets/blog/text-in-binaercode-uebersetzen.webp" width="1200" height="675" alt="Screenshot Binär Übersetzer: Text Hallo wird in Binärcode 01001000 01100001 01101100 01101100 01101111 übersetzt, mit Toolyfix Logo" loading="lazy"><figcaption>Text rein, Binärcode raus, auch mit Umlauten und Emojis.</figcaption></figure>
+<div class="tw"><table>
+<tr><th>Wort</th><th>Binärcode</th></tr>
+<tr><td>Hi</td><td><code>01001000 01101001</code></td></tr>
+<tr><td>Hallo</td><td><code>01001000 01100001 01101100 01101100 01101111</code></td></tr>
+<tr><td>OK</td><td><code>01001111 01001011</code></td></tr>
+<tr><td>Ja</td><td><code>01001010 01100001</code></td></tr>
+</table></div>
+
+<h2>Binärcode im Alltag: Hexadezimal, Farbcodes und Geschichte</h2>
+<p>Binärcode steckt in fast jedem Gerät, das du heute benutzt. Fotos, Musik, Nachrichten und Videos bestehen am Ende nur aus Nullen und Einsen. Damit Menschen das lesen können, nutzen Programmierer meist eine Kurzschrift.</p>
+
+<h3>Hexadezimal: Die Kurzschrift für Binärcode</h3>
+<p>Im Hexadezimalsystem fasst eine Ziffer genau 4 Bit zusammen. Neben 0 bis 9 kommen die Buchstaben A bis F dazu, F steht für 15. Aus <code>11111111</code> wird so kurz FF, also 255.</p>
+<p>Das kennst du vielleicht von Farbcodes im Webdesign. <code>#FF0000</code> bedeutet: Rot auf 255, Grün und Blau auf 0. Heraus kommt knalliges Rot. Mit dem <a href="/tools/farbwaehler">Farbwähler</a> siehst du zu jeder Farbe direkt den HEX-Wert.</p>
+<div class="tw"><table>
+<tr><th>Binär</th><th>Hex</th><th>Dezimal</th></tr>
+<tr><td><code>0000</code></td><td>0</td><td>0</td></tr>
+<tr><td><code>1001</code></td><td>9</td><td>9</td></tr>
+<tr><td><code>1010</code></td><td>A</td><td>10</td></tr>
+<tr><td><code>1111</code></td><td>F</td><td>15</td></tr>
+<tr><td><code>0010 1010</code></td><td>2A</td><td>42</td></tr>
+<tr><td><code>1111 1111</code></td><td>FF</td><td>255</td></tr>
+</table></div>
+<figure><img src="/assets/blog/hexadezimal-binaer-farbcode.webp" width="1200" height="675" alt="Hexadezimal und Binär erklärt: 4 Bit werden zu 1 Hex-Ziffer, FF entspricht 11111111 und 255, Farbcode FF0000 für Rot, mit Toolyfix Logo" loading="lazy"><figcaption>4 Bit ergeben genau 1 Hex-Ziffer.</figcaption></figure>
+<p>Spannend ist auch die Geschichte. Gottfried Wilhelm Leibniz beschrieb das Rechnen mit 0 und 1 schon am 15. März 1679, wie die <a href="https://www.computerwoche.de/article/2875009/schon-leibniz-rechnete-mit-null-und-eins.html" target="_blank" rel="noopener">Computerwoche</a> nachzeichnet. Veröffentlicht hat er seine Dyadik dann 1703 in Paris.</p>
+<p>Den ersten funktionsfähigen Computer der Welt stellte Konrad Zuse am 12. Mai 1941 in Berlin vor, die Z3. Sie rechnete bereits binär. Ziemlich krass, dass eine Idee aus dem 17. Jahrhundert heute in jedem Handy steckt.</p>
+<figure><img src="/assets/blog/binaersystem-geschichte-zeitleiste.webp" width="1200" height="675" alt="Geschichte des Binärsystems als Zeitleiste: Leibniz 1679 und 1703, Konrad Zuse Z3 1941, ASCII 1963 und UTF-8 1992, mit Toolyfix Logo" loading="lazy"><figcaption>Von Leibniz bis UTF-8: die wichtigsten Stationen.</figcaption></figure>
+<p>Auch beim Internet-Tempo begegnet dir Binärcode. Ein Anschluss mit 100 Mbit/s lädt pro Sekunde höchstens 12,5 Megabyte, weil 1 Byte aus 8 Bit besteht. Viele wundern sich deshalb über die scheinbar langsame Download-Anzeige. Teile die Mbit-Zahl einfach durch 8, dann passt die Rechnung.</p>
+<ul>
+<li><b>Barcodes und QR-Codes:</b> Helle und dunkle Felder stehen für 0 und 1.</li>
+<li><b>IP-Adressen:</b> Eine IPv4-Adresse besteht aus 32 Bit, in 4 Blöcken zu je 8 Bit.</li>
+<li><b>Binäruhren:</b> Leuchtende Punkte zeigen Stunden und Minuten als Binärzahl.</li>
+<li><b>Codes und Rätsel:</b> Wie beim <a href="/blog/morsealphabet">Morsealphabet</a> reichen 2 Zustände für jede Nachricht.</li>
+</ul>
+
+<h2>Häufige Fragen zum Binärcode</h2>
+<h3>Was heißt „Ich liebe dich“ in Binärcode?</h3>
+<p>„Ich liebe dich“ lautet in Binärcode: <code>01001001 01100011 01101000 00100000 01101100 01101001 01100101 01100010 01100101 00100000 01100100 01101001 01100011 01101000</code>. Das sind 14 Zeichen inklusive Leerzeichen, also 14 Byte. Beliebt ist der Code für Armbänder, Gravuren und Karten.</p>
+<h3>Wer hat das Binärsystem erfunden?</h3>
+<p>Als Erfinder gilt meist Gottfried Wilhelm Leibniz, der es ab 1679 ausarbeitete und 1703 veröffentlichte. Ähnliche Ideen gab es aber schon früher, etwa bei Thomas Harriot. Einen guten Überblick liefert <a href="https://de.wikipedia.org/wiki/Dualsystem" target="_blank" rel="noopener">Wikipedia zum Dualsystem</a>.</p>
+<h3>Wie zählt man mit den Fingern binär?</h3>
+<p>Jeder Finger steht für eine Stelle: Daumen 1, Zeigefinger 2, Mittelfinger 4, Ringfinger 8, kleiner Finger 16. Ausgestreckt heißt 1, eingeklappt heißt 0. Mit 1 Hand kommst du so bis 31, mit 2 Händen sogar bis 1.023.</p>
+<h3>Wie schreibt man negative Zahlen binär?</h3>
+<p>Computer nutzen dafür meist das Zweierkomplement mit fester Bitbreite. Du schreibst die positive Zahl, drehst alle Bits um und addierst 1. Aus 5 (<code>00000101</code>) wird so −5 als <code>11111011</code> in 8 Bit.</p>
+<h3>Warum ergibt 0,1 plus 0,2 im Computer nicht genau 0,3?</h3>
+<p>Weil sich 0,1 im Binärsystem nicht exakt darstellen lässt, ähnlich wie 1/3 im Dezimalsystem. Der Computer rundet, und in vielen Programmiersprachen erscheint 0,30000000000000004. Für Geldbeträge rechnen Programme deshalb oft in Cent statt in Euro.</p>
+
+<h2>Fazit: Mit 1 Tabelle liest du jeden Binärcode</h2>
+<p>Binärcode wirkt nur am Anfang kompliziert. Sobald die Stellenwerte 1, 2, 4, 8 bis 128 sitzen, rechnest du jede Zahl in beide Richtungen um. Für Texte brauchst du nur noch die ASCII-Logik mit <code>010</code> für Großbuchstaben und <code>011</code> für Kleinbuchstaben.</p>
+<p>Wenn es schnell gehen soll oder du deinen Rechenweg prüfen willst, nimm den kostenlosen <a href="/tools/binaer-uebersetzer">Binär Übersetzer</a>. Er übersetzt Text mit Umlauten und Emojis, rechnet riesige Zahlen um und zeigt jeden Schritt. Für Daten in E-Mails und Webseiten passt außerdem <a href="/tools/base64-kodieren-dekodieren">Base64 Kodieren</a>.</p>
+<p class="hint">Hinweis: Alle Beispiele nutzen ASCII und UTF-8, den heutigen Standard im Web. Ältere Systeme können andere Zeichensätze verwenden. Stand: 28.12.2026.</p>
+<p class="tf-more-line">Weiterlesen: <a href="/blog/morsealphabet">Morsealphabet Tabelle und SOS</a> · <a href="/tools/binaer-uebersetzer">Binär Übersetzer online</a></p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <img src="/assets/images/logo-full.png" alt="Toolyfix">
+    <nav class="footer-links">
+      <a href="/blog/">Blog</a>
+      <a href="/ueber-uns">Über uns</a>
+      <a href="/datenschutz">Datenschutz</a>
+      <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
+      <a href="/kontakt">Kontakt</a>
+      <a href="#" data-consent-reset>Cookie-Einstellungen</a>
+    </nav>
+    <p class="footer-note">© 2026 Toolyfix. Alle Tools laufen lokal in deinem Browser.</p>
+  </div>
+</footer>
+<script src="/assets/search.js" defer></script>
+<script src="/assets/consent.js" defer></script>
+</body>
+</html>

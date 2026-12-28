@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="Binär Übersetzer: Text in Binärcode umwandeln | Toolyfix">
 <meta name="twitter:description" content="Text in Binärcode übersetzen und Binär zurück in Text ✓ Dezimal ↔ Binär umrechnen ✓ mit Rechenweg für Schule &amp; Informatik ✓ kostenlos im Browser.">
 <meta name="twitter:image" content="https://toolyfix.de/assets/og/binaer-uebersetzer.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Binär Übersetzer", "url": "https://toolyfix.de/tools/binaer-uebersetzer", "description": "Text in Binärcode übersetzen und Binär zurück in Text ✓ Dezimal ↔ Binär umrechnen ✓ mit Rechenweg für Schule & Informatik ✓ kostenlos im Browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/binaer-uebersetzer.jpg", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Binär Übersetzer", "item": "https://toolyfix.de/tools/binaer-uebersetzer"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie schreibt man Hallo in Binär?", "acceptedAnswer": {"@type": "Answer", "text": "01001000 01100001 01101100 01101100 01101111."}}, {"@type": "Question", "name": "Warum hat ein Buchstabe 8 Stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Zeichen wird als 1 Byte gespeichert und 1 Byte besteht aus 8 Bit."}}, {"@type": "Question", "name": "Warum hat ä 16 Stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Umlaute werden in UTF-8 mit 2 Byte gespeichert, also mit 16 Bit."}}, {"@type": "Question", "name": "Wie rechne ich 255 in Binär um?", "acceptedAnswer": {"@type": "Answer", "text": "255 ist 11111111, also alle 8 Bit auf 1."}}, {"@type": "Question", "name": "Wie viele Zahlen passen in 8 Bit?", "acceptedAnswer": {"@type": "Answer", "text": "256 Werte, von 0 bis 255."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Binär Übersetzer", "url": "https://toolyfix.de/tools/binaer-uebersetzer", "description": "Text in Binärcode übersetzen und Binär zurück in Text ✓ Dezimal ↔ Binär umrechnen ✓ mit Rechenweg für Schule & Informatik ✓ kostenlos im Browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Alle (Webbrowser)", "browserRequirements": "Benötigt JavaScript", "inLanguage": "de-DE", "isAccessibleForFree": true, "image": "https://toolyfix.de/assets/og/binaer-uebersetzer.jpg", "dateModified": "2026-12-28", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Toolyfix", "url": "https://toolyfix.de/", "logo": "https://toolyfix.de/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://toolyfix.de/"}, {"@type": "ListItem", "position": 2, "name": "Binär Übersetzer", "item": "https://toolyfix.de/tools/binaer-uebersetzer"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie schreibt man Hallo in Binär?", "acceptedAnswer": {"@type": "Answer", "text": "01001000 01100001 01101100 01101100 01101111."}}, {"@type": "Question", "name": "Warum hat ein Buchstabe 8 Stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Zeichen wird als 1 Byte gespeichert und 1 Byte besteht aus 8 Bit."}}, {"@type": "Question", "name": "Warum hat ä 16 Stellen?", "acceptedAnswer": {"@type": "Answer", "text": "Umlaute werden in UTF-8 mit 2 Byte gespeichert, also mit 16 Bit."}}, {"@type": "Question", "name": "Wie rechne ich 255 in Binär um?", "acceptedAnswer": {"@type": "Answer", "text": "255 ist 11111111, also alle 8 Bit auf 1."}}, {"@type": "Question", "name": "Wie viele Zahlen passen in 8 Bit?", "acceptedAnswer": {"@type": "Answer", "text": "256 Werte, von 0 bis 255."}}]}]}</script>
 <!-- /tf:seo -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -52,6 +52,12 @@
   .number-row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
   .number-field { flex: 1; min-width: 180px; }
   .number-field label { font-size: 0.85rem; color: var(--ink-soft); display: block; margin-bottom: 6px; }
+  .bin-steps { margin-top: 14px; border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; background: var(--bg, #fff); }
+  .bin-steps h3 { font-size: 1rem; margin: 0 0 8px; }
+  .bin-steps table { border-collapse: collapse; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92rem; }
+  .bin-steps td, .bin-steps th { padding: 3px 12px 3px 0; text-align: left; }
+  .bin-sum { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92rem; overflow-wrap: anywhere; }
+  .bin-other { margin-top: 8px; font-size: .9rem; }
 </style>
 </head>
 <body>
@@ -73,6 +79,7 @@
     <div class="related-tools-top">
       <a href="/tools/ascii-art-generator">▓▒░ ASCII Art Generator</a>
     </div>
+      <p style="margin:-6px 0 18px;font-size:.95rem">📖 Ratgeber: <a href="/blog/binaercode-binaersystem">Binärsystem einfach erklärt, mit Tabelle und Rechenweg</a></p>
 
     <p>Wandle Text in Binärcode um und zurück, oder rechne Dezimalzahlen in Binärzahlen um.</p>
 
@@ -105,7 +112,7 @@
         <div class="number-row">
           <div class="number-field">
             <label for="decimalInput">Dezimalzahl</label>
-            <input type="number" id="decimalInput" placeholder="z. B. 42">
+            <input type="text" inputmode="numeric" id="decimalInput" placeholder="z. B. 42">
           </div>
           <div class="number-field">
             <label for="binaryNumberInput">Binärzahl</label>
@@ -117,6 +124,7 @@
           <button class="btn btn-primary" id="binToDecBtn">Binär → Dezimal</button>
         </div>
         <p style="font-size:0.85rem; color:var(--ink-soft);" id="numberStatus"></p>
+        <div class="bin-steps" id="binSteps" hidden></div>
       </div>
     </div>
 
@@ -291,19 +299,50 @@ const decimalInput = document.getElementById('decimalInput');
 const binaryNumberInput = document.getElementById('binaryNumberInput');
 const numberStatus = document.getElementById('numberStatus');
 
+const binSteps = document.getElementById('binSteps');
+function fmt(n){ return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+function other(n){
+  return '<p class="bin-other">Hexadezimal: <b>' + n.toString(16).toUpperCase() + '</b> · Oktal: <b>' + n.toString(8) + '</b> · Bits: <b>' + n.toString(2).length + '</b></p>';
+}
+function showDecSteps(n){
+  // Rechenweg: fortlaufend durch 2 teilen, Reste von unten nach oben lesen
+  let rows = [], x = n, k = 0;
+  if (x === 0n) rows.push('<tr><td>0 : 2</td><td>= 0</td><td>Rest 0</td></tr>');
+  while (x > 0n && k < 64) { rows.push('<tr><td>' + fmt(x) + ' : 2</td><td>= ' + fmt(x / 2n) + '</td><td>Rest <b>' + (x % 2n) + '</b></td></tr>'); x = x / 2n; k++; }
+  const more = x > 0n ? '<p class="bin-other">… weitere Schritte ausgeblendet.</p>' : '';
+  binSteps.innerHTML = '<h3>Rechenweg: ' + fmt(n) + ' in Binär</h3><table>' + rows.join('') + '</table>' + more +
+    '<p class="bin-other">Reste von unten nach oben lesen: <b>' + n.toString(2) + '</b></p>' + other(n);
+  binSteps.hidden = false;
+}
+function showBinSteps(bits){
+  const n = BigInt('0b' + bits); const L = bits.length;
+  let parts = [];
+  for (let i = 0; i < L && i < 64; i++) { if (bits[i] === '1') { const e = L - 1 - i; parts.push('1×2<sup>' + e + '</sup> (' + fmt(1n << BigInt(e)) + ')'); } }
+  binSteps.innerHTML = '<h3>Rechenweg: ' + bits + ' in Dezimal</h3><p class="bin-sum">' + (parts.length ? parts.join(' + ') : '0') + (L > 64 ? ' + …' : '') + '</p>' +
+    '<p class="bin-other">Summe: <b>' + fmt(n) + '</b></p>' + other(n);
+  binSteps.hidden = false;
+}
+
 document.getElementById('decToBinBtn').addEventListener('click', () => {
-  const n = parseInt(decimalInput.value, 10);
-  if (isNaN(n) || n < 0) { numberStatus.textContent = 'Bitte eine gültige, nicht-negative Zahl eingeben.'; return; }
+  const raw = decimalInput.value.trim().replace(/[.\s]/g, '');
+  if (!/^\d+$/.test(raw)) { numberStatus.textContent = 'Bitte eine ganze, nicht-negative Zahl eingeben.'; binSteps.hidden = true; return; }
+  const n = BigInt(raw);
   binaryNumberInput.value = n.toString(2);
   numberStatus.textContent = '';
+  showDecSteps(n);
 });
 
 document.getElementById('binToDecBtn').addEventListener('click', () => {
-  const val = binaryNumberInput.value.trim();
-  if (!/^[01]+$/.test(val)) { numberStatus.textContent = 'Bitte eine gültige Binärzahl eingeben (nur 0 und 1).'; return; }
-  decimalInput.value = parseInt(val, 2);
+  const val = binaryNumberInput.value.replace(/\s+/g, '');
+  if (!/^[01]+$/.test(val)) { numberStatus.textContent = 'Bitte eine gültige Binärzahl eingeben (nur 0 und 1).'; binSteps.hidden = true; return; }
+  const n = BigInt('0b' + val);
+  decimalInput.value = n.toString();
   numberStatus.textContent = '';
+  showBinSteps(val.replace(/^0+(?=.)/, ''));
 });
+[decimalInput, binaryNumberInput].forEach(el => el.addEventListener('keydown', e => {
+  if (e.key === 'Enter') document.getElementById(el === decimalInput ? 'decToBinBtn' : 'binToDecBtn').click();
+}));
 </script>
 
 <script src="/assets/search.js" defer></script>
