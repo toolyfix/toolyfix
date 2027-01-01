@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Feiertage 2027 an Werktagen je Bundesland</title>
+<desc id="d">Balkendiagramm: 8 Feiertage an Werktagen in Baden-Württemberg und Bayern, 7 in Nordrhein-Westfalen, Rheinland-Pfalz und Saarland, 6 in Berlin, Hessen, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen, 5 in Brandenburg, Bremen, Hamburg, Niedersachsen und Schleswig-Holstein.</desc>
+<rect width="1200" height="675" fill="#F7F7F4"/>
+<text x="56" y="70" font-size="40" font-weight="800" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Feiertage 2027 an Werktagen je Bundesland</text>
+<text x="56" y="110" font-size="23" font-weight="400" fill="#5b6470" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Nur Montag bis Freitag. 4 von 9 bundesweiten Feiertagen fallen 2027 aufs Wochenende.</text>
+<text x="56" y="194" font-size="52" font-weight="800" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >8</text>
+<rect x="150" y="150" width="576" height="54" rx="12" fill="#E9A93B" stroke="none" stroke-width="1"/>
+<text x="150" y="238" font-size="21" font-weight="500" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Baden-Württemberg, Bayern</text>
+<text x="56" y="306" font-size="52" font-weight="800" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >7</text>
+<rect x="150" y="262" width="504" height="54" rx="12" fill="#E9A93B" stroke="none" stroke-width="1"/>
+<text x="150" y="350" font-size="21" font-weight="500" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Nordrhein-Westfalen, Rheinland-Pfalz, Saarland</text>
+<text x="56" y="418" font-size="52" font-weight="800" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >6</text>
+<rect x="150" y="374" width="432" height="54" rx="12" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="150" y="462" font-size="21" font-weight="500" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Berlin, Hessen, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt, Thüringen</text>
+<text x="56" y="530" font-size="52" font-weight="800" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >5</text>
+<rect x="150" y="486" width="360" height="54" rx="12" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="150" y="574" font-size="21" font-weight="500" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Brandenburg, Bremen, Hamburg, Niedersachsen, Schleswig-Holstein</text>
+<rect x="56" y="604" width="1088" height="76" rx="14" fill="#fff6dd" stroke="#f0d58a" stroke-width="1"/>
+<text x="88" y="652" font-size="26" font-weight="700" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Entscheidend ist der Arbeitsort, nicht der Wohnort.</text>
+<text x="1144" y="640" font-size="20" font-weight="700" fill="#1D3557" text-anchor="end" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Toolyfix</text>
+</svg>
