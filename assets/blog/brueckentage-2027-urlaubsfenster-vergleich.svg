@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Brückentage 2027: Urlaubstage gegen freie Tage im Vergleich</title>
+<desc id="d">Balkendiagramm: Ostern 4 Urlaubstage für 10 freie Tage, Himmelfahrt 1 für 4, Himmelfahrt bis Pfingsten 6 für 12, Pfingsten 4 für 9, Fronleichnam 1 für 4, Allerheiligen 4 für 9, Weihnachten 5 für 9.</desc>
+<rect width="1200" height="675" fill="#F7F7F4"/>
+<text x="56" y="66" font-size="38" font-weight="800" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Brückentage 2027: Urlaubstage gegen freie Tage</text>
+<text x="56" y="104" font-size="24" font-weight="400" fill="#5b6470" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Je länger der grüne Balken im Verhältnis zum blauen, desto besser der Deal.</text>
+<text x="56" y="174" font-size="23" font-weight="600" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Ostern (26.3.–4.4.)</text>
+<rect x="500" y="150" width="144" height="26" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="656" y="172" font-size="21" font-weight="700" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >4 Urlaub</text>
+<rect x="500" y="184" width="360" height="26" rx="8" fill="#2e7d5b" stroke="none" stroke-width="1"/>
+<text x="872" y="206" font-size="21" font-weight="700" fill="#2e7d5b" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >10 frei · bundesweit</text>
+<text x="56" y="246" font-size="23" font-weight="600" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Himmelfahrt (6.–9.5.)</text>
+<rect x="500" y="222" width="36" height="26" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="548" y="244" font-size="21" font-weight="700" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >1 Urlaub</text>
+<rect x="500" y="256" width="144" height="26" rx="8" fill="#2e7d5b" stroke="none" stroke-width="1"/>
+<text x="656" y="278" font-size="21" font-weight="700" fill="#2e7d5b" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >4 frei · bundesweit</text>
+<text x="56" y="318" font-size="23" font-weight="600" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Himmelfahrt–Pfingsten (6.–17.5.)</text>
+<rect x="500" y="294" width="216" height="26" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="728" y="316" font-size="21" font-weight="700" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >6 Urlaub</text>
+<rect x="500" y="328" width="432" height="26" rx="8" fill="#2e7d5b" stroke="none" stroke-width="1"/>
+<text x="944" y="350" font-size="21" font-weight="700" fill="#2e7d5b" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >12 frei · bundesweit</text>
+<text x="56" y="390" font-size="23" font-weight="600" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Pfingsten (15.–23.5.)</text>
+<rect x="500" y="366" width="144" height="26" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="656" y="388" font-size="21" font-weight="700" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >4 Urlaub</text>
+<rect x="500" y="400" width="324" height="26" rx="8" fill="#2e7d5b" stroke="none" stroke-width="1"/>
+<text x="836" y="422" font-size="21" font-weight="700" fill="#2e7d5b" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >9 frei · bundesweit</text>
+<text x="56" y="462" font-size="23" font-weight="600" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Fronleichnam (27.–30.5.)</text>
+<rect x="500" y="438" width="36" height="26" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="548" y="460" font-size="21" font-weight="700" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >1 Urlaub</text>
+<rect x="500" y="472" width="144" height="26" rx="8" fill="#2e7d5b" stroke="none" stroke-width="1"/>
+<text x="656" y="494" font-size="21" font-weight="700" fill="#2e7d5b" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >4 frei · 6 Bundesländer</text>
+<text x="56" y="534" font-size="23" font-weight="600" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Allerheiligen (30.10.–7.11.)</text>
+<rect x="500" y="510" width="144" height="26" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="656" y="532" font-size="21" font-weight="700" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >4 Urlaub</text>
+<rect x="500" y="544" width="324" height="26" rx="8" fill="#2e7d5b" stroke="none" stroke-width="1"/>
+<text x="836" y="566" font-size="21" font-weight="700" fill="#2e7d5b" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >9 frei · 5 Bundesländer</text>
+<text x="56" y="606" font-size="23" font-weight="600" fill="#1A1A1A" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Weihnachten (25.12.–2.1.)</text>
+<rect x="500" y="582" width="180" height="26" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+<text x="692" y="604" font-size="21" font-weight="700" fill="#1D3557" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >5 Urlaub</text>
+<rect x="500" y="616" width="324" height="26" rx="8" fill="#2e7d5b" stroke="none" stroke-width="1"/>
+<text x="836" y="638" font-size="21" font-weight="700" fill="#2e7d5b" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >9 frei · bundesweit</text>
+<text x="56" y="672" font-size="20" font-weight="400" fill="#5b6470" text-anchor="start" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" >Arbeitswoche Montag bis Freitag. Regionale Fenster gelten nur in den genannten Bundesländern.</text>
+</svg>
